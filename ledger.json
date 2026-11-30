@@ -199,6 +199,16 @@
       "category": "วัตถุดิบ",
       "reported_by": "D. Marcio",
       "raw_note": "โอนผ่าน Krungthai พร้อมเพย์, รหัสอ้างอิง A0b967982c8f04e29"
+    },
+    {
+      "id": "9e95a1a8-337b-4d28-b08f-cda6854b5576",
+      "ts": "2026-11-29T23:00:00+07:00",
+      "amount": 720.0,
+      "vendor": "น.ส. กฤติญาณี จันทร์แตง",
+      "items": "ค่าแรงพนักงาน",
+      "category": "ค่าแรง",
+      "reported_by": "D. Marcio",
+      "raw_note": "โอนผ่าน MyMo by GSB, รหัสอ้างอิง 633323600156I000012B9790"
     }
   ],
   "income": [],
