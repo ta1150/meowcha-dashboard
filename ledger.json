@@ -209,6 +209,26 @@
       "category": "ค่าแรง",
       "reported_by": "D. Marcio",
       "raw_note": "โอนผ่าน MyMo by GSB, รหัสอ้างอิง 633323600156I000012B9790"
+    },
+    {
+      "id": "75592b6b-5c5f-43bc-85b2-87e426d7ebbc",
+      "ts": "2026-11-29T22:59:00+07:00",
+      "amount": 950.0,
+      "vendor": "น.ส. ดวงฤดี ไชยวรรณา",
+      "items": "ค่าแรงพนักงาน",
+      "category": "ค่าแรง",
+      "reported_by": "D. Marcio",
+      "raw_note": "โอนผ่าน MyMo by GSB, รหัสอ้างอิง 633322600051I000012B9790"
+    },
+    {
+      "id": "ba3073f8-e608-48ee-bb56-09276361f547",
+      "ts": "2026-11-29T17:17:00+07:00",
+      "amount": 1915.75,
+      "vendor": "Makro",
+      "items": "สินค้า Makro (ใบเสร็จรับเงิน/ใบกำกับภาษี)",
+      "category": "วัตถุดิบ",
+      "reported_by": "D. Marcio",
+      "raw_note": "Receipt No. 00111667030, TXN 260001116670301"
     }
   ],
   "income": [],
