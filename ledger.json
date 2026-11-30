@@ -229,6 +229,16 @@
       "category": "วัตถุดิบ",
       "reported_by": "D. Marcio",
       "raw_note": "Receipt No. 00111667030, TXN 260001116670301"
+    },
+    {
+      "id": "a86e9c57-ff46-451b-bb2b-ed2f1d96e963",
+      "ts": "2026-11-30T15:46:00+07:00",
+      "amount": 786.0,
+      "vendor": "Shopee - YCcoffee.th",
+      "items": "[CARTAN] ที่จับสกัดชา 58 มม. สแตนเลส x1",
+      "category": "อุปกรณ์",
+      "reported_by": "D. Marcio",
+      "raw_note": "สั่งซื้อผ่าน Shopee สถานะที่ต้องจัดส่ง คาดว่าจะได้รับ 2 ธ.ค."
     }
   ],
   "income": [],
