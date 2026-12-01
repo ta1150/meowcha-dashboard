@@ -1703,7 +1703,7 @@
         "qty": 18
       },
       {
-        "ing": "hersheySyrup",
+        "ing": "juniperChocolateTopping",
         "qty": 20
       },
       {
@@ -3380,6 +3380,15 @@
       "type": "solid",
       "packPrice": 199,
       "packSize": 1000,
+      "packUnit": "g",
+      "yieldMl": null
+    },
+    {
+      "id": "juniperChocolateTopping",
+      "label": "จูนิเปอร์ ซันเดย์ ท็อปปิ้ง กลิ่นช็อกโกแลต (ต่อ g)",
+      "type": "liquid",
+      "packPrice": 105,
+      "packSize": 500,
       "packUnit": "g",
       "yieldMl": null
     }
