@@ -236,6 +236,48 @@ const FIXED_COST_FIELDS = [
 const FIXED_COSTS_SEED = Object.fromEntries(FIXED_COST_FIELDS.map(f => [f.key, 0]));
 const SALES_SEED = {"month": "พฤศจิกายน 2569", "daysOpen": 14, "startDate": "17 พ.ย. 2569", "totalSales": 26964.0, "totalRefund": 350.0, "totalDiscount": 70.4, "totalNet": 26543.6, "totalCost": 5116.0, "totalProfit": 21427.6, "daily": [{"date": "2026-11-17", "label": "จันทร์ 17 พ.ย.", "sales": 2981.0, "cost": 716.0, "profit": 2265.0}, {"date": "2026-11-18", "label": "อังคาร 18 พ.ย.", "sales": 2684.0, "cost": 510.0, "profit": 2174.0}, {"date": "2026-11-19", "label": "พุธ 19 พ.ย.", "sales": 1933.0, "cost": 395.0, "profit": 1538.0}, {"date": "2026-11-20", "label": "พฤหัส 20 พ.ย.", "sales": 2920.0, "cost": 570.0, "profit": 2350.0}, {"date": "2026-11-21", "label": "ศุกร์ 21 พ.ย.", "sales": 2149.4, "cost": 480.0, "profit": 1669.4}, {"date": "2026-11-22", "label": "เสาร์ 22 พ.ย.", "sales": 1828.1, "cost": 325.0, "profit": 1503.1}, {"date": "2026-11-23", "label": "อาทิตย์ 23 พ.ย.", "sales": 1687.0, "cost": 265.0, "profit": 1422.0}, {"date": "2026-11-24", "label": "จันทร์ 24 พ.ย.", "sales": 1009.0, "cost": 235.0, "profit": 774.0}, {"date": "2026-11-25", "label": "อังคาร 25 พ.ย.", "sales": 1123.0, "cost": 170.0, "profit": 953.0}, {"date": "2026-11-26", "label": "พุธ 26 พ.ย.", "sales": 1515.2, "cost": 230.0, "profit": 1285.2}, {"date": "2026-11-27", "label": "พฤหัส 27 พ.ย.", "sales": 1547.7, "cost": 320.0, "profit": 1227.7}, {"date": "2026-11-28", "label": "ศุกร์ 28 พ.ย.", "sales": 1057.0, "cost": 145.0, "profit": 912.0}, {"date": "2026-11-29", "label": "เสาร์ 29 พ.ย.", "sales": 1681.1, "cost": 330.0, "profit": 1351.1}, {"date": "2026-11-30", "label": "อาทิตย์ 30 พ.ย.", "sales": 2428.1, "cost": 425.0, "profit": 2003.1}], "category": [{"name": "เมนูน้ำชา/นมชมพู/โกโก้", "qty": 146, "sales": 8814.3, "cost": 2945.0, "profit": 5869.3}, {"name": "โซดา/น้ำเปล่า", "qty": 116, "sales": 4990.6, "cost": 400.0, "profit": 4590.6}, {"name": "มัทชะ", "qty": 48, "sales": 3952.0, "cost": 960.0, "profit": 2992.0}, {"name": "ขนม/ปังปิ้ง", "qty": 66, "sales": 3142.1, "cost": 0.0, "profit": 3142.1}, {"name": "ข้าว/เฟรนฟราย/ลูกชิ้นทอด", "qty": 39, "sales": 2146.1, "cost": 0.0, "profit": 2146.1}, {"name": "เมนูปั่น", "qty": 17, "sales": 1223.0, "cost": 0.0, "profit": 1223.0}, {"name": "กาแฟ", "qty": 25, "sales": 1658.5, "cost": 500.0, "profit": 1158.5}, {"name": "ศิลปะ", "qty": 14, "sales": 617.0, "cost": 311.0, "profit": 306.0}], "products": [{"name": "ชาเขียว", "cat": "เมนูน้ำชา/นมชมพู/โกโก้", "qty": 52, "sales": 3019.0, "cost": 1020.0, "profit": 1999.0}, {"name": "ชาไทยชีส", "cat": "เมนูน้ำชา/นมชมพู/โกโก้", "qty": 50, "sales": 2891.0, "cost": 980.0, "profit": 1911.0}, {"name": "มัทชะ ลาเต้", "cat": "มัทชะ", "qty": 36, "sales": 2844.0, "cost": 720.0, "profit": 2124.0}, {"name": "โกโก้", "cat": "เมนูน้ำชา/นมชมพู/โกโก้", "qty": 31, "sales": 2137.3, "cost": 620.0, "profit": 1517.3}, {"name": "ลิ้นจี่โซดา", "cat": "โซดา/น้ำเปล่า", "qty": 31, "sales": 1514.1, "cost": 0.0, "profit": 1514.1}, {"name": "สตอเบอรี่โซดา", "cat": "โซดา/น้ำเปล่า", "qty": 21, "sales": 1024.1, "cost": 0.0, "profit": 1024.1}, {"name": "บลูฮาวาย", "cat": "โซดา/น้ำเปล่า", "qty": 21, "sales": 980.0, "cost": 0.0, "profit": 980.0}, {"name": "เฟรนฟราย", "cat": "ข้าว/เฟรนฟราย/ลูกชิ้นทอด", "qty": 20, "sales": 975.1, "cost": 0.0, "profit": 975.1}, {"name": "ปังเนยนม", "cat": "ขนม/ปังปิ้ง", "qty": 18, "sales": 450.0, "cost": 0.0, "profit": 450.0}, {"name": "น้ำเปล่า", "cat": "โซดา/น้ำเปล่า", "qty": 16, "sales": 160.0, "cost": 0.0, "profit": 160.0}, {"name": "พีช โซดา", "cat": "โซดา/น้ำเปล่า", "qty": 16, "sales": 773.4, "cost": 400.0, "profit": 373.4}, {"name": "พุดดิ้ง", "cat": "ขนม/ปังปิ้ง", "qty": 13, "sales": 890.1, "cost": 0.0, "profit": 890.1}, {"name": "นมเย็นชมพู", "cat": "เมนูน้ำชา/นมชมพู/โกโก้", "qty": 13, "sales": 767.0, "cost": 325.0, "profit": 442.0}, {"name": "จานโปสเตอร์", "cat": "ศิลปะ", "qty": 13, "sales": 588.0, "cost": 300.0, "profit": 288.0}, {"name": "ข้าวกระเพราหมูสับไข่ดาว", "cat": "ข้าว/เฟรนฟราย/ลูกชิ้นทอด", "qty": 12, "sales": 828.0, "cost": 0.0, "profit": 828.0}, {"name": "ชีสเคกหน้าใหม้", "cat": "ขนม/ปังปิ้ง", "qty": 12, "sales": 649.0, "cost": 0.0, "profit": 649.0}, {"name": "แดงโซดา", "cat": "โซดา/น้ำเปล่า", "qty": 11, "sales": 539.0, "cost": 0.0, "profit": 539.0}, {"name": "ชาเขียวปั่น", "cat": "เมนูปั่น", "qty": 7, "sales": 483.0, "cost": 0.0, "profit": 483.0}, {"name": "อเมริกาโน่", "cat": "กาแฟ", "qty": 7, "sales": 455.0, "cost": 140.0, "profit": 315.0}, {"name": "ไส้กรอกแดงทอด", "cat": "ข้าว/เฟรนฟราย/ลูกชิ้นทอด", "qty": 7, "sales": 343.0, "cost": 0.0, "profit": 343.0}, {"name": "มัทชะโฟมมะพร้าว", "cat": "มัทชะ", "qty": 6, "sales": 534.0, "cost": 120.0, "profit": 414.0}, {"name": "ปังเนยน้ำตาล", "cat": "ขนม/ปังปิ้ง", "qty": 6, "sales": 150.0, "cost": 0.0, "profit": 150.0}, {"name": "คาปูชิโน่", "cat": "กาแฟ", "qty": 5, "sales": 318.5, "cost": 100.0, "profit": 218.5}, {"name": "ปังเนยโอวัลติน", "cat": "ขนม/ปังปิ้ง", "qty": 5, "sales": 175.0, "cost": 0.0, "profit": 175.0}, {"name": "ปังเนยนูเทล่ากล้วย", "cat": "ขนม/ปังปิ้ง", "qty": 4, "sales": 236.0, "cost": 0.0, "profit": 236.0}, {"name": "คาราเมลมัคคีอาโต้", "cat": "กาแฟ", "qty": 4, "sales": 300.0, "cost": 100.0, "profit": 200.0}, {"name": "มัทชะเอิร์ลเกรย์", "cat": "มัทชะ", "qty": 4, "sales": 356.0, "cost": 80.0, "profit": 276.0}, {"name": "โกโก้ปั่น", "cat": "เมนูปั่น", "qty": 4, "sales": 316.0, "cost": 0.0, "profit": 316.0}, {"name": "ชีสพายบลูเบอรี่", "cat": "ขนม/ปังปิ้ง", "qty": 3, "sales": 237.0, "cost": 0.0, "profit": 237.0}, {"name": "ชีสพายสตอเบอรี่", "cat": "ขนม/ปังปิ้ง", "qty": 3, "sales": 237.0, "cost": 0.0, "profit": 237.0}, {"name": "อเมริกาโน่มะพร้าว", "cat": "กาแฟ", "qty": 3, "sales": 240.0, "cost": 60.0, "profit": 180.0}, {"name": "ลาเต้", "cat": "กาแฟ", "qty": 3, "sales": 195.0, "cost": 60.0, "profit": 135.0}, {"name": "ชาไทยปั่น", "cat": "เมนูปั่น", "qty": 3, "sales": 207.0, "cost": 0.0, "profit": 207.0}, {"name": "มัทชะ สตอเบอรี่", "cat": "มัทชะ", "qty": 2, "sales": 218.0, "cost": 40.0, "profit": 178.0}, {"name": "ปังเนยวิปครีมกล้วย", "cat": "ขนม/ปังปิ้ง", "qty": 2, "sales": 118.0, "cost": 0.0, "profit": 118.0}, {"name": "มอคค่า", "cat": "กาแฟ", "qty": 2, "sales": 150.0, "cost": 40.0, "profit": 110.0}, {"name": "โอวัลติน ปั่น", "cat": "เมนูปั่น", "qty": 2, "sales": 138.0, "cost": 0.0, "profit": 138.0}, {"name": "ปูนปาสเตอร์เล็ก", "cat": "ศิลปะ", "qty": 1, "sales": 29.0, "cost": 11.0, "profit": 18.0}, {"name": "นมสดสตอเบอรี่ปั่น", "cat": "เมนูปั่น", "qty": 1, "sales": 79.0, "cost": 0.0, "profit": 79.0}, {"name": "อเมริกาโน่ พีช", "cat": "กาแฟ", "qty": 1, "sales": 0.0, "cost": 0.0, "profit": 0.0}]};
 
+const SALES_NAME_MAP = {
+  "ชาเขียว":"Green Tea (ชาเขียวชีส)",
+  "ชาไทยชีส":"Thai tea (ชาไทยชีส)",
+  "มัทชะ ลาเต้":"Matcha Latte",
+  "โกโก้":"Iced Cocoa (โกโก้เย็น)",
+  "ลิ้นจี่โซดา":"ลิ้นจี่โซดา",
+  "สตอเบอรี่โซดา":"สตอเบอร์รี่โซดา",
+  "บลูฮาวาย":"บลูอาวายโซดา",
+  "เฟรนฟราย":"เฟรนช์ฟราย",
+  "ปังเนยนม":"เนยนม",
+  "น้ำเปล่า":"น้ำเปล่า",
+  "พีช โซดา":"พีชโซดา",
+  "พุดดิ้ง":"พุดดิ้งคาราเมล",
+  "นมเย็นชมพู":"Iced Pink Milk (นมเย็นชมพู)",
+  "ข้าวกระเพราหมูสับไข่ดาว":"กะเพราไข่ดาว",
+  "ชีสเคกหน้าใหม้":"ชีสเค้กหน้าไหม้",
+  "แดงโซดา":"แดงโซดา",
+  "ชาเขียวปั่น":"ชาเขียวปั่น",
+  "อเมริกาโน่":"Americano",
+  "ไส้กรอกแดงทอด":"ไส้กรอกแดงทอด",
+  "มัทชะโฟมมะพร้าว":"Coconut Foam Matcha",
+  "ปังเนยน้ำตาล":"เนยน้ำตาล",
+  "คาปูชิโน่":"Cappuccino",
+  "ปังเนยโอวัลติน":"เนยโอวัลติน",
+  "ปังเนยนูเทล่ากล้วย":"เนยนูเทล่ากล้วย",
+  "คาราเมลมัคคีอาโต้":"Caramel Macchiato",
+  "มัทชะเอิร์ลเกรย์":"Earl Grey Matcha",
+  "โกโก้ปั่น":"โกโก้ปั่น",
+  "ชีสพายบลูเบอรี่":"ชีสพายบลูเบอร์รี่",
+  "ชีสพายสตอเบอรี่":"ชีสพายสตอเบอร์รี่",
+  "อเมริกาโน่มะพร้าว":"Coconut Americano",
+  "ลาเต้":"Latte",
+  "ชาไทยปั่น":"ชาไทยปั่น",
+  "มัทชะ สตอเบอรี่":"Matcha Strawberry",
+  "ปังเนยวิปครีมกล้วย":"เนยวิปครีมกล้วย",
+  "มอคค่า":"Mocca",
+  "โอวัลติน ปั่น":"โอวัลตินปั่น",
+  "ปูนปาสเตอร์เล็ก":null,
+  "นมสดสตอเบอรี่ปั่น":"นมสดสตรอว์เบอร์รี่ปั่น",
+  "อเมริกาโน่ พีช":"Americano Peach Soda",
+  "จานโปสเตอร์":null,
+};
 const TARGET_COST_PCT = 30; // เป้าหมาย: ต้นทุนไม่เกิน 30% ของราคาขาย
 
 function load(key, seed){
@@ -1152,10 +1194,9 @@ function renderSales(){
     <div class="table-wrap"><table><thead><tr><th>สินค้า</th><th>หมวด</th><th class="num">จำนวนที่ขาย</th><th class="num">ยอดขายสุทธิ</th><th class="num">Margin จริง</th><th class="num">Margin ตามทฤษฎี</th><th>สถานะ</th></tr></thead><tbody>`;
   s.products.slice().sort((a,b)=>b.qty-a.qty).forEach(p => {
     const actualMarginPct = p.sales>0 ? ((p.profit/p.sales)*100).toFixed(1) : '-';
-    let theoName = null;
-    for(const key in menuByName){
-      if(key.indexOf(p.name) !== -1 || p.name.indexOf(key) !== -1){ theoName = key; break; }
-    }
+    let theoName = SALES_NAME_MAP.hasOwnProperty(p.name) ? SALES_NAME_MAP[p.name] : null;
+    if(theoName === undefined) theoName = null;
+    if(theoName && !menuByName[theoName]) theoName = null;
     const theo = theoName ? menuByName[theoName] : null;
     const theoMargin = theo ? theo.netPct : null;
     let status = '';
