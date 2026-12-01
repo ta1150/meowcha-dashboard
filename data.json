@@ -2768,8 +2768,8 @@
       "id": "milkPowder",
       "label": "นมผง (เบสชาไทย/ชาเขียว)",
       "type": "solid",
-      "packPrice": 0,
-      "packSize": 400,
+      "packPrice": 275,
+      "packSize": 1000,
       "packUnit": "g",
       "yieldMl": null
     },
@@ -2777,17 +2777,17 @@
       "id": "caneSugar",
       "label": "น้ำตาลอ้อย",
       "type": "liquid",
-      "packPrice": 0,
+      "packPrice": 29,
       "packSize": 1000,
-      "packUnit": "ml",
+      "packUnit": "g",
       "yieldMl": null
     },
     {
       "id": "chaTai",
       "label": "ชาใต้",
       "type": "solid",
-      "packPrice": 0,
-      "packSize": 200,
+      "packPrice": 250,
+      "packSize": 1000,
       "packUnit": "g",
       "yieldMl": null
     },
