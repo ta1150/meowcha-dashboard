@@ -922,6 +922,50 @@
       "net": 3.33,
       "netPct": 33.3,
       "note": "ต่อไม้ ขายแยกได้ 10฿ ทุกชนิด"
+    },
+    {
+      "cat": "🍢 หมาล่าปิ้งย่างเสียบไม้",
+      "name": "เพิ่มไม้เต้าหู้ปลา",
+      "price": 10,
+      "cost": 0,
+      "gross": 0,
+      "grossPct": 0,
+      "net": 0,
+      "netPct": 0,
+      "note": "ต่อไม้ ขายแยกได้ 10฿"
+    },
+    {
+      "cat": "🍢 หมาล่าปิ้งย่างเสียบไม้",
+      "name": "เพิ่มไม้แป้งเต้าหู้ปิ้งจงกา",
+      "price": 10,
+      "cost": 0,
+      "gross": 0,
+      "grossPct": 0,
+      "net": 0,
+      "netPct": 0,
+      "note": "ต่อไม้ ขายแยกได้ 10฿"
+    },
+    {
+      "cat": "🍢 หมาล่าปิ้งย่างเสียบไม้",
+      "name": "เพิ่มไม้เต้าหู้ชีสแช่แข็ง",
+      "price": 10,
+      "cost": 0,
+      "gross": 0,
+      "grossPct": 0,
+      "net": 0,
+      "netPct": 0,
+      "note": "ต่อไม้ ขายแยกได้ 10฿"
+    },
+    {
+      "cat": "🍢 หมาล่าปิ้งย่างเสียบไม้",
+      "name": "เพิ่มไม้ฟองเต้าหู้ซีฟู้ด",
+      "price": 10,
+      "cost": 0,
+      "gross": 0,
+      "grossPct": 0,
+      "net": 0,
+      "netPct": 0,
+      "note": "ต่อไม้ ขายแยกได้ 10฿"
     }
   ],
   "stock": [
@@ -2459,6 +2503,46 @@
         "ing": "skewerStick",
         "qty": 1
       }
+    ],
+    "เพิ่มไม้เต้าหู้ปลา": [
+      {
+        "ing": "fishTofuARO",
+        "qty": 30
+      },
+      {
+        "ing": "skewerStick",
+        "qty": 1
+      }
+    ],
+    "เพิ่มไม้แป้งเต้าหู้ปิ้งจงกา": [
+      {
+        "ing": "grilledTofuCakeJongka",
+        "qty": 40
+      },
+      {
+        "ing": "skewerStick",
+        "qty": 1
+      }
+    ],
+    "เพิ่มไม้เต้าหู้ชีสแช่แข็ง": [
+      {
+        "ing": "frozenCheeseTofu",
+        "qty": 25
+      },
+      {
+        "ing": "skewerStick",
+        "qty": 1
+      }
+    ],
+    "เพิ่มไม้ฟองเต้าหู้ซีฟู้ด": [
+      {
+        "ing": "seafoodTofuPuff",
+        "qty": 25
+      },
+      {
+        "ing": "skewerStick",
+        "qty": 1
+      }
     ]
   },
   "raw": [
@@ -3261,6 +3345,42 @@
       "packPrice": 0.17,
       "packSize": 1,
       "packUnit": "serving",
+      "yieldMl": null
+    },
+    {
+      "id": "fishTofuARO",
+      "label": "ARO เต้าหู้ปลา (ต่อ g)",
+      "type": "solid",
+      "packPrice": 179,
+      "packSize": 1000,
+      "packUnit": "g",
+      "yieldMl": null
+    },
+    {
+      "id": "grilledTofuCakeJongka",
+      "label": "จงกา แป้งเต้าหู้ปิ้งแท่งใหญ่ (ต่อ g)",
+      "type": "solid",
+      "packPrice": 127,
+      "packSize": 1000,
+      "packUnit": "g",
+      "yieldMl": null
+    },
+    {
+      "id": "frozenCheeseTofu",
+      "label": "เอไวร์ เต้าหู้ชีสแช่แข็ง (ต่อ g)",
+      "type": "solid",
+      "packPrice": 229,
+      "packSize": 1000,
+      "packUnit": "g",
+      "yieldMl": null
+    },
+    {
+      "id": "seafoodTofuPuff",
+      "label": "เอไวร์ ฟองเต้าหู้ซีฟู้ด (ต่อ g)",
+      "type": "solid",
+      "packPrice": 199,
+      "packSize": 1000,
+      "packUnit": "g",
       "yieldMl": null
     }
   ],
