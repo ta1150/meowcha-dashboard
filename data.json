@@ -249,6 +249,16 @@
       "accuracy": 6,
       "distance_m": 3,
       "photo": "data:image/jpeg;base64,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"
+    },
+    {
+      "employee": "เนส",
+      "type": "out",
+      "ts": "2026-12-01T15:00:41.788Z",
+      "lat": 16.240169709857923,
+      "lng": 103.25945430006017,
+      "accuracy": 6,
+      "distance_m": 3,
+      "photo": "data:image/jpeg;base64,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"
     }
   ],
   "menu": [
@@ -872,11 +882,11 @@
       "cat": "🍢 หมาล่าปิ้งย่างเสียบไม้",
       "name": "เพิ่มไม้วากาเมะพันสามชั้น",
       "price": 10,
-      "cost": 5.0,
-      "gross": 5.0,
-      "grossPct": 50.0,
-      "net": 5.0,
-      "netPct": 50.0,
+      "cost": 5,
+      "gross": 5,
+      "grossPct": 50,
+      "net": 5,
+      "netPct": 50,
       "note": "ต่อไม้ ขายแยกได้ 10฿ ทุกชนิด"
     },
     {
@@ -951,9 +961,9 @@
       "price": 10,
       "cost": 5.9,
       "gross": 4.1,
-      "grossPct": 41.0,
+      "grossPct": 41,
       "net": 4.1,
-      "netPct": 41.0,
+      "netPct": 41,
       "note": "ต่อไม้ ขายแยกได้ 10฿"
     },
     {
@@ -3686,109 +3696,109 @@
     "month": "พฤศจิกายน 2569",
     "daysOpen": 14,
     "startDate": "17 พ.ย. 2569",
-    "totalSales": 26964.0,
-    "totalRefund": 350.0,
+    "totalSales": 26964,
+    "totalRefund": 350,
     "totalDiscount": 70.4,
     "totalNet": 26543.6,
-    "totalCost": 5116.0,
+    "totalCost": 5116,
     "totalProfit": 21427.6,
     "daily": [
       {
         "date": "2026-11-17",
         "label": "จันทร์ 17 พ.ย.",
-        "sales": 2981.0,
-        "cost": 716.0,
-        "profit": 2265.0
+        "sales": 2981,
+        "cost": 716,
+        "profit": 2265
       },
       {
         "date": "2026-11-18",
         "label": "อังคาร 18 พ.ย.",
-        "sales": 2684.0,
-        "cost": 510.0,
-        "profit": 2174.0
+        "sales": 2684,
+        "cost": 510,
+        "profit": 2174
       },
       {
         "date": "2026-11-19",
         "label": "พุธ 19 พ.ย.",
-        "sales": 1933.0,
-        "cost": 395.0,
-        "profit": 1538.0
+        "sales": 1933,
+        "cost": 395,
+        "profit": 1538
       },
       {
         "date": "2026-11-20",
         "label": "พฤหัส 20 พ.ย.",
-        "sales": 2920.0,
-        "cost": 570.0,
-        "profit": 2350.0
+        "sales": 2920,
+        "cost": 570,
+        "profit": 2350
       },
       {
         "date": "2026-11-21",
         "label": "ศุกร์ 21 พ.ย.",
         "sales": 2149.4,
-        "cost": 480.0,
+        "cost": 480,
         "profit": 1669.4
       },
       {
         "date": "2026-11-22",
         "label": "เสาร์ 22 พ.ย.",
         "sales": 1828.1,
-        "cost": 325.0,
+        "cost": 325,
         "profit": 1503.1
       },
       {
         "date": "2026-11-23",
         "label": "อาทิตย์ 23 พ.ย.",
-        "sales": 1687.0,
-        "cost": 265.0,
-        "profit": 1422.0
+        "sales": 1687,
+        "cost": 265,
+        "profit": 1422
       },
       {
         "date": "2026-11-24",
         "label": "จันทร์ 24 พ.ย.",
-        "sales": 1009.0,
-        "cost": 235.0,
-        "profit": 774.0
+        "sales": 1009,
+        "cost": 235,
+        "profit": 774
       },
       {
         "date": "2026-11-25",
         "label": "อังคาร 25 พ.ย.",
-        "sales": 1123.0,
-        "cost": 170.0,
-        "profit": 953.0
+        "sales": 1123,
+        "cost": 170,
+        "profit": 953
       },
       {
         "date": "2026-11-26",
         "label": "พุธ 26 พ.ย.",
         "sales": 1515.2,
-        "cost": 230.0,
+        "cost": 230,
         "profit": 1285.2
       },
       {
         "date": "2026-11-27",
         "label": "พฤหัส 27 พ.ย.",
         "sales": 1547.7,
-        "cost": 320.0,
+        "cost": 320,
         "profit": 1227.7
       },
       {
         "date": "2026-11-28",
         "label": "ศุกร์ 28 พ.ย.",
-        "sales": 1057.0,
-        "cost": 145.0,
-        "profit": 912.0
+        "sales": 1057,
+        "cost": 145,
+        "profit": 912
       },
       {
         "date": "2026-11-29",
         "label": "เสาร์ 29 พ.ย.",
         "sales": 1681.1,
-        "cost": 330.0,
+        "cost": 330,
         "profit": 1351.1
       },
       {
         "date": "2026-11-30",
         "label": "อาทิตย์ 30 พ.ย.",
         "sales": 2428.1,
-        "cost": 425.0,
+        "cost": 425,
         "profit": 2003.1
       }
     ],
@@ -3797,57 +3807,57 @@
         "name": "เมนูน้ำชา/นมชมพู/โกโก้",
         "qty": 146,
         "sales": 8814.3,
-        "cost": 2945.0,
+        "cost": 2945,
         "profit": 5869.3
       },
       {
         "name": "โซดา/น้ำเปล่า",
         "qty": 116,
         "sales": 4990.6,
-        "cost": 400.0,
+        "cost": 400,
         "profit": 4590.6
       },
       {
         "name": "มัทชะ",
         "qty": 48,
-        "sales": 3952.0,
-        "cost": 960.0,
-        "profit": 2992.0
+        "sales": 3952,
+        "cost": 960,
+        "profit": 2992
       },
       {
         "name": "ขนม/ปังปิ้ง",
         "qty": 66,
         "sales": 3142.1,
-        "cost": 0.0,
+        "cost": 0,
         "profit": 3142.1
       },
       {
         "name": "ข้าว/เฟรนฟราย/ลูกชิ้นทอด",
         "qty": 39,
         "sales": 2146.1,
-        "cost": 0.0,
+        "cost": 0,
         "profit": 2146.1
       },
       {
         "name": "เมนูปั่น",
         "qty": 17,
-        "sales": 1223.0,
-        "cost": 0.0,
-        "profit": 1223.0
+        "sales": 1223,
+        "cost": 0,
+        "profit": 1223
       },
       {
         "name": "กาแฟ",
         "qty": 25,
         "sales": 1658.5,
-        "cost": 500.0,
+        "cost": 500,
         "profit": 1158.5
       },
       {
         "name": "ศิลปะ",
         "qty": 14,
-        "sales": 617.0,
-        "cost": 311.0,
-        "profit": 306.0
+        "sales": 617,
+        "cost": 311,
+        "profit": 306
       }
     ],
     "products": [
@@ -3855,32 +3865,32 @@
         "name": "ชาเขียว",
         "cat": "เมนูน้ำชา/นมชมพู/โกโก้",
         "qty": 52,
-        "sales": 3019.0,
-        "cost": 1020.0,
-        "profit": 1999.0
+        "sales": 3019,
+        "cost": 1020,
+        "profit": 1999
       },
       {
         "name": "ชาไทยชีส",
         "cat": "เมนูน้ำชา/นมชมพู/โกโก้",
         "qty": 50,
-        "sales": 2891.0,
-        "cost": 980.0,
-        "profit": 1911.0
+        "sales": 2891,
+        "cost": 980,
+        "profit": 1911
       },
       {
         "name": "มัทชะ ลาเต้",
         "cat": "มัทชะ",
         "qty": 36,
-        "sales": 2844.0,
-        "cost": 720.0,
-        "profit": 2124.0
+        "sales": 2844,
+        "cost": 720,
+        "profit": 2124
       },
       {
         "name": "โกโก้",
         "cat": "เมนูน้ำชา/นมชมพู/โกโก้",
         "qty": 31,
         "sales": 2137.3,
-        "cost": 620.0,
+        "cost": 620,
         "profit": 1517.3
       },
       {
@@ -3888,7 +3898,7 @@
         "cat": "โซดา/น้ำเปล่า",
         "qty": 31,
         "sales": 1514.1,
-        "cost": 0.0,
+        "cost": 0,
         "profit": 1514.1
       },
       {
@@ -3896,47 +3906,47 @@
         "cat": "โซดา/น้ำเปล่า",
         "qty": 21,
         "sales": 1024.1,
-        "cost": 0.0,
+        "cost": 0,
         "profit": 1024.1
       },
       {
         "name": "บลูฮาวาย",
         "cat": "โซดา/น้ำเปล่า",
         "qty": 21,
-        "sales": 980.0,
-        "cost": 0.0,
-        "profit": 980.0
+        "sales": 980,
+        "cost": 0,
+        "profit": 980
       },
       {
         "name": "เฟรนฟราย",
         "cat": "ข้าว/เฟรนฟราย/ลูกชิ้นทอด",
         "qty": 20,
         "sales": 975.1,
-        "cost": 0.0,
+        "cost": 0,
         "profit": 975.1
       },
       {
         "name": "ปังเนยนม",
         "cat": "ขนม/ปังปิ้ง",
         "qty": 18,
-        "sales": 450.0,
-        "cost": 0.0,
-        "profit": 450.0
+        "sales": 450,
+        "cost": 0,
+        "profit": 450
       },
       {
         "name": "น้ำเปล่า",
         "cat": "โซดา/น้ำเปล่า",
         "qty": 16,
-        "sales": 160.0,
-        "cost": 0.0,
-        "profit": 160.0
+        "sales": 160,
+        "cost": 0,
+        "profit": 160
       },
       {
         "name": "พีช โซดา",
         "cat": "โซดา/น้ำเปล่า",
         "qty": 16,
         "sales": 773.4,
-        "cost": 400.0,
+        "cost": 400,
         "profit": 373.4
       },
       {
@@ -3944,232 +3954,232 @@
         "cat": "ขนม/ปังปิ้ง",
         "qty": 13,
         "sales": 890.1,
-        "cost": 0.0,
+        "cost": 0,
         "profit": 890.1
       },
       {
         "name": "นมเย็นชมพู",
         "cat": "เมนูน้ำชา/นมชมพู/โกโก้",
         "qty": 13,
-        "sales": 767.0,
-        "cost": 325.0,
-        "profit": 442.0
+        "sales": 767,
+        "cost": 325,
+        "profit": 442
       },
       {
         "name": "จานโปสเตอร์",
         "cat": "ศิลปะ",
         "qty": 13,
-        "sales": 588.0,
-        "cost": 300.0,
-        "profit": 288.0
+        "sales": 588,
+        "cost": 300,
+        "profit": 288
       },
       {
         "name": "ข้าวกระเพราหมูสับไข่ดาว",
         "cat": "ข้าว/เฟรนฟราย/ลูกชิ้นทอด",
         "qty": 12,
-        "sales": 828.0,
-        "cost": 0.0,
-        "profit": 828.0
+        "sales": 828,
+        "cost": 0,
+        "profit": 828
       },
       {
         "name": "ชีสเคกหน้าใหม้",
         "cat": "ขนม/ปังปิ้ง",
         "qty": 12,
-        "sales": 649.0,
-        "cost": 0.0,
-        "profit": 649.0
+        "sales": 649,
+        "cost": 0,
+        "profit": 649
       },
       {
         "name": "แดงโซดา",
         "cat": "โซดา/น้ำเปล่า",
         "qty": 11,
-        "sales": 539.0,
-        "cost": 0.0,
-        "profit": 539.0
+        "sales": 539,
+        "cost": 0,
+        "profit": 539
       },
       {
         "name": "ชาเขียวปั่น",
         "cat": "เมนูปั่น",
         "qty": 7,
-        "sales": 483.0,
-        "cost": 0.0,
-        "profit": 483.0
+        "sales": 483,
+        "cost": 0,
+        "profit": 483
       },
       {
         "name": "อเมริกาโน่",
         "cat": "กาแฟ",
         "qty": 7,
-        "sales": 455.0,
-        "cost": 140.0,
-        "profit": 315.0
+        "sales": 455,
+        "cost": 140,
+        "profit": 315
       },
       {
         "name": "ไส้กรอกแดงทอด",
         "cat": "ข้าว/เฟรนฟราย/ลูกชิ้นทอด",
         "qty": 7,
-        "sales": 343.0,
-        "cost": 0.0,
-        "profit": 343.0
+        "sales": 343,
+        "cost": 0,
+        "profit": 343
       },
       {
         "name": "มัทชะโฟมมะพร้าว",
         "cat": "มัทชะ",
         "qty": 6,
-        "sales": 534.0,
-        "cost": 120.0,
-        "profit": 414.0
+        "sales": 534,
+        "cost": 120,
+        "profit": 414
       },
       {
         "name": "ปังเนยน้ำตาล",
         "cat": "ขนม/ปังปิ้ง",
         "qty": 6,
-        "sales": 150.0,
-        "cost": 0.0,
-        "profit": 150.0
+        "sales": 150,
+        "cost": 0,
+        "profit": 150
       },
       {
         "name": "คาปูชิโน่",
         "cat": "กาแฟ",
         "qty": 5,
         "sales": 318.5,
-        "cost": 100.0,
+        "cost": 100,
         "profit": 218.5
       },
       {
         "name": "ปังเนยโอวัลติน",
         "cat": "ขนม/ปังปิ้ง",
         "qty": 5,
-        "sales": 175.0,
-        "cost": 0.0,
-        "profit": 175.0
+        "sales": 175,
+        "cost": 0,
+        "profit": 175
       },
       {
         "name": "ปังเนยนูเทล่ากล้วย",
         "cat": "ขนม/ปังปิ้ง",
         "qty": 4,
-        "sales": 236.0,
-        "cost": 0.0,
-        "profit": 236.0
+        "sales": 236,
+        "cost": 0,
+        "profit": 236
       },
       {
         "name": "คาราเมลมัคคีอาโต้",
         "cat": "กาแฟ",
         "qty": 4,
-        "sales": 300.0,
-        "cost": 100.0,
-        "profit": 200.0
+        "sales": 300,
+        "cost": 100,
+        "profit": 200
       },
       {
         "name": "มัทชะเอิร์ลเกรย์",
         "cat": "มัทชะ",
         "qty": 4,
-        "sales": 356.0,
-        "cost": 80.0,
-        "profit": 276.0
+        "sales": 356,
+        "cost": 80,
+        "profit": 276
       },
       {
         "name": "โกโก้ปั่น",
         "cat": "เมนูปั่น",
         "qty": 4,
-        "sales": 316.0,
-        "cost": 0.0,
-        "profit": 316.0
+        "sales": 316,
+        "cost": 0,
+        "profit": 316
       },
       {
         "name": "ชีสพายบลูเบอรี่",
         "cat": "ขนม/ปังปิ้ง",
         "qty": 3,
-        "sales": 237.0,
-        "cost": 0.0,
-        "profit": 237.0
+        "sales": 237,
+        "cost": 0,
+        "profit": 237
       },
       {
         "name": "ชีสพายสตอเบอรี่",
         "cat": "ขนม/ปังปิ้ง",
         "qty": 3,
-        "sales": 237.0,
-        "cost": 0.0,
-        "profit": 237.0
+        "sales": 237,
+        "cost": 0,
+        "profit": 237
       },
       {
         "name": "อเมริกาโน่มะพร้าว",
         "cat": "กาแฟ",
         "qty": 3,
-        "sales": 240.0,
-        "cost": 60.0,
-        "profit": 180.0
+        "sales": 240,
+        "cost": 60,
+        "profit": 180
       },
       {
         "name": "ลาเต้",
         "cat": "กาแฟ",
         "qty": 3,
-        "sales": 195.0,
-        "cost": 60.0,
-        "profit": 135.0
+        "sales": 195,
+        "cost": 60,
+        "profit": 135
       },
       {
         "name": "ชาไทยปั่น",
         "cat": "เมนูปั่น",
         "qty": 3,
-        "sales": 207.0,
-        "cost": 0.0,
-        "profit": 207.0
+        "sales": 207,
+        "cost": 0,
+        "profit": 207
       },
       {
         "name": "มัทชะ สตอเบอรี่",
         "cat": "มัทชะ",
         "qty": 2,
-        "sales": 218.0,
-        "cost": 40.0,
-        "profit": 178.0
+        "sales": 218,
+        "cost": 40,
+        "profit": 178
       },
       {
         "name": "ปังเนยวิปครีมกล้วย",
         "cat": "ขนม/ปังปิ้ง",
         "qty": 2,
-        "sales": 118.0,
-        "cost": 0.0,
-        "profit": 118.0
+        "sales": 118,
+        "cost": 0,
+        "profit": 118
       },
       {
         "name": "มอคค่า",
         "cat": "กาแฟ",
         "qty": 2,
-        "sales": 150.0,
-        "cost": 40.0,
-        "profit": 110.0
+        "sales": 150,
+        "cost": 40,
+        "profit": 110
       },
       {
         "name": "โอวัลติน ปั่น",
         "cat": "เมนูปั่น",
         "qty": 2,
-        "sales": 138.0,
-        "cost": 0.0,
-        "profit": 138.0
+        "sales": 138,
+        "cost": 0,
+        "profit": 138
       },
       {
         "name": "ปูนปาสเตอร์เล็ก",
         "cat": "ศิลปะ",
         "qty": 1,
-        "sales": 29.0,
-        "cost": 11.0,
-        "profit": 18.0
+        "sales": 29,
+        "cost": 11,
+        "profit": 18
       },
       {
         "name": "นมสดสตอเบอรี่ปั่น",
         "cat": "เมนูปั่น",
         "qty": 1,
-        "sales": 79.0,
-        "cost": 0.0,
-        "profit": 79.0
+        "sales": 79,
+        "cost": 0,
+        "profit": 79
       },
       {
         "name": "อเมริกาโน่ พีช",
         "cat": "กาแฟ",
         "qty": 1,
-        "sales": 0.0,
-        "cost": 0.0,
-        "profit": 0.0
+        "sales": 0,
+        "cost": 0,
+        "profit": 0
       }
     ]
   }
