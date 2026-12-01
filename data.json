@@ -936,7 +936,7 @@
     },
     {
       "cat": "🍢 หมาล่าปิ้งย่างเสียบไม้",
-      "name": "เพิ่มไม้แป้งเต้าหู้ปิ้งจงกา",
+      "name": "เพิ่มไม้แป้งต๊อกบกกี้",
       "price": 10,
       "cost": 5.25,
       "gross": 4.75,
@@ -2514,16 +2514,6 @@
         "qty": 1
       }
     ],
-    "เพิ่มไม้แป้งเต้าหู้ปิ้งจงกา": [
-      {
-        "ing": "grilledTofuCakeJongka",
-        "qty": 40
-      },
-      {
-        "ing": "skewerStick",
-        "qty": 1
-      }
-    ],
     "เพิ่มไม้เต้าหู้ชีสแช่แข็ง": [
       {
         "ing": "frozenCheeseTofu",
@@ -2538,6 +2528,16 @@
       {
         "ing": "seafoodTofuPuff",
         "qty": 25
+      },
+      {
+        "ing": "skewerStick",
+        "qty": 1
+      }
+    ],
+    "เพิ่มไม้แป้งต๊อกบกกี้": [
+      {
+        "ing": "grilledTofuCakeJongka",
+        "qty": 40
       },
       {
         "ing": "skewerStick",
@@ -3358,7 +3358,7 @@
     },
     {
       "id": "grilledTofuCakeJongka",
-      "label": "จงกา แป้งเต้าหู้ปิ้งแท่งใหญ่ (ต่อ g)",
+      "label": "แป้งต๊อกบกกี้ จงกา (ต่อ g)",
       "type": "solid",
       "packPrice": 127,
       "packSize": 1000,
