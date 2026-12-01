@@ -2346,36 +2346,60 @@
       {
         "ing": "freshMilk",
         "qty": 10
+      },
+      {
+        "ing": "skewerStick",
+        "qty": 10
       }
     ],
     "เพิ่มไม้เห็ดออรินจิ": [
       {
         "ing": "kingOysterMushroom",
         "qty": 40
+      },
+      {
+        "ing": "skewerStick",
+        "qty": 1
       }
     ],
     "เพิ่มไม้บร็อคโคลี่": [
       {
         "ing": "broccoli",
         "qty": 45
+      },
+      {
+        "ing": "skewerStick",
+        "qty": 1
       }
     ],
     "เพิ่มไม้ไส้กรอกแดง": [
       {
         "ing": "redCocktailSausage",
         "qty": 40
+      },
+      {
+        "ing": "skewerStick",
+        "qty": 1
       }
     ],
     "เพิ่มไม้กระเจียบ": [
       {
         "ing": "okra",
         "qty": 60
+      },
+      {
+        "ing": "skewerStick",
+        "qty": 1
       }
     ],
     "เพิ่มไม้ปลาหมึกกรอบ": [
       {
         "ing": "crispySquid",
         "qty": 30
+      },
+      {
+        "ing": "skewerStick",
+        "qty": 1
       }
     ],
     "เพิ่มไม้วากาเมะพันสามชั้น": [
@@ -2386,6 +2410,10 @@
       {
         "ing": "wakameSeaweed",
         "qty": 1.5
+      },
+      {
+        "ing": "skewerStick",
+        "qty": 1
       }
     ],
     "เพิ่มไม้เข็มทองพันสามชั้น": [
@@ -2396,23 +2424,39 @@
       {
         "ing": "enokiMushroom",
         "qty": 14
+      },
+      {
+        "ing": "skewerStick",
+        "qty": 1
       }
     ],
     "เพิ่มไม้หมูสามชั้นเสียบไม้": [
       {
         "ing": "porkBellySliceFresh",
         "qty": 27
+      },
+      {
+        "ing": "skewerStick",
+        "qty": 1
       }
     ],
     "เพิ่มไม้ไส้อ่อนหมู": [
       {
         "ing": "porkIntestine",
         "qty": 40
+      },
+      {
+        "ing": "skewerStick",
+        "qty": 1
       }
     ],
     "เพิ่มไม้เนื้อเสียบไม้ชาวีเล่ส์": [
       {
         "ing": "beefSkewerBudget",
+        "qty": 1
+      },
+      {
+        "ing": "skewerStick",
         "qty": 1
       }
     ]
@@ -3133,7 +3177,7 @@
       "id": "enokiMushroom",
       "label": "เห็ดเข็มทองไทย (ต่อ g)",
       "type": "solid",
-      "packPrice": 75,
+      "packPrice": 58,
       "packSize": 1000,
       "packUnit": "g",
       "yieldMl": null
@@ -3142,7 +3186,7 @@
       "id": "wakameSeaweed",
       "label": "สาหร่ายวากาเมะ เอโร่ (ต่อ g)",
       "type": "solid",
-      "packPrice": 900,
+      "packPrice": 890,
       "packSize": 1000,
       "packUnit": "g",
       "yieldMl": null
@@ -3151,7 +3195,7 @@
       "id": "porkBellySliceFresh",
       "label": "สามชั้นหมูสดสไลซ์ (ต่อ g)",
       "type": "solid",
-      "packPrice": 218,
+      "packPrice": 194,
       "packSize": 1000,
       "packUnit": "g",
       "yieldMl": null
@@ -3169,7 +3213,7 @@
       "id": "okra",
       "label": "กระเจี๊ยบ เอโร่ (ต่อ g)",
       "type": "solid",
-      "packPrice": 65,
+      "packPrice": 76.7,
       "packSize": 1000,
       "packUnit": "g",
       "yieldMl": null
@@ -3178,7 +3222,7 @@
       "id": "kingOysterMushroom",
       "label": "เห็ดนางรมหลวง/ออรินจิ (ต่อ g)",
       "type": "solid",
-      "packPrice": 59,
+      "packPrice": 65,
       "packSize": 1000,
       "packUnit": "g",
       "yieldMl": null
@@ -3187,7 +3231,7 @@
       "id": "porkIntestine",
       "label": "ไส้อ่อนหมูแช่แข็ง (ต่อ g)",
       "type": "solid",
-      "packPrice": 156,
+      "packPrice": 169,
       "packSize": 1000,
       "packUnit": "g",
       "yieldMl": null
@@ -3208,6 +3252,15 @@
       "packPrice": 75,
       "packSize": 1000,
       "packUnit": "g",
+      "yieldMl": null
+    },
+    {
+      "id": "skewerStick",
+      "label": "ไม้เสียบอาหาร 8 นิ้ว (ARO, ต่อไม้)",
+      "type": "solid",
+      "packPrice": 0.17,
+      "packSize": 1,
+      "packUnit": "serving",
       "yieldMl": null
     }
   ],
