@@ -502,7 +502,8 @@
       "grossPct": -10.8,
       "net": -2.74,
       "netPct": -27.4,
-      "note": ""
+      "note": "",
+      "pkgOverride": []
     },
     {
       "cat": "🥤 โซดา",
@@ -2857,7 +2858,7 @@
       "id": "waterBottle",
       "label": "น้ำดื่มขวด",
       "type": "each",
-      "packPrice": 0,
+      "packPrice": 7,
       "packSize": null,
       "packUnit": null,
       "yieldMl": 1
