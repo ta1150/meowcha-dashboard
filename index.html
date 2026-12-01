@@ -185,6 +185,7 @@
     <button data-view="ingredients">วัตถุดิบ &amp; เบส</button>
     <button data-view="stock">สต็อกวัตถุดิบ</button>
     <button data-view="fixed">ต้นทุนคงที่ (ประมาณการ)</button>
+    <button data-view="sales">📈 ยอดขายจริง</button>
   </nav>
   <div class="spacer"></div>
   <div class="toolbar">
@@ -201,6 +202,7 @@
   <div id="view-ingredients" style="display:none"></div>
   <div id="view-stock" style="display:none"></div>
   <div id="view-fixed" style="display:none"></div>
+  <div id="view-sales" style="display:none"></div>
 </main>
 
 <footer>
@@ -232,6 +234,7 @@ const FIXED_COST_FIELDS = [
   {key:"depreciation",  label:"ค่าเสื่อมอุปกรณ์/เดือน", unit:"บาท"},
 ];
 const FIXED_COSTS_SEED = Object.fromEntries(FIXED_COST_FIELDS.map(f => [f.key, 0]));
+const SALES_SEED = {"month": "พฤศจิกายน 2569", "daysOpen": 14, "startDate": "17 พ.ย. 2569", "totalSales": 26964.0, "totalRefund": 350.0, "totalDiscount": 70.4, "totalNet": 26543.6, "totalCost": 5116.0, "totalProfit": 21427.6, "daily": [{"date": "2026-11-17", "label": "จันทร์ 17 พ.ย.", "sales": 2981.0, "cost": 716.0, "profit": 2265.0}, {"date": "2026-11-18", "label": "อังคาร 18 พ.ย.", "sales": 2684.0, "cost": 510.0, "profit": 2174.0}, {"date": "2026-11-19", "label": "พุธ 19 พ.ย.", "sales": 1933.0, "cost": 395.0, "profit": 1538.0}, {"date": "2026-11-20", "label": "พฤหัส 20 พ.ย.", "sales": 2920.0, "cost": 570.0, "profit": 2350.0}, {"date": "2026-11-21", "label": "ศุกร์ 21 พ.ย.", "sales": 2149.4, "cost": 480.0, "profit": 1669.4}, {"date": "2026-11-22", "label": "เสาร์ 22 พ.ย.", "sales": 1828.1, "cost": 325.0, "profit": 1503.1}, {"date": "2026-11-23", "label": "อาทิตย์ 23 พ.ย.", "sales": 1687.0, "cost": 265.0, "profit": 1422.0}, {"date": "2026-11-24", "label": "จันทร์ 24 พ.ย.", "sales": 1009.0, "cost": 235.0, "profit": 774.0}, {"date": "2026-11-25", "label": "อังคาร 25 พ.ย.", "sales": 1123.0, "cost": 170.0, "profit": 953.0}, {"date": "2026-11-26", "label": "พุธ 26 พ.ย.", "sales": 1515.2, "cost": 230.0, "profit": 1285.2}, {"date": "2026-11-27", "label": "พฤหัส 27 พ.ย.", "sales": 1547.7, "cost": 320.0, "profit": 1227.7}, {"date": "2026-11-28", "label": "ศุกร์ 28 พ.ย.", "sales": 1057.0, "cost": 145.0, "profit": 912.0}, {"date": "2026-11-29", "label": "เสาร์ 29 พ.ย.", "sales": 1681.1, "cost": 330.0, "profit": 1351.1}, {"date": "2026-11-30", "label": "อาทิตย์ 30 พ.ย.", "sales": 2428.1, "cost": 425.0, "profit": 2003.1}], "category": [{"name": "เมนูน้ำชา/นมชมพู/โกโก้", "qty": 146, "sales": 8814.3, "cost": 2945.0, "profit": 5869.3}, {"name": "โซดา/น้ำเปล่า", "qty": 116, "sales": 4990.6, "cost": 400.0, "profit": 4590.6}, {"name": "มัทชะ", "qty": 48, "sales": 3952.0, "cost": 960.0, "profit": 2992.0}, {"name": "ขนม/ปังปิ้ง", "qty": 66, "sales": 3142.1, "cost": 0.0, "profit": 3142.1}, {"name": "ข้าว/เฟรนฟราย/ลูกชิ้นทอด", "qty": 39, "sales": 2146.1, "cost": 0.0, "profit": 2146.1}, {"name": "เมนูปั่น", "qty": 17, "sales": 1223.0, "cost": 0.0, "profit": 1223.0}, {"name": "กาแฟ", "qty": 25, "sales": 1658.5, "cost": 500.0, "profit": 1158.5}, {"name": "ศิลปะ", "qty": 14, "sales": 617.0, "cost": 311.0, "profit": 306.0}], "products": [{"name": "ชาเขียว", "cat": "เมนูน้ำชา/นมชมพู/โกโก้", "qty": 52, "sales": 3019.0, "cost": 1020.0, "profit": 1999.0}, {"name": "ชาไทยชีส", "cat": "เมนูน้ำชา/นมชมพู/โกโก้", "qty": 50, "sales": 2891.0, "cost": 980.0, "profit": 1911.0}, {"name": "มัทชะ ลาเต้", "cat": "มัทชะ", "qty": 36, "sales": 2844.0, "cost": 720.0, "profit": 2124.0}, {"name": "โกโก้", "cat": "เมนูน้ำชา/นมชมพู/โกโก้", "qty": 31, "sales": 2137.3, "cost": 620.0, "profit": 1517.3}, {"name": "ลิ้นจี่โซดา", "cat": "โซดา/น้ำเปล่า", "qty": 31, "sales": 1514.1, "cost": 0.0, "profit": 1514.1}, {"name": "สตอเบอรี่โซดา", "cat": "โซดา/น้ำเปล่า", "qty": 21, "sales": 1024.1, "cost": 0.0, "profit": 1024.1}, {"name": "บลูฮาวาย", "cat": "โซดา/น้ำเปล่า", "qty": 21, "sales": 980.0, "cost": 0.0, "profit": 980.0}, {"name": "เฟรนฟราย", "cat": "ข้าว/เฟรนฟราย/ลูกชิ้นทอด", "qty": 20, "sales": 975.1, "cost": 0.0, "profit": 975.1}, {"name": "ปังเนยนม", "cat": "ขนม/ปังปิ้ง", "qty": 18, "sales": 450.0, "cost": 0.0, "profit": 450.0}, {"name": "น้ำเปล่า", "cat": "โซดา/น้ำเปล่า", "qty": 16, "sales": 160.0, "cost": 0.0, "profit": 160.0}, {"name": "พีช โซดา", "cat": "โซดา/น้ำเปล่า", "qty": 16, "sales": 773.4, "cost": 400.0, "profit": 373.4}, {"name": "พุดดิ้ง", "cat": "ขนม/ปังปิ้ง", "qty": 13, "sales": 890.1, "cost": 0.0, "profit": 890.1}, {"name": "นมเย็นชมพู", "cat": "เมนูน้ำชา/นมชมพู/โกโก้", "qty": 13, "sales": 767.0, "cost": 325.0, "profit": 442.0}, {"name": "จานโปสเตอร์", "cat": "ศิลปะ", "qty": 13, "sales": 588.0, "cost": 300.0, "profit": 288.0}, {"name": "ข้าวกระเพราหมูสับไข่ดาว", "cat": "ข้าว/เฟรนฟราย/ลูกชิ้นทอด", "qty": 12, "sales": 828.0, "cost": 0.0, "profit": 828.0}, {"name": "ชีสเคกหน้าใหม้", "cat": "ขนม/ปังปิ้ง", "qty": 12, "sales": 649.0, "cost": 0.0, "profit": 649.0}, {"name": "แดงโซดา", "cat": "โซดา/น้ำเปล่า", "qty": 11, "sales": 539.0, "cost": 0.0, "profit": 539.0}, {"name": "ชาเขียวปั่น", "cat": "เมนูปั่น", "qty": 7, "sales": 483.0, "cost": 0.0, "profit": 483.0}, {"name": "อเมริกาโน่", "cat": "กาแฟ", "qty": 7, "sales": 455.0, "cost": 140.0, "profit": 315.0}, {"name": "ไส้กรอกแดงทอด", "cat": "ข้าว/เฟรนฟราย/ลูกชิ้นทอด", "qty": 7, "sales": 343.0, "cost": 0.0, "profit": 343.0}, {"name": "มัทชะโฟมมะพร้าว", "cat": "มัทชะ", "qty": 6, "sales": 534.0, "cost": 120.0, "profit": 414.0}, {"name": "ปังเนยน้ำตาล", "cat": "ขนม/ปังปิ้ง", "qty": 6, "sales": 150.0, "cost": 0.0, "profit": 150.0}, {"name": "คาปูชิโน่", "cat": "กาแฟ", "qty": 5, "sales": 318.5, "cost": 100.0, "profit": 218.5}, {"name": "ปังเนยโอวัลติน", "cat": "ขนม/ปังปิ้ง", "qty": 5, "sales": 175.0, "cost": 0.0, "profit": 175.0}, {"name": "ปังเนยนูเทล่ากล้วย", "cat": "ขนม/ปังปิ้ง", "qty": 4, "sales": 236.0, "cost": 0.0, "profit": 236.0}, {"name": "คาราเมลมัคคีอาโต้", "cat": "กาแฟ", "qty": 4, "sales": 300.0, "cost": 100.0, "profit": 200.0}, {"name": "มัทชะเอิร์ลเกรย์", "cat": "มัทชะ", "qty": 4, "sales": 356.0, "cost": 80.0, "profit": 276.0}, {"name": "โกโก้ปั่น", "cat": "เมนูปั่น", "qty": 4, "sales": 316.0, "cost": 0.0, "profit": 316.0}, {"name": "ชีสพายบลูเบอรี่", "cat": "ขนม/ปังปิ้ง", "qty": 3, "sales": 237.0, "cost": 0.0, "profit": 237.0}, {"name": "ชีสพายสตอเบอรี่", "cat": "ขนม/ปังปิ้ง", "qty": 3, "sales": 237.0, "cost": 0.0, "profit": 237.0}, {"name": "อเมริกาโน่มะพร้าว", "cat": "กาแฟ", "qty": 3, "sales": 240.0, "cost": 60.0, "profit": 180.0}, {"name": "ลาเต้", "cat": "กาแฟ", "qty": 3, "sales": 195.0, "cost": 60.0, "profit": 135.0}, {"name": "ชาไทยปั่น", "cat": "เมนูปั่น", "qty": 3, "sales": 207.0, "cost": 0.0, "profit": 207.0}, {"name": "มัทชะ สตอเบอรี่", "cat": "มัทชะ", "qty": 2, "sales": 218.0, "cost": 40.0, "profit": 178.0}, {"name": "ปังเนยวิปครีมกล้วย", "cat": "ขนม/ปังปิ้ง", "qty": 2, "sales": 118.0, "cost": 0.0, "profit": 118.0}, {"name": "มอคค่า", "cat": "กาแฟ", "qty": 2, "sales": 150.0, "cost": 40.0, "profit": 110.0}, {"name": "โอวัลติน ปั่น", "cat": "เมนูปั่น", "qty": 2, "sales": 138.0, "cost": 0.0, "profit": 138.0}, {"name": "ปูนปาสเตอร์เล็ก", "cat": "ศิลปะ", "qty": 1, "sales": 29.0, "cost": 11.0, "profit": 18.0}, {"name": "นมสดสตอเบอรี่ปั่น", "cat": "เมนูปั่น", "qty": 1, "sales": 79.0, "cost": 0.0, "profit": 79.0}, {"name": "อเมริกาโน่ พีช", "cat": "กาแฟ", "qty": 1, "sales": 0.0, "cost": 0.0, "profit": 0.0}]};
 
 const TARGET_COST_PCT = 30; // เป้าหมาย: ต้นทุนไม่เกิน 30% ของราคาขาย
 
@@ -356,6 +359,7 @@ function applyRemoteState(data){
   if(data.bases) bases = data.bases;
   if(data.pkgProfiles) pkgProfiles = data.pkgProfiles;
   if(data.fixedCosts) fixedCosts = Object.assign({}, FIXED_COSTS_SEED, data.fixedCosts);
+  if(data.sales) { SALES_SEED_RUNTIME = data.sales; }
   localStorage.setItem('meowcha_menu', JSON.stringify(menu));
   localStorage.setItem('meowcha_stock', JSON.stringify(stock));
   localStorage.setItem('meowcha_recipes', JSON.stringify(recipes));
@@ -383,6 +387,7 @@ let recipes = load('meowcha_recipes', RECIPES_SEED);
 let pkgProfiles = load('meowcha_pkgProfiles', PKG_PROFILES_SEED);
 // fixed monthly costs (estimate only) — merged over seed so every field always exists
 let fixedCosts = Object.assign({}, FIXED_COSTS_SEED, load('meowcha_fixedCosts', FIXED_COSTS_SEED));
+let SALES_SEED_RUNTIME = null;
 let openRecipeIdx = null; // which menu row's recipe editor is expanded
 let openBaseId = null;    // which base card is expanded (ingredients view)
 let openPkgCat = null;    // which category's packaging card is expanded (menu view)
@@ -1070,6 +1075,107 @@ function renderFixed(){
   }));
 }
 
+/* ================= SALES (actual POS data) ================= */
+function renderSales(){
+  const el = document.getElementById('view-sales');
+  const s = SALES_SEED_RUNTIME || SALES_SEED;
+  if(!s){ el.innerHTML = '<div class="recipe-box">ยังไม่มีข้อมูลยอดขายจริง</div>'; return; }
+
+  const profitPct = (s.totalNet>0 ? (s.totalProfit/s.totalNet*100) : 0).toFixed(1);
+  const avgPerDay = (s.totalNet / s.daysOpen);
+
+  // ---- day-of-week aggregation ----
+  const dow = ['อาทิตย์','จันทร์','อังคาร','พุธ','พฤหัสบดี','ศุกร์','เสาร์'];
+  const dowAgg = {}; dow.forEach(d => dowAgg[d] = {sum:0,count:0});
+  s.daily.forEach(r => {
+    const d = new Date(r.date + 'T00:00:00');
+    const name = dow[d.getDay()];
+    dowAgg[name].sum += r.sales; dowAgg[name].count++;
+  });
+
+  let html = `<div class="recipe-box" style="margin-bottom:14px;background:var(--warn-bg);border-color:var(--warn);color:var(--ink);font-size:13px;">
+    📊 ข้อมูลจาก POS จริง เดือน${s.month} (เปิดร้าน ${s.startDate} — รวม ${s.daysOpen} วันที่มียอดขาย) — ไม่ผูกกับต้นทุน/สูตรอัตโนมัติ ใช้เทียบดูเฉยๆ
+  </div>`;
+
+  html += `<div class="stats">
+    <div class="stat"><div class="v">${fmt(s.totalNet)}</div><div class="l">ยอดขายสุทธิ (บาท)</div></div>
+    <div class="stat"><div class="v">${fmt(s.totalProfit)}</div><div class="l">กำไรรวม (บาท)</div></div>
+    <div class="stat"><div class="v">${profitPct}%</div><div class="l">Margin เฉลี่ย</div></div>
+    <div class="stat"><div class="v">${fmt(avgPerDay)}</div><div class="l">ยอดขายเฉลี่ย/วัน (บาท)</div></div>
+  </div>`;
+
+  // ---- daily trend bars ----
+  const maxSale = Math.max(...s.daily.map(r=>r.sales));
+  html += `<div class="cat-group"><div class="cat-title">📅 ยอดขายรายวัน</div><div class="recipe-box">`;
+  s.daily.forEach(r => {
+    const pct = maxSale>0 ? (r.sales/maxSale*100) : 0;
+    html += `<div style="display:flex;align-items:center;gap:8px;margin:4px 0;font-size:13px;">
+      <div style="width:120px;flex-shrink:0;">${r.label}</div>
+      <div style="flex:1;background:var(--chip-bg,#eee);border-radius:4px;overflow:hidden;height:18px;">
+        <div style="width:${pct}%;background:var(--accent,#1c10a8);height:100%;"></div>
+      </div>
+      <div style="width:90px;text-align:right;flex-shrink:0;">${fmt(r.sales)}฿</div>
+    </div>`;
+  });
+  html += `</div></div>`;
+
+  // ---- day-of-week averages ----
+  html += `<div class="cat-group"><div class="cat-title">🗓️ ยอดขายเฉลี่ยตามวันในสัปดาห์</div>
+    <div class="table-wrap"><table><thead><tr><th>วัน</th><th class="num">จำนวนครั้ง</th><th class="num">ยอดขายเฉลี่ย/วัน</th></tr></thead><tbody>`;
+  const dowOrdered = ['จันทร์','อังคาร','พุธ','พฤหัสบดี','ศุกร์','เสาร์','อาทิตย์'];
+  let bestDow = null, bestAvg = -1;
+  dowOrdered.forEach(d => {
+    const a = dowAgg[d];
+    const avg = a.count>0 ? a.sum/a.count : 0;
+    if(avg > bestAvg){ bestAvg = avg; bestDow = d; }
+  });
+  dowOrdered.forEach(d => {
+    const a = dowAgg[d];
+    const avg = a.count>0 ? a.sum/a.count : 0;
+    const isBest = d === bestDow && a.count>0;
+    html += `<tr style="${isBest?'background:var(--good-bg,#e6f7e6);':''}"><td class="name-cell">${d}${isBest?' 🏆':''}</td><td class="num">${a.count}</td><td class="num">${a.count>0?fmt(avg)+'฿':'-'}</td></tr>`;
+  });
+  html += `</tbody></table></div></div>`;
+
+  // ---- category breakdown ----
+  html += `<div class="cat-group"><div class="cat-title">📂 ยอดขายแยกตามหมวดหมู่</div>
+    <div class="table-wrap"><table><thead><tr><th>หมวด</th><th class="num">จำนวนที่ขาย</th><th class="num">ยอดขายสุทธิ</th><th class="num">กำไร</th></tr></thead><tbody>`;
+  s.category.slice().sort((a,b)=>b.sales-a.sales).forEach(c => {
+    html += `<tr><td class="name-cell">${c.name}</td><td class="num">${c.qty}</td><td class="num">${fmt(c.sales)}฿</td><td class="num">${fmt(c.profit)}฿</td></tr>`;
+  });
+  html += `</tbody></table></div></div>`;
+
+  // ---- product table with low-seller flag + theoretical margin compare ----
+  const menuByName = {};
+  menu.forEach(m => { menuByName[m.name.trim()] = m; });
+  html += `<div class="cat-group"><div class="cat-title">🏆 ยอดขายรายสินค้า (เทียบกับ Margin ตามทฤษฎี)</div>
+    <div class="table-wrap"><table><thead><tr><th>สินค้า</th><th>หมวด</th><th class="num">จำนวนที่ขาย</th><th class="num">ยอดขายสุทธิ</th><th class="num">Margin จริง</th><th class="num">Margin ตามทฤษฎี</th><th>สถานะ</th></tr></thead><tbody>`;
+  s.products.slice().sort((a,b)=>b.qty-a.qty).forEach(p => {
+    const actualMarginPct = p.sales>0 ? ((p.profit/p.sales)*100).toFixed(1) : '-';
+    let theoName = null;
+    for(const key in menuByName){
+      if(key.indexOf(p.name) !== -1 || p.name.indexOf(key) !== -1){ theoName = key; break; }
+    }
+    const theo = theoName ? menuByName[theoName] : null;
+    const theoMargin = theo ? theo.netPct : null;
+    let status = '';
+    if(p.qty < 5) status = '<span style="color:#c0392b;font-weight:600;">⚠️ ขายน้อย</span>';
+    else if(p.qty >= 30) status = '<span style="color:#1c7c1c;font-weight:600;">🔥 ขายดี</span>';
+    html += `<tr>
+      <td class="name-cell">${p.name}</td>
+      <td style="font-size:12px;color:var(--ink-muted)">${p.cat}</td>
+      <td class="num">${p.qty}</td>
+      <td class="num">${fmt(p.sales)}฿</td>
+      <td class="num">${actualMarginPct}%</td>
+      <td class="num">${theoMargin!=null ? theoMargin+'%' : '-'}</td>
+      <td>${status}</td>
+    </tr>`;
+  });
+  html += `</tbody></table></div></div>`;
+
+  el.innerHTML = html;
+}
+
 /* ================= NAV / GLOBAL ================= */
 let currentView = 'menu';
 function switchView(v){
@@ -1079,8 +1185,10 @@ function switchView(v){
   document.getElementById('view-ingredients').style.display = v === 'ingredients' ? '' : 'none';
   document.getElementById('view-stock').style.display = v === 'stock' ? '' : 'none';
   document.getElementById('view-fixed').style.display = v === 'fixed' ? '' : 'none';
+  document.getElementById('view-sales').style.display = v === 'sales' ? '' : 'none';
   // menu cost now depends directly on raw prices (packaging/ice) edited in another tab
   if(v === 'menu') renderMenu(document.getElementById('search').value);
+  if(v === 'sales') renderSales();
 }
 document.querySelectorAll('nav.tabs button').forEach(b => {
   b.addEventListener('click', () => switchView(b.dataset.view));
