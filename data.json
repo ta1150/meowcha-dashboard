@@ -343,11 +343,11 @@
       "cat": "🧋 ชา/นมสด",
       "name": "Thai tea (ชาไทยชีส)",
       "price": 59,
-      "cost": 9.53,
-      "gross": 40.75,
-      "grossPct": 69.1,
-      "net": 39.08,
-      "netPct": 66.2,
+      "cost": 15.25,
+      "gross": 43.75,
+      "grossPct": 74.2,
+      "net": 43.75,
+      "netPct": 74.2,
       "note": ""
     },
     {
@@ -365,11 +365,11 @@
       "cat": "🧋 ชา/นมสด",
       "name": "Green Tea (ชาเขียวชีส)",
       "price": 59,
-      "cost": 9.89,
-      "gross": 39.7,
-      "grossPct": 67.3,
-      "net": 38.04,
-      "netPct": 64.5,
+      "cost": 15.61,
+      "gross": 43.39,
+      "grossPct": 73.5,
+      "net": 43.39,
+      "netPct": 73.5,
       "note": ""
     },
     {
