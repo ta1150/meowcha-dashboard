@@ -186,6 +186,7 @@
     <button data-view="stock">สต็อกวัตถุดิบ</button>
     <button data-view="fixed">ต้นทุนคงที่ (ประมาณการ)</button>
     <button data-view="sales">📈 ยอดขายจริง</button>
+    <button data-view="expenses">💸 รายจ่าย</button>
   </nav>
   <div class="spacer"></div>
   <div class="toolbar">
@@ -203,6 +204,7 @@
   <div id="view-stock" style="display:none"></div>
   <div id="view-fixed" style="display:none"></div>
   <div id="view-sales" style="display:none"></div>
+  <div id="view-expenses" style="display:none"></div>
 </main>
 
 <footer>
@@ -300,6 +302,22 @@ const GH_TOKEN = atob(GH_TOKEN_OBF).split('').reverse().join('');
 const GH_REPO = "ta1150/meowcha-dashboard";
 const GH_PATH = "data.json";
 const GH_API = `https://api.github.com/repos/${GH_REPO}/contents/${GH_PATH}`;
+const GH_LEDGER_PATH = "ledger.json";
+const GH_LEDGER_API = `https://api.github.com/repos/${GH_REPO}/contents/${GH_LEDGER_PATH}`;
+let LEDGER_RUNTIME = null; // {expenses:[...], income:[...], meta:{...}}
+
+async function fetchLedgerState(){
+  try{
+    const res = await fetch(GH_LEDGER_API, {
+      headers: { Authorization: `token ${GH_TOKEN}`, Accept: 'application/vnd.github+json' },
+      cache: 'no-store',
+    });
+    if(!res.ok) return null;
+    const json = await res.json();
+    const text = b64decodeUtf8(json.content.replace(/\n/g, ''));
+    return JSON.parse(text);
+  }catch(e){ return null; }
+}
 let ghSha = null;        // last known file sha, for optimistic-concurrency updates
 let syncTimer = null;
 let syncing = false;
@@ -1220,6 +1238,78 @@ function renderSales(){
   el.innerHTML = html;
 }
 
+/* ================= EXPENSES (ledger.json, fed by Telegram receipt bot) ================= */
+function renderExpenses(){
+  const el = document.getElementById('view-expenses');
+  const ledger = LEDGER_RUNTIME;
+  if(!ledger || !ledger.expenses){ el.innerHTML = '<div class="recipe-box">ยังไม่มีข้อมูลรายจ่าย (หรือโหลดไม่สำเร็จ — ลองกดรีเฟรช)</div>'; return; }
+
+  const expenses = ledger.expenses.slice().sort((a,b) => new Date(b.ts) - new Date(a.ts));
+  const now = new Date();
+  const todayStr = now.toISOString().slice(0,10);
+  const startOfWeek = new Date(now); startOfWeek.setDate(now.getDate() - ((now.getDay()+6)%7)); startOfWeek.setHours(0,0,0,0);
+  const startOfMonth = new Date(now.getFullYear(), now.getMonth(), 1);
+
+  let totalToday=0, totalWeek=0, totalMonth=0, totalAll=0;
+  const catMonth = {};
+  expenses.forEach(e => {
+    const d = new Date(e.ts);
+    totalAll += e.amount;
+    if(d.toISOString().slice(0,10) === todayStr) totalToday += e.amount;
+    if(d >= startOfWeek) totalWeek += e.amount;
+    if(d >= startOfMonth){
+      totalMonth += e.amount;
+      catMonth[e.category] = (catMonth[e.category]||0) + e.amount;
+    }
+  });
+
+  let html = `<div class="recipe-box" style="margin-bottom:14px;background:var(--warn-bg);border-color:var(--warn);color:var(--ink);font-size:13px;">
+    💸 ข้อมูลรายจ่ายจากสลิป/บิลที่ส่งเข้ากลุ่ม Telegram (บันทึกโดยผู้ช่วย AI) — กดปุ่มรีเฟรชเพื่อดึงรายการล่าสุด
+    <button class="btn" id="refreshExpensesBtn" style="margin-left:10px;">🔄 รีเฟรช</button>
+  </div>`;
+
+  html += `<div class="stats">
+    <div class="stat"><div class="v">${fmt(totalToday)}</div><div class="l">รายจ่ายวันนี้ (บาท)</div></div>
+    <div class="stat"><div class="v">${fmt(totalWeek)}</div><div class="l">รายจ่ายสัปดาห์นี้ (บาท)</div></div>
+    <div class="stat"><div class="v">${fmt(totalMonth)}</div><div class="l">รายจ่ายเดือนนี้ (บาท)</div></div>
+    <div class="stat"><div class="v">${fmt(totalAll)}</div><div class="l">รายจ่ายรวมทั้งหมด (บาท)</div></div>
+  </div>`;
+
+  // ---- category breakdown (this month) ----
+  html += `<div class="cat-group"><div class="cat-title">📂 รายจ่ายเดือนนี้แยกตามหมวด</div>
+    <div class="table-wrap"><table><thead><tr><th>หมวด</th><th class="num">ยอดรวม</th></tr></thead><tbody>`;
+  Object.entries(catMonth).sort((a,b)=>b[1]-a[1]).forEach(([cat,amt]) => {
+    html += `<tr><td class="name-cell">${cat}</td><td class="num">${fmt(amt)}฿</td></tr>`;
+  });
+  if(Object.keys(catMonth).length === 0) html += `<tr><td colspan="2" style="text-align:center;color:var(--ink-muted)">ไม่มีรายจ่ายเดือนนี้</td></tr>`;
+  html += `</tbody></table></div></div>`;
+
+  // ---- full transaction list ----
+  html += `<div class="cat-group"><div class="cat-title">🧾 รายการรายจ่ายทั้งหมด (ล่าสุดก่อน)</div>
+    <div class="table-wrap"><table><thead><tr><th>วันที่</th><th>ผู้ขาย/ผู้รับ</th><th>รายการ</th><th>หมวด</th><th class="num">จำนวนเงิน</th></tr></thead><tbody>`;
+  expenses.forEach(e => {
+    const d = new Date(e.ts);
+    const dateStr = d.toLocaleDateString('th-TH', {day:'2-digit',month:'2-digit',year:'numeric'}) + ' ' + d.toLocaleTimeString('th-TH',{hour:'2-digit',minute:'2-digit'});
+    html += `<tr>
+      <td style="font-size:12px;white-space:nowrap;">${dateStr}</td>
+      <td class="name-cell">${e.vendor||''}</td>
+      <td style="font-size:12px;">${e.items||''}</td>
+      <td style="font-size:12px;color:var(--ink-muted)">${e.category||''}</td>
+      <td class="num">${fmt(e.amount)}฿</td>
+    </tr>`;
+  });
+  html += `</tbody></table></div></div>`;
+
+  el.innerHTML = html;
+  const refreshBtn = document.getElementById('refreshExpensesBtn');
+  if(refreshBtn) refreshBtn.addEventListener('click', async () => {
+    refreshBtn.textContent = '🔄 กำลังโหลด...';
+    const fresh = await fetchLedgerState();
+    if(fresh) LEDGER_RUNTIME = fresh;
+    renderExpenses();
+  });
+}
+
 /* ================= NAV / GLOBAL ================= */
 let currentView = 'menu';
 function switchView(v){
@@ -1230,9 +1320,11 @@ function switchView(v){
   document.getElementById('view-stock').style.display = v === 'stock' ? '' : 'none';
   document.getElementById('view-fixed').style.display = v === 'fixed' ? '' : 'none';
   document.getElementById('view-sales').style.display = v === 'sales' ? '' : 'none';
+  document.getElementById('view-expenses').style.display = v === 'expenses' ? '' : 'none';
   // menu cost now depends directly on raw prices (packaging/ice) edited in another tab
   if(v === 'menu') renderMenu(document.getElementById('search').value);
   if(v === 'sales') renderSales();
+  if(v === 'expenses') renderExpenses();
 }
 document.querySelectorAll('nav.tabs button').forEach(b => {
   b.addEventListener('click', () => switchView(b.dataset.view));
@@ -1329,6 +1421,8 @@ renderFixed();
 (async () => {
   const remote = await fetchRemoteState();
   if(remote){ applyRemoteState(remote); renderAll(); }
+  const ledger = await fetchLedgerState();
+  if(ledger){ LEDGER_RUNTIME = ledger; if(currentView === 'expenses') renderExpenses(); }
 })();
 </script>
 </body>
