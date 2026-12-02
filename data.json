@@ -989,14 +989,25 @@
       "note": "ต่อไม้ ขายแยกได้ 10฿"
     },
     {
-      "cat": "🧋 ชา/นมสด",
-      "name": "นมสดสตรอว์เบอร์รี่",
-      "price": 69,
-      "cost": 15.78,
-      "gross": 53.22,
-      "grossPct": 77.1,
-      "net": 53.22,
-      "netPct": 77.1,
+      "cat": "🍞 ขนมปังปิ้ง",
+      "name": "เนยสตอเบอร์รี่",
+      "price": 35,
+      "cost": 0,
+      "gross": 0,
+      "grossPct": 0,
+      "net": 0,
+      "netPct": 0,
+      "note": ""
+    },
+    {
+      "cat": "🍞 ขนมปังปิ้ง",
+      "name": "เนยวิปครีมสตอเบอร์รี่",
+      "price": 59,
+      "cost": 0,
+      "gross": 0,
+      "grossPct": 0,
+      "net": 0,
+      "netPct": 0,
       "note": ""
     }
   ],
@@ -2574,6 +2585,38 @@
       {
         "ing": "skewerStick",
         "qty": 1
+      }
+    ],
+    "เนยสตอเบอร์รี่": [
+      {
+        "ing": "breadLoaf4lb",
+        "qty": 1
+      },
+      {
+        "ing": "butterSolid",
+        "qty": 10
+      },
+      {
+        "ing": "strawberrySyrup",
+        "qty": 20
+      }
+    ],
+    "เนยวิปครีมสตอเบอร์รี่": [
+      {
+        "ing": "breadLoaf4lb",
+        "qty": 1
+      },
+      {
+        "ing": "butterSolid",
+        "qty": 10
+      },
+      {
+        "ing": "whipCreamDreamy",
+        "qty": 25
+      },
+      {
+        "ing": "strawberrySyrup",
+        "qty": 20
       }
     ]
   },
