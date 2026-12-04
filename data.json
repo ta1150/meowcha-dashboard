@@ -331,6 +331,497 @@
       "photo": "data:image/jpeg;base64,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"
     }
   ],
+  "sales": {
+    "month": "พฤศจิกายน 2569",
+    "daysOpen": 14,
+    "startDate": "17 พ.ย. 2569",
+    "totalSales": 26964,
+    "totalRefund": 350,
+    "totalDiscount": 70.4,
+    "totalNet": 26543.6,
+    "totalCost": 5116,
+    "totalProfit": 21427.6,
+    "daily": [
+      {
+        "date": "2026-11-17",
+        "label": "จันทร์ 17 พ.ย.",
+        "sales": 2981,
+        "cost": 716,
+        "profit": 2265
+      },
+      {
+        "date": "2026-11-18",
+        "label": "อังคาร 18 พ.ย.",
+        "sales": 2684,
+        "cost": 510,
+        "profit": 2174
+      },
+      {
+        "date": "2026-11-19",
+        "label": "พุธ 19 พ.ย.",
+        "sales": 1933,
+        "cost": 395,
+        "profit": 1538
+      },
+      {
+        "date": "2026-11-20",
+        "label": "พฤหัส 20 พ.ย.",
+        "sales": 2920,
+        "cost": 570,
+        "profit": 2350
+      },
+      {
+        "date": "2026-11-21",
+        "label": "ศุกร์ 21 พ.ย.",
+        "sales": 2149.4,
+        "cost": 480,
+        "profit": 1669.4
+      },
+      {
+        "date": "2026-11-22",
+        "label": "เสาร์ 22 พ.ย.",
+        "sales": 1828.1,
+        "cost": 325,
+        "profit": 1503.1
+      },
+      {
+        "date": "2026-11-23",
+        "label": "อาทิตย์ 23 พ.ย.",
+        "sales": 1687,
+        "cost": 265,
+        "profit": 1422
+      },
+      {
+        "date": "2026-11-24",
+        "label": "จันทร์ 24 พ.ย.",
+        "sales": 1009,
+        "cost": 235,
+        "profit": 774
+      },
+      {
+        "date": "2026-11-25",
+        "label": "อังคาร 25 พ.ย.",
+        "sales": 1123,
+        "cost": 170,
+        "profit": 953
+      },
+      {
+        "date": "2026-11-26",
+        "label": "พุธ 26 พ.ย.",
+        "sales": 1515.2,
+        "cost": 230,
+        "profit": 1285.2
+      },
+      {
+        "date": "2026-11-27",
+        "label": "พฤหัส 27 พ.ย.",
+        "sales": 1547.7,
+        "cost": 320,
+        "profit": 1227.7
+      },
+      {
+        "date": "2026-11-28",
+        "label": "ศุกร์ 28 พ.ย.",
+        "sales": 1057,
+        "cost": 145,
+        "profit": 912
+      },
+      {
+        "date": "2026-11-29",
+        "label": "เสาร์ 29 พ.ย.",
+        "sales": 1681.1,
+        "cost": 330,
+        "profit": 1351.1
+      },
+      {
+        "date": "2026-11-30",
+        "label": "อาทิตย์ 30 พ.ย.",
+        "sales": 2428.1,
+        "cost": 425,
+        "profit": 2003.1
+      }
+    ],
+    "category": [
+      {
+        "name": "เมนูน้ำชา/นมชมพู/โกโก้",
+        "qty": 146,
+        "sales": 8814.3,
+        "cost": 2945,
+        "profit": 5869.3
+      },
+      {
+        "name": "โซดา/น้ำเปล่า",
+        "qty": 116,
+        "sales": 4990.6,
+        "cost": 400,
+        "profit": 4590.6
+      },
+      {
+        "name": "มัทชะ",
+        "qty": 48,
+        "sales": 3952,
+        "cost": 960,
+        "profit": 2992
+      },
+      {
+        "name": "ขนม/ปังปิ้ง",
+        "qty": 66,
+        "sales": 3142.1,
+        "cost": 0,
+        "profit": 3142.1
+      },
+      {
+        "name": "ข้าว/เฟรนฟราย/ลูกชิ้นทอด",
+        "qty": 39,
+        "sales": 2146.1,
+        "cost": 0,
+        "profit": 2146.1
+      },
+      {
+        "name": "เมนูปั่น",
+        "qty": 17,
+        "sales": 1223,
+        "cost": 0,
+        "profit": 1223
+      },
+      {
+        "name": "กาแฟ",
+        "qty": 25,
+        "sales": 1658.5,
+        "cost": 500,
+        "profit": 1158.5
+      },
+      {
+        "name": "ศิลปะ",
+        "qty": 14,
+        "sales": 617,
+        "cost": 311,
+        "profit": 306
+      }
+    ],
+    "products": [
+      {
+        "name": "ชาเขียว",
+        "cat": "เมนูน้ำชา/นมชมพู/โกโก้",
+        "qty": 52,
+        "sales": 3019,
+        "cost": 1020,
+        "profit": 1999
+      },
+      {
+        "name": "ชาไทยชีส",
+        "cat": "เมนูน้ำชา/นมชมพู/โกโก้",
+        "qty": 50,
+        "sales": 2891,
+        "cost": 980,
+        "profit": 1911
+      },
+      {
+        "name": "มัทชะ ลาเต้",
+        "cat": "มัทชะ",
+        "qty": 36,
+        "sales": 2844,
+        "cost": 720,
+        "profit": 2124
+      },
+      {
+        "name": "โกโก้",
+        "cat": "เมนูน้ำชา/นมชมพู/โกโก้",
+        "qty": 31,
+        "sales": 2137.3,
+        "cost": 620,
+        "profit": 1517.3
+      },
+      {
+        "name": "ลิ้นจี่โซดา",
+        "cat": "โซดา/น้ำเปล่า",
+        "qty": 31,
+        "sales": 1514.1,
+        "cost": 0,
+        "profit": 1514.1
+      },
+      {
+        "name": "สตอเบอรี่โซดา",
+        "cat": "โซดา/น้ำเปล่า",
+        "qty": 21,
+        "sales": 1024.1,
+        "cost": 0,
+        "profit": 1024.1
+      },
+      {
+        "name": "บลูฮาวาย",
+        "cat": "โซดา/น้ำเปล่า",
+        "qty": 21,
+        "sales": 980,
+        "cost": 0,
+        "profit": 980
+      },
+      {
+        "name": "เฟรนฟราย",
+        "cat": "ข้าว/เฟรนฟราย/ลูกชิ้นทอด",
+        "qty": 20,
+        "sales": 975.1,
+        "cost": 0,
+        "profit": 975.1
+      },
+      {
+        "name": "ปังเนยนม",
+        "cat": "ขนม/ปังปิ้ง",
+        "qty": 18,
+        "sales": 450,
+        "cost": 0,
+        "profit": 450
+      },
+      {
+        "name": "น้ำเปล่า",
+        "cat": "โซดา/น้ำเปล่า",
+        "qty": 16,
+        "sales": 160,
+        "cost": 0,
+        "profit": 160
+      },
+      {
+        "name": "พีช โซดา",
+        "cat": "โซดา/น้ำเปล่า",
+        "qty": 16,
+        "sales": 773.4,
+        "cost": 400,
+        "profit": 373.4
+      },
+      {
+        "name": "พุดดิ้ง",
+        "cat": "ขนม/ปังปิ้ง",
+        "qty": 13,
+        "sales": 890.1,
+        "cost": 0,
+        "profit": 890.1
+      },
+      {
+        "name": "นมเย็นชมพู",
+        "cat": "เมนูน้ำชา/นมชมพู/โกโก้",
+        "qty": 13,
+        "sales": 767,
+        "cost": 325,
+        "profit": 442
+      },
+      {
+        "name": "จานโปสเตอร์",
+        "cat": "ศิลปะ",
+        "qty": 13,
+        "sales": 588,
+        "cost": 300,
+        "profit": 288
+      },
+      {
+        "name": "ข้าวกระเพราหมูสับไข่ดาว",
+        "cat": "ข้าว/เฟรนฟราย/ลูกชิ้นทอด",
+        "qty": 12,
+        "sales": 828,
+        "cost": 0,
+        "profit": 828
+      },
+      {
+        "name": "ชีสเคกหน้าใหม้",
+        "cat": "ขนม/ปังปิ้ง",
+        "qty": 12,
+        "sales": 649,
+        "cost": 0,
+        "profit": 649
+      },
+      {
+        "name": "แดงโซดา",
+        "cat": "โซดา/น้ำเปล่า",
+        "qty": 11,
+        "sales": 539,
+        "cost": 0,
+        "profit": 539
+      },
+      {
+        "name": "ชาเขียวปั่น",
+        "cat": "เมนูปั่น",
+        "qty": 7,
+        "sales": 483,
+        "cost": 0,
+        "profit": 483
+      },
+      {
+        "name": "อเมริกาโน่",
+        "cat": "กาแฟ",
+        "qty": 7,
+        "sales": 455,
+        "cost": 140,
+        "profit": 315
+      },
+      {
+        "name": "ไส้กรอกแดงทอด",
+        "cat": "ข้าว/เฟรนฟราย/ลูกชิ้นทอด",
+        "qty": 7,
+        "sales": 343,
+        "cost": 0,
+        "profit": 343
+      },
+      {
+        "name": "มัทชะโฟมมะพร้าว",
+        "cat": "มัทชะ",
+        "qty": 6,
+        "sales": 534,
+        "cost": 120,
+        "profit": 414
+      },
+      {
+        "name": "ปังเนยน้ำตาล",
+        "cat": "ขนม/ปังปิ้ง",
+        "qty": 6,
+        "sales": 150,
+        "cost": 0,
+        "profit": 150
+      },
+      {
+        "name": "คาปูชิโน่",
+        "cat": "กาแฟ",
+        "qty": 5,
+        "sales": 318.5,
+        "cost": 100,
+        "profit": 218.5
+      },
+      {
+        "name": "ปังเนยโอวัลติน",
+        "cat": "ขนม/ปังปิ้ง",
+        "qty": 5,
+        "sales": 175,
+        "cost": 0,
+        "profit": 175
+      },
+      {
+        "name": "ปังเนยนูเทล่ากล้วย",
+        "cat": "ขนม/ปังปิ้ง",
+        "qty": 4,
+        "sales": 236,
+        "cost": 0,
+        "profit": 236
+      },
+      {
+        "name": "คาราเมลมัคคีอาโต้",
+        "cat": "กาแฟ",
+        "qty": 4,
+        "sales": 300,
+        "cost": 100,
+        "profit": 200
+      },
+      {
+        "name": "มัทชะเอิร์ลเกรย์",
+        "cat": "มัทชะ",
+        "qty": 4,
+        "sales": 356,
+        "cost": 80,
+        "profit": 276
+      },
+      {
+        "name": "โกโก้ปั่น",
+        "cat": "เมนูปั่น",
+        "qty": 4,
+        "sales": 316,
+        "cost": 0,
+        "profit": 316
+      },
+      {
+        "name": "ชีสพายบลูเบอรี่",
+        "cat": "ขนม/ปังปิ้ง",
+        "qty": 3,
+        "sales": 237,
+        "cost": 0,
+        "profit": 237
+      },
+      {
+        "name": "ชีสพายสตอเบอรี่",
+        "cat": "ขนม/ปังปิ้ง",
+        "qty": 3,
+        "sales": 237,
+        "cost": 0,
+        "profit": 237
+      },
+      {
+        "name": "อเมริกาโน่มะพร้าว",
+        "cat": "กาแฟ",
+        "qty": 3,
+        "sales": 240,
+        "cost": 60,
+        "profit": 180
+      },
+      {
+        "name": "ลาเต้",
+        "cat": "กาแฟ",
+        "qty": 3,
+        "sales": 195,
+        "cost": 60,
+        "profit": 135
+      },
+      {
+        "name": "ชาไทยปั่น",
+        "cat": "เมนูปั่น",
+        "qty": 3,
+        "sales": 207,
+        "cost": 0,
+        "profit": 207
+      },
+      {
+        "name": "มัทชะ สตอเบอรี่",
+        "cat": "มัทชะ",
+        "qty": 2,
+        "sales": 218,
+        "cost": 40,
+        "profit": 178
+      },
+      {
+        "name": "ปังเนยวิปครีมกล้วย",
+        "cat": "ขนม/ปังปิ้ง",
+        "qty": 2,
+        "sales": 118,
+        "cost": 0,
+        "profit": 118
+      },
+      {
+        "name": "มอคค่า",
+        "cat": "กาแฟ",
+        "qty": 2,
+        "sales": 150,
+        "cost": 40,
+        "profit": 110
+      },
+      {
+        "name": "โอวัลติน ปั่น",
+        "cat": "เมนูปั่น",
+        "qty": 2,
+        "sales": 138,
+        "cost": 0,
+        "profit": 138
+      },
+      {
+        "name": "ปูนปาสเตอร์เล็ก",
+        "cat": "ศิลปะ",
+        "qty": 1,
+        "sales": 29,
+        "cost": 11,
+        "profit": 18
+      },
+      {
+        "name": "นมสดสตอเบอรี่ปั่น",
+        "cat": "เมนูปั่น",
+        "qty": 1,
+        "sales": 79,
+        "cost": 0,
+        "profit": 79
+      },
+      {
+        "name": "อเมริกาโน่ พีช",
+        "cat": "กาแฟ",
+        "qty": 1,
+        "sales": 0,
+        "cost": 0,
+        "profit": 0
+      }
+    ]
+  },
   "menu": [
     {
       "cat": "☕ กาแฟ",
@@ -1164,9 +1655,9 @@
       "price": 10,
       "cost": 4.5,
       "gross": 5.5,
-      "grossPct": 55.0,
+      "grossPct": 55,
       "net": 5.5,
-      "netPct": 55.0,
+      "netPct": 55,
       "note": "สำหรับปังเนย"
     },
     {
@@ -1195,10 +1686,10 @@
       "cat": "➕ ท็อปปิ้งเสริม",
       "name": "เพิ่มวิปครีม",
       "price": 15,
-      "cost": 10.0,
-      "gross": 5.0,
+      "cost": 10,
+      "gross": 5,
       "grossPct": 33.3,
-      "net": 5.0,
+      "net": 5,
       "netPct": 33.3,
       "note": "สำหรับปังเนย"
     },
@@ -2270,10 +2761,6 @@
       {
         "ing": "condensedMilk",
         "qty": 35
-      },
-      {
-        "ing": "plainSyrup",
-        "qty": 10
       },
       {
         "ing": "strawberrySyrup",
@@ -4115,496 +4602,5 @@
     "water": 0,
     "depreciation": 0
   },
-  "updatedAt": "2026-11-20T16:56:37.346Z",
-  "sales": {
-    "month": "พฤศจิกายน 2569",
-    "daysOpen": 14,
-    "startDate": "17 พ.ย. 2569",
-    "totalSales": 26964,
-    "totalRefund": 350,
-    "totalDiscount": 70.4,
-    "totalNet": 26543.6,
-    "totalCost": 5116,
-    "totalProfit": 21427.6,
-    "daily": [
-      {
-        "date": "2026-11-17",
-        "label": "จันทร์ 17 พ.ย.",
-        "sales": 2981,
-        "cost": 716,
-        "profit": 2265
-      },
-      {
-        "date": "2026-11-18",
-        "label": "อังคาร 18 พ.ย.",
-        "sales": 2684,
-        "cost": 510,
-        "profit": 2174
-      },
-      {
-        "date": "2026-11-19",
-        "label": "พุธ 19 พ.ย.",
-        "sales": 1933,
-        "cost": 395,
-        "profit": 1538
-      },
-      {
-        "date": "2026-11-20",
-        "label": "พฤหัส 20 พ.ย.",
-        "sales": 2920,
-        "cost": 570,
-        "profit": 2350
-      },
-      {
-        "date": "2026-11-21",
-        "label": "ศุกร์ 21 พ.ย.",
-        "sales": 2149.4,
-        "cost": 480,
-        "profit": 1669.4
-      },
-      {
-        "date": "2026-11-22",
-        "label": "เสาร์ 22 พ.ย.",
-        "sales": 1828.1,
-        "cost": 325,
-        "profit": 1503.1
-      },
-      {
-        "date": "2026-11-23",
-        "label": "อาทิตย์ 23 พ.ย.",
-        "sales": 1687,
-        "cost": 265,
-        "profit": 1422
-      },
-      {
-        "date": "2026-11-24",
-        "label": "จันทร์ 24 พ.ย.",
-        "sales": 1009,
-        "cost": 235,
-        "profit": 774
-      },
-      {
-        "date": "2026-11-25",
-        "label": "อังคาร 25 พ.ย.",
-        "sales": 1123,
-        "cost": 170,
-        "profit": 953
-      },
-      {
-        "date": "2026-11-26",
-        "label": "พุธ 26 พ.ย.",
-        "sales": 1515.2,
-        "cost": 230,
-        "profit": 1285.2
-      },
-      {
-        "date": "2026-11-27",
-        "label": "พฤหัส 27 พ.ย.",
-        "sales": 1547.7,
-        "cost": 320,
-        "profit": 1227.7
-      },
-      {
-        "date": "2026-11-28",
-        "label": "ศุกร์ 28 พ.ย.",
-        "sales": 1057,
-        "cost": 145,
-        "profit": 912
-      },
-      {
-        "date": "2026-11-29",
-        "label": "เสาร์ 29 พ.ย.",
-        "sales": 1681.1,
-        "cost": 330,
-        "profit": 1351.1
-      },
-      {
-        "date": "2026-11-30",
-        "label": "อาทิตย์ 30 พ.ย.",
-        "sales": 2428.1,
-        "cost": 425,
-        "profit": 2003.1
-      }
-    ],
-    "category": [
-      {
-        "name": "เมนูน้ำชา/นมชมพู/โกโก้",
-        "qty": 146,
-        "sales": 8814.3,
-        "cost": 2945,
-        "profit": 5869.3
-      },
-      {
-        "name": "โซดา/น้ำเปล่า",
-        "qty": 116,
-        "sales": 4990.6,
-        "cost": 400,
-        "profit": 4590.6
-      },
-      {
-        "name": "มัทชะ",
-        "qty": 48,
-        "sales": 3952,
-        "cost": 960,
-        "profit": 2992
-      },
-      {
-        "name": "ขนม/ปังปิ้ง",
-        "qty": 66,
-        "sales": 3142.1,
-        "cost": 0,
-        "profit": 3142.1
-      },
-      {
-        "name": "ข้าว/เฟรนฟราย/ลูกชิ้นทอด",
-        "qty": 39,
-        "sales": 2146.1,
-        "cost": 0,
-        "profit": 2146.1
-      },
-      {
-        "name": "เมนูปั่น",
-        "qty": 17,
-        "sales": 1223,
-        "cost": 0,
-        "profit": 1223
-      },
-      {
-        "name": "กาแฟ",
-        "qty": 25,
-        "sales": 1658.5,
-        "cost": 500,
-        "profit": 1158.5
-      },
-      {
-        "name": "ศิลปะ",
-        "qty": 14,
-        "sales": 617,
-        "cost": 311,
-        "profit": 306
-      }
-    ],
-    "products": [
-      {
-        "name": "ชาเขียว",
-        "cat": "เมนูน้ำชา/นมชมพู/โกโก้",
-        "qty": 52,
-        "sales": 3019,
-        "cost": 1020,
-        "profit": 1999
-      },
-      {
-        "name": "ชาไทยชีส",
-        "cat": "เมนูน้ำชา/นมชมพู/โกโก้",
-        "qty": 50,
-        "sales": 2891,
-        "cost": 980,
-        "profit": 1911
-      },
-      {
-        "name": "มัทชะ ลาเต้",
-        "cat": "มัทชะ",
-        "qty": 36,
-        "sales": 2844,
-        "cost": 720,
-        "profit": 2124
-      },
-      {
-        "name": "โกโก้",
-        "cat": "เมนูน้ำชา/นมชมพู/โกโก้",
-        "qty": 31,
-        "sales": 2137.3,
-        "cost": 620,
-        "profit": 1517.3
-      },
-      {
-        "name": "ลิ้นจี่โซดา",
-        "cat": "โซดา/น้ำเปล่า",
-        "qty": 31,
-        "sales": 1514.1,
-        "cost": 0,
-        "profit": 1514.1
-      },
-      {
-        "name": "สตอเบอรี่โซดา",
-        "cat": "โซดา/น้ำเปล่า",
-        "qty": 21,
-        "sales": 1024.1,
-        "cost": 0,
-        "profit": 1024.1
-      },
-      {
-        "name": "บลูฮาวาย",
-        "cat": "โซดา/น้ำเปล่า",
-        "qty": 21,
-        "sales": 980,
-        "cost": 0,
-        "profit": 980
-      },
-      {
-        "name": "เฟรนฟราย",
-        "cat": "ข้าว/เฟรนฟราย/ลูกชิ้นทอด",
-        "qty": 20,
-        "sales": 975.1,
-        "cost": 0,
-        "profit": 975.1
-      },
-      {
-        "name": "ปังเนยนม",
-        "cat": "ขนม/ปังปิ้ง",
-        "qty": 18,
-        "sales": 450,
-        "cost": 0,
-        "profit": 450
-      },
-      {
-        "name": "น้ำเปล่า",
-        "cat": "โซดา/น้ำเปล่า",
-        "qty": 16,
-        "sales": 160,
-        "cost": 0,
-        "profit": 160
-      },
-      {
-        "name": "พีช โซดา",
-        "cat": "โซดา/น้ำเปล่า",
-        "qty": 16,
-        "sales": 773.4,
-        "cost": 400,
-        "profit": 373.4
-      },
-      {
-        "name": "พุดดิ้ง",
-        "cat": "ขนม/ปังปิ้ง",
-        "qty": 13,
-        "sales": 890.1,
-        "cost": 0,
-        "profit": 890.1
-      },
-      {
-        "name": "นมเย็นชมพู",
-        "cat": "เมนูน้ำชา/นมชมพู/โกโก้",
-        "qty": 13,
-        "sales": 767,
-        "cost": 325,
-        "profit": 442
-      },
-      {
-        "name": "จานโปสเตอร์",
-        "cat": "ศิลปะ",
-        "qty": 13,
-        "sales": 588,
-        "cost": 300,
-        "profit": 288
-      },
-      {
-        "name": "ข้าวกระเพราหมูสับไข่ดาว",
-        "cat": "ข้าว/เฟรนฟราย/ลูกชิ้นทอด",
-        "qty": 12,
-        "sales": 828,
-        "cost": 0,
-        "profit": 828
-      },
-      {
-        "name": "ชีสเคกหน้าใหม้",
-        "cat": "ขนม/ปังปิ้ง",
-        "qty": 12,
-        "sales": 649,
-        "cost": 0,
-        "profit": 649
-      },
-      {
-        "name": "แดงโซดา",
-        "cat": "โซดา/น้ำเปล่า",
-        "qty": 11,
-        "sales": 539,
-        "cost": 0,
-        "profit": 539
-      },
-      {
-        "name": "ชาเขียวปั่น",
-        "cat": "เมนูปั่น",
-        "qty": 7,
-        "sales": 483,
-        "cost": 0,
-        "profit": 483
-      },
-      {
-        "name": "อเมริกาโน่",
-        "cat": "กาแฟ",
-        "qty": 7,
-        "sales": 455,
-        "cost": 140,
-        "profit": 315
-      },
-      {
-        "name": "ไส้กรอกแดงทอด",
-        "cat": "ข้าว/เฟรนฟราย/ลูกชิ้นทอด",
-        "qty": 7,
-        "sales": 343,
-        "cost": 0,
-        "profit": 343
-      },
-      {
-        "name": "มัทชะโฟมมะพร้าว",
-        "cat": "มัทชะ",
-        "qty": 6,
-        "sales": 534,
-        "cost": 120,
-        "profit": 414
-      },
-      {
-        "name": "ปังเนยน้ำตาล",
-        "cat": "ขนม/ปังปิ้ง",
-        "qty": 6,
-        "sales": 150,
-        "cost": 0,
-        "profit": 150
-      },
-      {
-        "name": "คาปูชิโน่",
-        "cat": "กาแฟ",
-        "qty": 5,
-        "sales": 318.5,
-        "cost": 100,
-        "profit": 218.5
-      },
-      {
-        "name": "ปังเนยโอวัลติน",
-        "cat": "ขนม/ปังปิ้ง",
-        "qty": 5,
-        "sales": 175,
-        "cost": 0,
-        "profit": 175
-      },
-      {
-        "name": "ปังเนยนูเทล่ากล้วย",
-        "cat": "ขนม/ปังปิ้ง",
-        "qty": 4,
-        "sales": 236,
-        "cost": 0,
-        "profit": 236
-      },
-      {
-        "name": "คาราเมลมัคคีอาโต้",
-        "cat": "กาแฟ",
-        "qty": 4,
-        "sales": 300,
-        "cost": 100,
-        "profit": 200
-      },
-      {
-        "name": "มัทชะเอิร์ลเกรย์",
-        "cat": "มัทชะ",
-        "qty": 4,
-        "sales": 356,
-        "cost": 80,
-        "profit": 276
-      },
-      {
-        "name": "โกโก้ปั่น",
-        "cat": "เมนูปั่น",
-        "qty": 4,
-        "sales": 316,
-        "cost": 0,
-        "profit": 316
-      },
-      {
-        "name": "ชีสพายบลูเบอรี่",
-        "cat": "ขนม/ปังปิ้ง",
-        "qty": 3,
-        "sales": 237,
-        "cost": 0,
-        "profit": 237
-      },
-      {
-        "name": "ชีสพายสตอเบอรี่",
-        "cat": "ขนม/ปังปิ้ง",
-        "qty": 3,
-        "sales": 237,
-        "cost": 0,
-        "profit": 237
-      },
-      {
-        "name": "อเมริกาโน่มะพร้าว",
-        "cat": "กาแฟ",
-        "qty": 3,
-        "sales": 240,
-        "cost": 60,
-        "profit": 180
-      },
-      {
-        "name": "ลาเต้",
-        "cat": "กาแฟ",
-        "qty": 3,
-        "sales": 195,
-        "cost": 60,
-        "profit": 135
-      },
-      {
-        "name": "ชาไทยปั่น",
-        "cat": "เมนูปั่น",
-        "qty": 3,
-        "sales": 207,
-        "cost": 0,
-        "profit": 207
-      },
-      {
-        "name": "มัทชะ สตอเบอรี่",
-        "cat": "มัทชะ",
-        "qty": 2,
-        "sales": 218,
-        "cost": 40,
-        "profit": 178
-      },
-      {
-        "name": "ปังเนยวิปครีมกล้วย",
-        "cat": "ขนม/ปังปิ้ง",
-        "qty": 2,
-        "sales": 118,
-        "cost": 0,
-        "profit": 118
-      },
-      {
-        "name": "มอคค่า",
-        "cat": "กาแฟ",
-        "qty": 2,
-        "sales": 150,
-        "cost": 40,
-        "profit": 110
-      },
-      {
-        "name": "โอวัลติน ปั่น",
-        "cat": "เมนูปั่น",
-        "qty": 2,
-        "sales": 138,
-        "cost": 0,
-        "profit": 138
-      },
-      {
-        "name": "ปูนปาสเตอร์เล็ก",
-        "cat": "ศิลปะ",
-        "qty": 1,
-        "sales": 29,
-        "cost": 11,
-        "profit": 18
-      },
-      {
-        "name": "นมสดสตอเบอรี่ปั่น",
-        "cat": "เมนูปั่น",
-        "qty": 1,
-        "sales": 79,
-        "cost": 0,
-        "profit": 79
-      },
-      {
-        "name": "อเมริกาโน่ พีช",
-        "cat": "กาแฟ",
-        "qty": 1,
-        "sales": 0,
-        "cost": 0,
-        "profit": 0
-      }
-    ]
-  }
+  "updatedAt": "2026-12-04T13:59:32.648Z"
 }
