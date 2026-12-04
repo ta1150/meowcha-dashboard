@@ -289,6 +289,26 @@
       "category": "วัตถุดิบ",
       "reported_by": "D. Marcio",
       "raw_note": "Receipt No. 00051674419, TXN 260800516744191"
+    },
+    {
+      "id": "520da95a-2d77-4359-9bcb-05bf0df7b5fa",
+      "ts": "2026-12-04T12:04:00+07:00",
+      "amount": 265.0,
+      "vendor": "THE UP STORE",
+      "items": "ถาดเหลี่ยมตื้น SUS410 40x30x2 x5, ส้อมจิ้มผลไม้ 100ชิ้น x1",
+      "category": "บรรจุภัณฑ์",
+      "reported_by": "D. Marcio",
+      "raw_note": "เลขที่ 260412010018"
+    },
+    {
+      "id": "5237c070-b2b7-4ee0-be28-b0e22872c123",
+      "ts": "2026-12-04T19:21:00+07:00",
+      "amount": 338.0,
+      "vendor": "Shopee - maxcio_rocco",
+      "items": "บลูเบอรี่ ท็อปปิ้ง พร้อมเนื้อผลไม้แท้ Emwe[M307] x1 + อีก 1 รายการ",
+      "category": "วัตถุดิบ",
+      "reported_by": "D. Marcio",
+      "raw_note": "สั่งซื้อผ่าน Shopee (ยืนยันจ่ายแล้วโดยบอส), คาดว่าจะได้รับ 5-6 ธ.ค."
     }
   ],
   "income": [],
