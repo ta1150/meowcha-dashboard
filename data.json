@@ -820,7 +820,7 @@
     {
       "cat": "🥤 เมนูปั่น",
       "name": "โอวัลตินปั่น",
-      "price": 79,
+      "price": 69,
       "cost": 10.59,
       "gross": 68.41,
       "grossPct": 86.6,
@@ -1079,6 +1079,83 @@
       "grossPct": 67.8,
       "net": 26.44,
       "netPct": 67.8,
+      "note": ""
+    },
+    {
+      "cat": "🧋 ชา/นมสด",
+      "name": "Thai tea Coconut",
+      "price": 59,
+      "cost": 0,
+      "gross": 0,
+      "grossPct": 0,
+      "net": 0,
+      "netPct": 0,
+      "note": "ไม่ใส่นมสด"
+    },
+    {
+      "cat": "🧋 ชา/นมสด",
+      "name": "ชาไทยมะพร้าวนมสด",
+      "price": 59,
+      "cost": 0,
+      "gross": 0,
+      "grossPct": 0,
+      "net": 0,
+      "netPct": 0,
+      "note": "ใส่นมสด"
+    },
+    {
+      "cat": "🧋 ชา/นมสด",
+      "name": "Green Tea Coconut",
+      "price": 59,
+      "cost": 0,
+      "gross": 0,
+      "grossPct": 0,
+      "net": 0,
+      "netPct": 0,
+      "note": "ไม่ใส่นมสด"
+    },
+    {
+      "cat": "🧋 ชา/นมสด",
+      "name": "ชาเขียวมะพร้าวนมสด",
+      "price": 59,
+      "cost": 0,
+      "gross": 0,
+      "grossPct": 0,
+      "net": 0,
+      "netPct": 0,
+      "note": "ใส่นมสด"
+    },
+    {
+      "cat": "🧋 ชา/นมสด",
+      "name": "Strawberry Cocoa",
+      "price": 75,
+      "cost": 0,
+      "gross": 0,
+      "grossPct": 0,
+      "net": 0,
+      "netPct": 0,
+      "note": ""
+    },
+    {
+      "cat": "🧋 ชา/นมสด",
+      "name": "ชาเขียวสตอเบอร์รี่",
+      "price": 69,
+      "cost": 0,
+      "gross": 0,
+      "grossPct": 0,
+      "net": 0,
+      "netPct": 0,
+      "note": ""
+    },
+    {
+      "cat": "🧋 ชา/นมสด",
+      "name": "ชาไทยสตอเบอร์รี่",
+      "price": 69,
+      "cost": 0,
+      "gross": 0,
+      "grossPct": 0,
+      "net": 0,
+      "netPct": 0,
       "note": ""
     }
   ],
@@ -2702,6 +2779,124 @@
       {
         "ing": "nutellaSpread",
         "qty": 20
+      }
+    ],
+    "Thai tea Coconut": [
+      {
+        "ing": "base_thaitea",
+        "qty": 100
+      },
+      {
+        "ing": "mikawaCoconutSquash",
+        "qty": 30
+      },
+      {
+        "ing": "base_milkmix",
+        "qty": 60
+      }
+    ],
+    "ชาไทยมะพร้าวนมสด": [
+      {
+        "ing": "base_thaitea",
+        "qty": 100
+      },
+      {
+        "ing": "mikawaCoconutSquash",
+        "qty": 30
+      },
+      {
+        "ing": "base_milkmix",
+        "qty": 60
+      },
+      {
+        "ing": "freshMilk",
+        "qty": 10
+      }
+    ],
+    "Green Tea Coconut": [
+      {
+        "ing": "base_greentea",
+        "qty": 100
+      },
+      {
+        "ing": "mikawaCoconutSquash",
+        "qty": 30
+      },
+      {
+        "ing": "base_milkmix",
+        "qty": 60
+      }
+    ],
+    "ชาเขียวมะพร้าวนมสด": [
+      {
+        "ing": "base_greentea",
+        "qty": 100
+      },
+      {
+        "ing": "mikawaCoconutSquash",
+        "qty": 30
+      },
+      {
+        "ing": "base_milkmix",
+        "qty": 60
+      },
+      {
+        "ing": "freshMilk",
+        "qty": 10
+      }
+    ],
+    "Strawberry Cocoa": [
+      {
+        "ing": "base_cocoasauce",
+        "qty": 100
+      },
+      {
+        "ing": "strawberrySyrup",
+        "qty": 20
+      },
+      {
+        "ing": "base_milkmix",
+        "qty": 60
+      },
+      {
+        "ing": "freshMilk",
+        "qty": 10
+      }
+    ],
+    "ชาเขียวสตอเบอร์รี่": [
+      {
+        "ing": "base_greentea",
+        "qty": 100
+      },
+      {
+        "ing": "strawberrySyrup",
+        "qty": 20
+      },
+      {
+        "ing": "base_milkmix",
+        "qty": 60
+      },
+      {
+        "ing": "freshMilk",
+        "qty": 10
+      }
+    ],
+    "ชาไทยสตอเบอร์รี่": [
+      {
+        "ing": "base_thaitea",
+        "qty": 100
+      },
+      {
+        "ing": "strawberrySyrup",
+        "qty": 20
+      },
+      {
+        "ing": "base_milkmix",
+        "qty": 60
+      },
+      {
+        "ing": "freshMilk",
+        "qty": 10
       }
     ]
   },
