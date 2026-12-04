@@ -3230,7 +3230,7 @@
     },
     {
       "id": "riceServing",
-      "label": "ข้าวสวย/ข้าวญี่ปุ่น (ต่อที่)",
+      "label": "ข้าวสวย (ข้าวไทย ต่อที่)",
       "type": "solid",
       "packPrice": 5,
       "packSize": 1,
