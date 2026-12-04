@@ -1074,11 +1074,11 @@
       "cat": "🍞 ขนมปังปิ้ง",
       "name": "เนยนูเทล่า",
       "price": 39,
-      "cost": 0,
-      "gross": 0,
-      "grossPct": 0,
-      "net": 0,
-      "netPct": 0,
+      "cost": 12.56,
+      "gross": 26.44,
+      "grossPct": 67.8,
+      "net": 26.44,
+      "netPct": 67.8,
       "note": ""
     }
   ],
