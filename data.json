@@ -1069,6 +1069,17 @@
       "net": 41.85,
       "netPct": 70.9,
       "note": ""
+    },
+    {
+      "cat": "🍞 ขนมปังปิ้ง",
+      "name": "เนยนูเทล่า",
+      "price": 39,
+      "cost": 0,
+      "gross": 0,
+      "grossPct": 0,
+      "net": 0,
+      "netPct": 0,
+      "note": ""
     }
   ],
   "stock": [
@@ -2676,6 +2687,20 @@
       },
       {
         "ing": "strawberrySyrup",
+        "qty": 20
+      }
+    ],
+    "เนยนูเทล่า": [
+      {
+        "ing": "breadLoaf4lb",
+        "qty": 1
+      },
+      {
+        "ing": "butterSolid",
+        "qty": 10
+      },
+      {
+        "ing": "nutellaSpread",
         "qty": 20
       }
     ]
