@@ -1085,78 +1085,122 @@
       "cat": "🧋 ชา/นมสด",
       "name": "Thai tea Coconut",
       "price": 59,
-      "cost": 0,
-      "gross": 0,
-      "grossPct": 0,
-      "net": 0,
-      "netPct": 0,
+      "cost": 14.34,
+      "gross": 44.66,
+      "grossPct": 75.7,
+      "net": 44.66,
+      "netPct": 75.7,
       "note": "ไม่ใส่นมสด"
     },
     {
       "cat": "🧋 ชา/นมสด",
       "name": "ชาไทยมะพร้าวนมสด",
       "price": 59,
-      "cost": 0,
-      "gross": 0,
-      "grossPct": 0,
-      "net": 0,
-      "netPct": 0,
+      "cost": 14.87,
+      "gross": 44.13,
+      "grossPct": 74.8,
+      "net": 44.13,
+      "netPct": 74.8,
       "note": "ใส่นมสด"
     },
     {
       "cat": "🧋 ชา/นมสด",
       "name": "Green Tea Coconut",
       "price": 59,
-      "cost": 0,
-      "gross": 0,
-      "grossPct": 0,
-      "net": 0,
-      "netPct": 0,
+      "cost": 14.7,
+      "gross": 44.3,
+      "grossPct": 75.1,
+      "net": 44.3,
+      "netPct": 75.1,
       "note": "ไม่ใส่นมสด"
     },
     {
       "cat": "🧋 ชา/นมสด",
       "name": "ชาเขียวมะพร้าวนมสด",
       "price": 59,
-      "cost": 0,
-      "gross": 0,
-      "grossPct": 0,
-      "net": 0,
-      "netPct": 0,
+      "cost": 15.23,
+      "gross": 43.77,
+      "grossPct": 74.2,
+      "net": 43.77,
+      "netPct": 74.2,
       "note": "ใส่นมสด"
     },
     {
       "cat": "🧋 ชา/นมสด",
       "name": "Strawberry Cocoa",
       "price": 75,
-      "cost": 0,
-      "gross": 0,
-      "grossPct": 0,
-      "net": 0,
-      "netPct": 0,
+      "cost": 19.32,
+      "gross": 55.68,
+      "grossPct": 74.2,
+      "net": 55.68,
+      "netPct": 74.2,
       "note": ""
     },
     {
       "cat": "🧋 ชา/นมสด",
       "name": "ชาเขียวสตอเบอร์รี่",
       "price": 69,
-      "cost": 0,
-      "gross": 0,
-      "grossPct": 0,
-      "net": 0,
-      "netPct": 0,
+      "cost": 13.96,
+      "gross": 55.04,
+      "grossPct": 79.8,
+      "net": 55.04,
+      "netPct": 79.8,
       "note": ""
     },
     {
       "cat": "🧋 ชา/นมสด",
       "name": "ชาไทยสตอเบอร์รี่",
       "price": 69,
+      "cost": 13.6,
+      "gross": 55.4,
+      "grossPct": 80.3,
+      "net": 55.4,
+      "netPct": 80.3,
+      "note": ""
+    },
+    {
+      "cat": "➕ ท็อปปิ้งเสริม",
+      "name": "เพิ่มกล้วย",
+      "price": 10,
       "cost": 0,
       "gross": 0,
       "grossPct": 0,
       "net": 0,
       "netPct": 0,
-      "note": ""
+      "note": "สำหรับปังเนย"
+    },
+    {
+      "cat": "➕ ท็อปปิ้งเสริม",
+      "name": "เพิ่มโอวัลติน",
+      "price": 10,
+      "cost": 0,
+      "gross": 0,
+      "grossPct": 0,
+      "net": 0,
+      "netPct": 0,
+      "note": "สำหรับปังเนย"
+    },
+    {
+      "cat": "➕ ท็อปปิ้งเสริม",
+      "name": "เพิ่มช็อกโกแลต (นูเทล่า)",
+      "price": 15,
+      "cost": 0,
+      "gross": 0,
+      "grossPct": 0,
+      "net": 0,
+      "netPct": 0,
+      "note": "สำหรับปังเนย"
+    },
+    {
+      "cat": "➕ ท็อปปิ้งเสริม",
+      "name": "เพิ่มวิปครีม",
+      "price": 15,
+      "cost": 0,
+      "gross": 0,
+      "grossPct": 0,
+      "net": 0,
+      "netPct": 0,
+      "note": "สำหรับปังเนย"
     }
   ],
   "stock": [
@@ -2897,6 +2941,30 @@
       {
         "ing": "freshMilk",
         "qty": 10
+      }
+    ],
+    "เพิ่มกล้วย": [
+      {
+        "ing": "bananaEach",
+        "qty": 1
+      }
+    ],
+    "เพิ่มโอวัลติน": [
+      {
+        "ing": "ovaltinePowder",
+        "qty": 20
+      }
+    ],
+    "เพิ่มช็อกโกแลต (นูเทล่า)": [
+      {
+        "ing": "nutellaSpread",
+        "qty": 20
+      }
+    ],
+    "เพิ่มวิปครีม": [
+      {
+        "ing": "whipCreamDreamy",
+        "qty": 25
       }
     ]
   },
