@@ -1471,7 +1471,7 @@
       "grossPct": 89,
       "net": 50.03,
       "netPct": 84.8,
-      "note": "ชาดำ(ชาไทยแดง) 8g+ไซรัปพีช 20g+โซดา 100g"
+      "note": "ผงชาพีช LongBeach 15g + ไซรัป 10g + น้ำร้อน 80g + น้ำแข็งครึ่งแก้วเช็ค เทลงแก้ว 16oz คนอีกรอบ เติมน้ำแข็งให้พอดีแก้ว เสิร์ฟ"
     },
     {
       "cat": "🧋 ชา/นมสด",
@@ -3117,16 +3117,16 @@
     ],
     "ชาพีช": [
       {
-        "ing": "chaTraMueOriginal",
-        "qty": 8
+        "ing": "longBeachPeachTeaPowder",
+        "qty": 15
       },
       {
         "ing": "peachSyrup",
-        "qty": 20
+        "qty": 10
       },
       {
-        "ing": "sodaWater",
-        "qty": 100
+        "ing": "waterTank18_9L",
+        "qty": 80
       }
     ],
     "ชานมมะลิ": [
@@ -4416,6 +4416,15 @@
       "type": "liquid",
       "packPrice": 105,
       "packSize": 500,
+      "packUnit": "g",
+      "yieldMl": null
+    },
+    {
+      "id": "longBeachPeachTeaPowder",
+      "label": "LongBeach ผงชาพีช (ต่อ g)",
+      "type": "solid",
+      "packPrice": 165,
+      "packSize": 675,
       "packUnit": "g",
       "yieldMl": null
     }
