@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meow Cha — เมนู & ราคา</title>
+<style>
+  :root{
+    --bg: #1c10a8;
+    --bg-deep: #150b82;
+    --gold: #ffcc33;
+    --ink: #ffffff;
+    --ink-muted: rgba(255,255,255,0.72);
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    min-height:100vh;
+    background: radial-gradient(circle at 20% -10%, var(--bg-deep), var(--bg) 60%);
+    font-family: 'Noto Sans Thai', 'Segoe UI', system-ui, -apple-system, sans-serif;
+    color: var(--ink);
+    padding: 24px 14px 48px;
+  }
+  .wrap{ max-width:720px; margin:0 auto; }
+  h1{ text-align:center; font-size:26px; font-weight:800; margin-bottom:4px;}
+  h1 span{ color:var(--gold); }
+  .tag{ text-align:center; color:var(--ink-muted); font-size:13px; margin-bottom:22px; }
+  .gallery{ display:flex; flex-direction:column; gap:16px; }
+  .gallery img{
+    width:100%; border-radius:14px; display:block;
+    border: 1px solid rgba(255,255,255,0.15);
+  }
+  .back{
+    display:block; text-align:center; margin-top:28px;
+    color: var(--gold); text-decoration:none; font-size:14px; font-weight:600;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Meow <span>Cha</span></h1>
+    <div class="tag">เมนู &amp; ราคา — ปัดดูได้เลย</div>
+    <div class="gallery">
+      <img src="menu-posters/1.jpg" loading="lazy">
+      <img src="menu-posters/2.jpg" loading="lazy">
+      <img src="menu-posters/3.jpg" loading="lazy">
+      <img src="menu-posters/4.jpg" loading="lazy">
+      <img src="menu-posters/5.jpg" loading="lazy">
+      <img src="menu-posters/6.jpg" loading="lazy">
+      <img src="menu-posters/7.jpg" loading="lazy">
+      <img src="menu-posters/8.jpg" loading="lazy">
+      <img src="menu-posters/9.jpg" loading="lazy">
+      <img src="menu-posters/10.jpg" loading="lazy">
+    </div>
+    <a class="back" href="linkbio.html">← กลับ</a>
+  </div>
+</body>
+</html>
