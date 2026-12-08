@@ -359,6 +359,36 @@
       "category": "บรรจุภัณฑ์",
       "reported_by": "D. Marcio",
       "raw_note": "โอนผ่าน MyMo by GSB, รหัสอ้างอิง 633916586842I000028B9790"
+    },
+    {
+      "id": "952baa17-9438-4fc3-80ee-a3b0c31ec0be",
+      "ts": "2026-12-07T14:00:00+07:00",
+      "amount": 129.0,
+      "vendor": "นาย กฤษณะ บุสีวอ",
+      "items": "นมเมจิเรย์ 1 ขวด",
+      "category": "วัตถุดิบ",
+      "reported_by": "D. Marcio",
+      "raw_note": "โอนผ่าน SCB, รหัสอ้างอิง 202612071YV7oL96diFq4M7Wp"
+    },
+    {
+      "id": "a877f9d5-75f9-4c1a-b673-2e11edd5d9a2",
+      "ts": "2026-12-07T12:56:00+07:00",
+      "amount": 106.0,
+      "vendor": "CP ALL, 7-Eleven ท่าขอนยาง จุด 2",
+      "items": "H มาลีโคโก้ น้ำมะพร้าว x2",
+      "category": "วัตถุดิบ",
+      "reported_by": "D. Marcio",
+      "raw_note": "R#0000261024 P1:7900396"
+    },
+    {
+      "id": "dfda0b81-1350-4f21-b192-0cbf42dffa20",
+      "ts": "2026-12-07T13:38:00+07:00",
+      "amount": 334.0,
+      "vendor": "CP ALL, 7-Eleven ท่าขอนยาง จุด 2",
+      "items": "ถ่านพานาโซนิค AAA x2, ถ่านพานาโซนิคอัลคาไล x1",
+      "category": "อุปกรณ์",
+      "reported_by": "D. Marcio",
+      "raw_note": "R#0001167823 P2:7742592"
     }
   ],
   "income": [],
