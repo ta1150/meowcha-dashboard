@@ -389,6 +389,46 @@
       "category": "อุปกรณ์",
       "reported_by": "D. Marcio",
       "raw_note": "R#0001167823 P2:7742592"
+    },
+    {
+      "id": "6d0f2fa1-e845-4b16-9235-14e87eae6714",
+      "ts": "2026-12-05T19:26:00+07:00",
+      "amount": 420.0,
+      "vendor": "บจก. อลิชลากรณ์ กรุ๊ป",
+      "items": "ค่าเนื้อมะพร้าว",
+      "category": "วัตถุดิบ",
+      "reported_by": "D. Marcio",
+      "raw_note": "โอนผ่าน MyMo by GSB (PromptPay), รหัสอ้างอิง AgJhIFGSY2eBUHgwYzkZeBUH"
+    },
+    {
+      "id": "ae529fbe-6678-4073-9887-5f51358b9f17",
+      "ts": "2026-12-06T23:45:00+07:00",
+      "amount": 1216.0,
+      "vendor": "น.ส. ดวงฤดี ไชยวรรณา",
+      "items": "ค่าแรงพนักงาน",
+      "category": "ค่าแรง",
+      "reported_by": "D. Marcio",
+      "raw_note": "โอนผ่าน MyMo by GSB, รหัสอ้างอิง 634023143198I000004B9790"
+    },
+    {
+      "id": "6c84cd1a-f03b-4f95-9b47-f4732b73bb18",
+      "ts": "2026-12-06T22:35:00+07:00",
+      "amount": 3500.0,
+      "vendor": "นางสาว พิกุล เหล็กเพชร",
+      "items": "ค่าตู้เย็น",
+      "category": "อุปกรณ์",
+      "reported_by": "D. Marcio",
+      "raw_note": "โอนผ่าน MyMo by GSB, รหัสอ้างอิง 634022435304I000025B9790"
+    },
+    {
+      "id": "3a186e14-cfdb-48e7-9f90-e6e00b5d4440",
+      "ts": "2026-12-07T13:12:00+07:00",
+      "amount": 1500.0,
+      "vendor": "นาย ปกรณ์ ลมพรมราช",
+      "items": "ค่าขนส่ง (ค่ารถขนตู้เย็น)",
+      "category": "อุปกรณ์",
+      "reported_by": "D. Marcio",
+      "raw_note": "โอนผ่าน MyMo by GSB, รหัสอ้างอิง 634113607490I000024B9790"
     }
   ],
   "income": [],
