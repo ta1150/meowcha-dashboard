@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meow Cha — ช่องทางร้าน</title>
+<style>
+  :root{
+    --bg: #1c10a8;
+    --bg-deep: #150b82;
+    --gold: #ffcc33;
+    --ink: #ffffff;
+    --ink-muted: rgba(255,255,255,0.72);
+    --card: rgba(255,255,255,0.08);
+    --card-border: rgba(255,255,255,0.18);
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    min-height:100vh;
+    background: radial-gradient(circle at 20% -10%, var(--bg-deep), var(--bg) 60%);
+    font-family: 'Noto Sans Thai', 'Segoe UI', system-ui, -apple-system, sans-serif;
+    color: var(--ink);
+    display:flex; justify-content:center;
+    padding: 36px 16px 48px;
+  }
+  .wrap{ width:100%; max-width:420px; }
+  .logo{
+    width:84px; height:84px; margin:0 auto 14px;
+    border-radius:50%;
+    background: rgba(255,255,255,0.1);
+    border: 2px solid rgba(255,255,255,0.35);
+    display:flex; align-items:center; justify-content:center;
+    font-size:40px;
+  }
+  h1{
+    text-align:center; font-size:30px; font-weight:800;
+    letter-spacing:0.5px;
+  }
+  h1 span{ color:var(--gold); }
+  .tag{
+    text-align:center; color:var(--ink-muted); font-size:14px;
+    margin-top:6px; margin-bottom:28px;
+  }
+  .links{ display:flex; flex-direction:column; gap:14px; }
+  a.btn{
+    display:flex; align-items:center; gap:14px;
+    background: var(--card);
+    border: 1.5px solid var(--card-border);
+    border-radius: 16px;
+    padding: 16px 18px;
+    text-decoration:none;
+    color: var(--ink);
+    transition: transform .15s ease, background .15s ease;
+    min-height:44px;
+  }
+  a.btn:active{ transform: scale(0.98); background: rgba(255,255,255,0.14); }
+  .icon{ font-size:24px; width:32px; text-align:center; flex-shrink:0; }
+  .label{ flex:1; }
+  .label b{ display:block; font-size:16px; font-weight:700; }
+  .label small{ display:block; font-size:12.5px; color:var(--ink-muted); margin-top:2px; }
+  .arrow{ color: var(--ink-muted); font-size:18px; }
+  a.btn.primary{
+    background: var(--gold);
+    color: var(--bg-deep);
+    border-color: var(--gold);
+  }
+  a.btn.primary .label small{ color: rgba(21,11,130,0.7); }
+  a.btn.primary .arrow{ color: var(--bg-deep); }
+  .footer{
+    text-align:center; margin-top:34px; color:var(--ink-muted); font-size:12px;
+    line-height:1.6;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="logo">🐾</div>
+    <h1>Meow <span>Cha</span></h1>
+    <div class="tag">Cattopia แคทโทเปีย คาเฟ่ — มหาสารคาม</div>
+
+    <div class="links">
+      <a class="btn primary" href="https://line.me/R/ti/p/@PASTE_LINE_ID" target="_blank">
+        <div class="icon">💬</div>
+        <div class="label"><b>แอดไลน์ร้าน</b><small>สั่งล่วงหน้า / สอบถาม / โปรโมชั่น</small></div>
+        <div class="arrow">→</div>
+      </a>
+
+      <a class="btn" href="https://ta1150.github.io/meowcha-dashboard/" target="_blank">
+        <div class="icon">📋</div>
+        <div class="label"><b>เมนู &amp; ราคา</b><small>ดูเมนูทั้งหมดของร้าน</small></div>
+        <div class="arrow">→</div>
+      </a>
+
+      <a class="btn" href="https://maps.google.com/?q=16.2401947,103.2594684" target="_blank">
+        <div class="icon">📍</div>
+        <div class="label"><b>แผนที่ร้าน</b><small>ใกล้ ม.มหาสารคาม</small></div>
+        <div class="arrow">→</div>
+      </a>
+
+      <a class="btn" href="tel:+66PASTE_PHONE">
+        <div class="icon">📞</div>
+        <div class="label"><b>โทรหาร้าน</b><small>สอบถาม / จองโต๊ะ</small></div>
+        <div class="arrow">→</div>
+      </a>
+    </div>
+
+    <div class="footer">
+      🐾 Meow Cha — Cattopia แคทโทเปีย คาเฟ่<br>
+      แมว 4 ตัวประจำร้าน · เปิดทุกวัน
+    </div>
+  </div>
+</body>
+</html>
