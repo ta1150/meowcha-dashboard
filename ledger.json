@@ -431,6 +431,16 @@
       "raw_note": "โอนผ่าน MyMo by GSB, รหัสอ้างอิง 634113607490I000024B9790"
     },
     {
+      "id": "0a2d8e6f-4b1c-4d9a-8f3e-6c7b5a9d2e1f",
+      "ts": "2026-12-09T12:48:00+07:00",
+      "amount": 1070.0,
+      "vendor": "ADVANCED MPAY COMPANY LIMITED",
+      "items": "ค่าอินเทอร์เน็ต",
+      "category": "ค่าอินเทอร์เน็ต",
+      "reported_by": "D. Marcio",
+      "raw_note": "โอนผ่าน MyMo by GSB (PromptPay), รหัสอ้างอิง 634312550053I000007B9790"
+    },
+    {
       "id": "7f3a1e2b-9c4d-4b6a-8e2f-1a5c9d0e3f7b",
       "ts": "2026-12-09T11:45:00+07:00",
       "amount": 893.0,
