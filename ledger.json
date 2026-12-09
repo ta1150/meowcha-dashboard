@@ -429,6 +429,16 @@
       "category": "อุปกรณ์",
       "reported_by": "D. Marcio",
       "raw_note": "โอนผ่าน MyMo by GSB, รหัสอ้างอิง 634113607490I000024B9790"
+    },
+    {
+      "id": "7f3a1e2b-9c4d-4b6a-8e2f-1a5c9d0e3f7b",
+      "ts": "2026-12-09T11:45:00+07:00",
+      "amount": 893.0,
+      "vendor": "TikTok Shop - อาหารสัตว์ใกล้ฉัน",
+      "items": "Buzz Netura อาหารแมวเกรดโฮลิสติก Indoor & Sterilized x1",
+      "category": "วัตถุดิบ",
+      "reported_by": "D. Marcio",
+      "raw_note": "โอนผ่าน MyMo by GSB (PromptPay), รหัสอ้างอิง AgJhIJEURZV2GQgwY0MRV2GQ, หมายเลขคำสั่งซื้อ TikTok 587676748721391323"
     }
   ],
   "income": [],
