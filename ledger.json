@@ -431,6 +431,16 @@
       "raw_note": "โอนผ่าน MyMo by GSB, รหัสอ้างอิง 634113607490I000024B9790"
     },
     {
+      "id": "3f8c2a1d-6e9b-4c5a-8d7f-2b1e9a4c6d8f",
+      "ts": "2026-12-09T13:48:00+07:00",
+      "amount": 3144.0,
+      "vendor": "Makro (บจก. ซีพี แอ็กซ์ตร้า จำกัด มหาชน)",
+      "items": "สินค้า Makro: น้ำอัดลม Rock, ชีสแผ่น Savepak, คาร์เนชั่น/คอฟฟี่เมท",
+      "category": "วัตถุดิบ",
+      "reported_by": "D. Marcio",
+      "raw_note": "คำสั่งซื้อ #8547407386A, โอนผ่าน MyMo by GSB (PromptPay), รหัสอ้างอิง AgJhIJEOgRWJhEgwY0MTWJhE"
+    },
+    {
       "id": "0a2d8e6f-4b1c-4d9a-8f3e-6c7b5a9d2e1f",
       "ts": "2026-12-09T12:48:00+07:00",
       "amount": 1070.0,
