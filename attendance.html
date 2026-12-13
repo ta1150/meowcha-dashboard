@@ -95,7 +95,7 @@
     <table>
       <thead><tr><th>วัน</th><th>ฟักแฟง</th><th>เนส</th><th>จ๋าย</th></tr></thead>
       <tbody>
-        <tr><td>จันทร์</td><td class="shift-am">9:00–17:00</td><td class="shift-pm">16:00–22:00</td><td class="off">หยุด</td></tr>
+        <tr><td>จันทร์</td><td class="off">หยุด</td><td class="shift-am">9:00–17:00</td><td class="shift-pm">16:00–22:00</td></tr>
         <tr><td>อังคาร</td><td class="shift-am">9:00–17:00</td><td class="shift-pm">16:00–22:00</td><td class="off">หยุด</td></tr>
         <tr><td>พุธ</td><td class="shift-am">9:00–17:00</td><td class="off">หยุด</td><td class="shift-pm">16:00–22:00</td></tr>
         <tr><td>พฤหัสบดี</td><td class="shift-am">9:00–17:00</td><td class="off">หยุด</td><td class="shift-pm">16:00–22:00</td></tr>
@@ -295,9 +295,9 @@ const EMPLOYEES = ['ฟักแฟง','เนส','จ๋าย'];
 
 // scheduled shift per day-of-week index: 0=Mon..6=Sun. null = day off.
 const SCHEDULE = {
-  'ฟักแฟง': [ {s:'09:00',e:'17:00'}, {s:'09:00',e:'17:00'}, {s:'09:00',e:'17:00'}, {s:'09:00',e:'17:00'}, {s:'09:00',e:'17:00'}, {s:'09:00',e:'17:00'}, null ],
-  'เนส':    [ {s:'16:00',e:'22:00'}, {s:'16:00',e:'22:00'}, null, null, null, {s:'16:00',e:'22:00'}, {s:'09:00',e:'17:00'} ],
-  'จ๋าย':   [ null, null, {s:'16:00',e:'22:00'}, {s:'16:00',e:'22:00'}, {s:'16:00',e:'22:00'}, null, {s:'16:00',e:'22:00'} ],
+  'ฟักแฟง': [ null, {s:'09:00',e:'17:00'}, {s:'09:00',e:'17:00'}, {s:'09:00',e:'17:00'}, {s:'09:00',e:'17:00'}, {s:'09:00',e:'17:00'}, null ],
+  'เนส':    [ {s:'09:00',e:'17:00'}, {s:'16:00',e:'22:00'}, null, null, null, {s:'16:00',e:'22:00'}, {s:'09:00',e:'17:00'} ],
+  'จ๋าย':   [ {s:'16:00',e:'22:00'}, null, {s:'16:00',e:'22:00'}, {s:'16:00',e:'22:00'}, {s:'16:00',e:'22:00'}, null, {s:'16:00',e:'22:00'} ],
 };
 
 function scheduledShiftFor(emp, dateObj){
