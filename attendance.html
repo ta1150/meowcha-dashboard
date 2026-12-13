@@ -334,47 +334,49 @@ function computeWeeklyHours(attendance){
   const monday = getMonday(new Date());
   const sunday = new Date(monday); sunday.setDate(sunday.getDate()+7);
   const hours = {};
-  const warnings = []; // {emp, dt, reason} — surfaced instead of silently crediting 0
+  const lateWarnings = [];  // {emp, day, minutesLate, inTime}
+  const otherWarnings = []; // {emp, day, reason} — punched in on a day with no scheduled shift
   const dayLabelsShort = ['จันทร์','อังคาร','พุธ','พฤหัสบดี','ศุกร์','เสาร์','อาทิตย์'];
+  const LATE_GRACE_MIN = 5; // minutes of grace before flagging as late
   EMPLOYEES.forEach(e => hours[e] = [0,0,0,0,0,0,0]);
+
   EMPLOYEES.forEach(emp => {
     const recs = attendance.filter(r => r.employee === emp)
       .map(r => ({...r, dt: new Date(r.ts)}))
       .filter(r => r.dt >= monday && r.dt < sunday)
       .sort((a,b) => a.dt - b.dt);
-    let openIn = null;
+
+    // Focus is on CHECK-IN, not check-out: credit the full scheduled shift
+    // for a day the moment there's an 'in' punch that day, even if they
+    // never punch out. Use the EARLIEST 'in' of the day for lateness check.
+    const inByDay = {}; // dayIdx -> earliest 'in' Date for that day (within this week)
     recs.forEach(r => {
-      if(r.type === 'in'){
-        // if a previous 'in' was never closed, auto-close it at scheduled end first
-        if(openIn){
-          const dayIdx = (openIn.getDay() + 6) % 7;
-          const shift = scheduledShiftFor(emp, openIn);
-          const dur = scheduledDurationMs(shift);
-          if(dur != null) hours[emp][dayIdx] += dur;
-          else warnings.push({emp, day: dayLabelsShort[dayIdx], reason: 'ตอกเข้างานแต่ไม่ได้ตอกออก และวันนั้นไม่มีกะตามตาราง — ไม่นับชั่วโมงให้ ต้องเช็ค/แก้ด้วยมือ'});
+      if(r.type !== 'in') return;
+      const dayIdx = (r.dt.getDay() + 6) % 7;
+      if(!(dayIdx in inByDay) || r.dt < inByDay[dayIdx]) inByDay[dayIdx] = r.dt;
+    });
+
+    Object.keys(inByDay).forEach(dayIdxStr => {
+      const dayIdx = Number(dayIdxStr);
+      const inTime = inByDay[dayIdx];
+      const shift = scheduledShiftFor(emp, inTime);
+      if(shift){
+        hours[emp][dayIdx] += scheduledDurationMs(shift);
+        const [sh, sm] = shift.s.split(':').map(Number);
+        const schedStart = new Date(inTime); schedStart.setHours(sh, sm, 0, 0);
+        const lateMin = Math.round((inTime - schedStart) / 60000);
+        if(lateMin > LATE_GRACE_MIN){
+          lateWarnings.push({emp, day: dayLabelsShort[dayIdx], minutesLate: lateMin,
+            inStr: inTime.toLocaleTimeString('th-TH',{hour:'2-digit',minute:'2-digit'}),
+            schedStr: shift.s});
         }
-        openIn = r.dt;
-      }
-      else if(r.type === 'out' && openIn){
-        // count the full scheduled shift duration for that day (rounded by design,
-        // since shifts are whole-hour blocks) instead of the exact punched minutes
-        const dayIdx = (openIn.getDay() + 6) % 7;
-        const shift = scheduledShiftFor(emp, openIn);
-        const dur = scheduledDurationMs(shift);
-        hours[emp][dayIdx] += (dur != null) ? dur : Math.max(0, r.dt - openIn);
-        openIn = null;
+      } else {
+        otherWarnings.push({emp, day: dayLabelsShort[dayIdx],
+          reason: 'ตอกเข้างานในวันที่ไม่มีกะตามตาราง — เช็คให้ชัวร์ว่าตอกถูกวัน'});
       }
     });
-    // trailing open 'in' with no 'out' at all (forgot to punch out) -> credit full scheduled shift
-    if(openIn){
-      const dayIdx = (openIn.getDay() + 6) % 7;
-      const shift = scheduledShiftFor(emp, openIn);
-      const dur = scheduledDurationMs(shift);
-      if(dur != null) hours[emp][dayIdx] += dur;
-      else warnings.push({emp, day: dayLabelsShort[dayIdx], reason: 'ตอกเข้างานแต่ยังไม่ได้ตอกออก และวันนั้นไม่มีกะตามตาราง — ไม่นับชั่วโมงให้ ต้องเช็ค/แก้ด้วยมือ'});
-    }
   });
-  return {hours, warnings};
+  return {hours, lateWarnings, otherWarnings};
 }
 
 function msToHr(ms){ return Math.round((ms/3600000)*10)/10; }
@@ -386,7 +388,7 @@ async function loadWeekSummary(){
     const meta = await res.json();
     const data = JSON.parse(b64decodeUtf8(meta.content));
     const attendance = data.attendance || [];
-    const { hours, warnings } = computeWeeklyHours(attendance);
+    const { hours, lateWarnings, otherWarnings } = computeWeeklyHours(attendance);
     const dayLabels = ['จันทร์','อังคาร','พุธ','พฤหัสบดี','ศุกร์','เสาร์','อาทิตย์'];
     let html = '<table><thead><tr><th>วัน</th>' + EMPLOYEES.map(e=>`<th>${e}</th>`).join('') + '</tr></thead><tbody>';
     const totals = {};
@@ -405,10 +407,16 @@ async function loadWeekSummary(){
     if(attendance.length === 0){
       html += '<div class="muted">ยังไม่มีข้อมูลตอกบัตรจริง (ตัวเลขจะขึ้น 0 จนกว่าจะเริ่มตอกบัตร)</div>';
     }
-    if(warnings.length > 0){
+    if(lateWarnings.length > 0){
+      html += '<div style="margin-top:10px;padding:10px;border-radius:8px;background:#fff6da;color:#8a6a1f;font-size:12.5px;">';
+      html += '<b>⏰ มาสาย (' + lateWarnings.length + '):</b><ul style="margin:6px 0 0;padding-left:18px;">';
+      lateWarnings.forEach(w => { html += `<li>${w.emp} — วัน${w.day}: ตอกเข้า ${w.inStr} (เลยเวลา ${w.schedStr} ไป ${w.minutesLate} นาที)</li>`; });
+      html += '</ul></div>';
+    }
+    if(otherWarnings.length > 0){
       html += '<div style="margin-top:10px;padding:10px;border-radius:8px;background:#fdeae3;color:#c75a36;font-size:12.5px;">';
-      html += '<b>⚠ พบรายการต้องตรวจสอบด้วยมือ (' + warnings.length + '):</b><ul style="margin:6px 0 0;padding-left:18px;">';
-      warnings.forEach(w => { html += `<li>${w.emp} — วัน${w.day}: ${w.reason}</li>`; });
+      html += '<b>⚠ ต้องตรวจสอบด้วยมือ (' + otherWarnings.length + '):</b><ul style="margin:6px 0 0;padding-left:18px;">';
+      otherWarnings.forEach(w => { html += `<li>${w.emp} — วัน${w.day}: ${w.reason}</li>`; });
       html += '</ul></div>';
     }
     el.innerHTML = html;
