@@ -334,6 +334,8 @@ function computeWeeklyHours(attendance){
   const monday = getMonday(new Date());
   const sunday = new Date(monday); sunday.setDate(sunday.getDate()+7);
   const hours = {};
+  const warnings = []; // {emp, dt, reason} — surfaced instead of silently crediting 0
+  const dayLabelsShort = ['จันทร์','อังคาร','พุธ','พฤหัสบดี','ศุกร์','เสาร์','อาทิตย์'];
   EMPLOYEES.forEach(e => hours[e] = [0,0,0,0,0,0,0]);
   EMPLOYEES.forEach(emp => {
     const recs = attendance.filter(r => r.employee === emp)
@@ -349,6 +351,7 @@ function computeWeeklyHours(attendance){
           const shift = scheduledShiftFor(emp, openIn);
           const dur = scheduledDurationMs(shift);
           if(dur != null) hours[emp][dayIdx] += dur;
+          else warnings.push({emp, day: dayLabelsShort[dayIdx], reason: 'ตอกเข้างานแต่ไม่ได้ตอกออก และวันนั้นไม่มีกะตามตาราง — ไม่นับชั่วโมงให้ ต้องเช็ค/แก้ด้วยมือ'});
         }
         openIn = r.dt;
       }
@@ -368,9 +371,10 @@ function computeWeeklyHours(attendance){
       const shift = scheduledShiftFor(emp, openIn);
       const dur = scheduledDurationMs(shift);
       if(dur != null) hours[emp][dayIdx] += dur;
+      else warnings.push({emp, day: dayLabelsShort[dayIdx], reason: 'ตอกเข้างานแต่ยังไม่ได้ตอกออก และวันนั้นไม่มีกะตามตาราง — ไม่นับชั่วโมงให้ ต้องเช็ค/แก้ด้วยมือ'});
     }
   });
-  return hours;
+  return {hours, warnings};
 }
 
 function msToHr(ms){ return Math.round((ms/3600000)*10)/10; }
@@ -382,7 +386,7 @@ async function loadWeekSummary(){
     const meta = await res.json();
     const data = JSON.parse(b64decodeUtf8(meta.content));
     const attendance = data.attendance || [];
-    const hours = computeWeeklyHours(attendance);
+    const { hours, warnings } = computeWeeklyHours(attendance);
     const dayLabels = ['จันทร์','อังคาร','พุธ','พฤหัสบดี','ศุกร์','เสาร์','อาทิตย์'];
     let html = '<table><thead><tr><th>วัน</th>' + EMPLOYEES.map(e=>`<th>${e}</th>`).join('') + '</tr></thead><tbody>';
     const totals = {};
@@ -400,6 +404,12 @@ async function loadWeekSummary(){
     html += '</tbody></table>';
     if(attendance.length === 0){
       html += '<div class="muted">ยังไม่มีข้อมูลตอกบัตรจริง (ตัวเลขจะขึ้น 0 จนกว่าจะเริ่มตอกบัตร)</div>';
+    }
+    if(warnings.length > 0){
+      html += '<div style="margin-top:10px;padding:10px;border-radius:8px;background:#fdeae3;color:#c75a36;font-size:12.5px;">';
+      html += '<b>⚠ พบรายการต้องตรวจสอบด้วยมือ (' + warnings.length + '):</b><ul style="margin:6px 0 0;padding-left:18px;">';
+      warnings.forEach(w => { html += `<li>${w.emp} — วัน${w.day}: ${w.reason}</li>`; });
+      html += '</ul></div>';
     }
     el.innerHTML = html;
   }catch(e){
