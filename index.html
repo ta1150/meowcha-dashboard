@@ -186,6 +186,7 @@
     <button data-view="stock">สต็อกวัตถุดิบ</button>
     <button data-view="fixed">ต้นทุนคงที่ (ประมาณการ)</button>
     <button data-view="sales">📈 ยอดขายจริง</button>
+    <button data-view="expenses">💸 รายจ่าย</button>
   </nav>
   <div class="spacer"></div>
   <div class="toolbar">
@@ -203,6 +204,7 @@
   <div id="view-stock" style="display:none"></div>
   <div id="view-fixed" style="display:none"></div>
   <div id="view-sales" style="display:none"></div>
+  <div id="view-expenses" style="display:none"></div>
 </main>
 
 <footer>
@@ -401,6 +403,7 @@ function applyRemoteState(data){
   if(data.pkgProfiles) pkgProfiles = data.pkgProfiles;
   if(data.fixedCosts) fixedCosts = Object.assign({}, FIXED_COSTS_SEED, data.fixedCosts);
   if(data.sales) { SALES_SEED_RUNTIME = data.sales; }
+  if(data.expenses) { LEDGER_RUNTIME = { expenses: data.expenses, income: data.income || [], meta: data.expensesMeta || {} }; }
   localStorage.setItem('meowcha_menu', JSON.stringify(menu));
   localStorage.setItem('meowcha_stock', JSON.stringify(stock));
   localStorage.setItem('meowcha_recipes', JSON.stringify(recipes));
@@ -429,6 +432,7 @@ let pkgProfiles = load('meowcha_pkgProfiles', PKG_PROFILES_SEED);
 // fixed monthly costs (estimate only) — merged over seed so every field always exists
 let fixedCosts = Object.assign({}, FIXED_COSTS_SEED, load('meowcha_fixedCosts', FIXED_COSTS_SEED));
 let SALES_SEED_RUNTIME = null;
+let LEDGER_RUNTIME = null; // {expenses:[...], income:[...], meta:{...}} — now served from data.json, no separate fetch/token needed
 let openRecipeIdx = null; // which menu row's recipe editor is expanded
 let openBaseId = null;    // which base card is expanded (ingredients view)
 let openPkgCat = null;    // which category's packaging card is expanded (menu view)
@@ -1219,6 +1223,52 @@ function renderSales(){
   el.innerHTML = html;
 }
 
+/* ================= EXPENSES (ledger data, merged into data.json) ================= */
+function renderExpenses(){
+  const el = document.getElementById('view-expenses');
+  if(!LEDGER_RUNTIME){ el.innerHTML = '<div class="recipe-box">ยังไม่มีข้อมูลรายจ่าย</div>'; return; }
+  const expenses = (LEDGER_RUNTIME.expenses || []).slice().sort((a,b) => (b.date||'').localeCompare(a.date||''));
+
+  const now = new Date();
+  const todayStr = now.toISOString().slice(0,10);
+  const monthStr = now.toISOString().slice(0,7);
+  const sum = list => list.reduce((s,e) => s + (parseFloat(e.amount)||0), 0);
+  const todayList = expenses.filter(e => e.date === todayStr);
+  const monthList = expenses.filter(e => (e.date||'').startsWith(monthStr));
+  const totalAll = sum(expenses);
+
+  const byCat = {};
+  monthList.forEach(e => { const c = e.category || 'อื่นๆ'; byCat[c] = (byCat[c]||0) + (parseFloat(e.amount)||0); });
+
+  let html = `<div class="recipe-box" style="margin-bottom:14px;">
+    <div style="display:flex;gap:18px;flex-wrap:wrap;">
+      <div><div style="font-size:12px;color:var(--ink-muted)">วันนี้</div><div style="font-size:20px;font-weight:700;">${fmt(sum(todayList))}฿</div></div>
+      <div><div style="font-size:12px;color:var(--ink-muted)">เดือนนี้</div><div style="font-size:20px;font-weight:700;">${fmt(sum(monthList))}฿</div></div>
+      <div><div style="font-size:12px;color:var(--ink-muted)">รวมทั้งหมด</div><div style="font-size:20px;font-weight:700;">${fmt(totalAll)}฿</div></div>
+    </div>
+  </div>`;
+
+  html += `<div class="recipe-box" style="margin-bottom:14px;"><b>แยกตามหมวด (เดือนนี้)</b><table><tbody>`;
+  Object.entries(byCat).sort((a,b) => b[1]-a[1]).forEach(([cat, amt]) => {
+    html += `<tr><td>${cat}</td><td class="num">${fmt(amt)}฿</td></tr>`;
+  });
+  if(Object.keys(byCat).length === 0) html += `<tr><td colspan="2" style="color:var(--ink-muted)">ยังไม่มีรายจ่ายเดือนนี้</td></tr>`;
+  html += `</tbody></table></div>`;
+
+  html += `<div class="recipe-box"><b>รายการทั้งหมด (${expenses.length})</b><table>
+    <thead><tr><th>วันที่</th><th>ร้าน/รายการ</th><th>หมวด</th><th class="num">ยอด</th></tr></thead><tbody>`;
+  expenses.forEach(e => {
+    html += `<tr>
+      <td style="font-size:12px;">${e.date||'-'}</td>
+      <td><div>${e.vendor||''}</div><div style="font-size:11px;color:var(--ink-muted)">${e.items||''}</div></td>
+      <td style="font-size:12px;">${e.category||''}</td>
+      <td class="num">${fmt(parseFloat(e.amount)||0)}฿</td>
+    </tr>`;
+  });
+  html += `</tbody></table></div>`;
+  el.innerHTML = html;
+}
+
 /* ================= NAV / GLOBAL ================= */
 let currentView = 'menu';
 function switchView(v){
@@ -1229,9 +1279,11 @@ function switchView(v){
   document.getElementById('view-stock').style.display = v === 'stock' ? '' : 'none';
   document.getElementById('view-fixed').style.display = v === 'fixed' ? '' : 'none';
   document.getElementById('view-sales').style.display = v === 'sales' ? '' : 'none';
+  document.getElementById('view-expenses').style.display = v === 'expenses' ? '' : 'none';
   // menu cost now depends directly on raw prices (packaging/ice) edited in another tab
   if(v === 'menu') renderMenu(document.getElementById('search').value);
   if(v === 'sales') renderSales();
+  if(v === 'expenses') renderExpenses();
 }
 document.querySelectorAll('nav.tabs button').forEach(b => {
   b.addEventListener('click', () => switchView(b.dataset.view));
