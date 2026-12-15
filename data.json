@@ -589,6 +589,16 @@
       "accuracy": 14,
       "distance_m": 2,
       "photo": "data:image/jpeg;base64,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"
+    },
+    {
+      "employee": "จ๋าย",
+      "type": "out",
+      "ts": "2026-12-15T15:23:31.165Z",
+      "lat": 16.2401103,
+      "lng": 103.2594029,
+      "accuracy": 33,
+      "distance_m": 12,
+      "photo": "data:image/jpeg;base64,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"
     }
   ],
   "sales": {
@@ -4876,7 +4886,7 @@
     {
       "id": "5cc207d7-2918-41c0-a6bf-724604274b3e",
       "ts": "2026-11-21T11:03:00+07:00",
-      "amount": 295.0,
+      "amount": 295,
       "vendor": "THE UP STORE",
       "items": "ฟิล์มยืดแอลแรป, ถุงขยะดำ, ถาดสำเร็จรูป, ส้อมจิ้มผลไม้",
       "category": "บรรจุภัณฑ์",
@@ -4896,7 +4906,7 @@
     {
       "id": "ad35011a-2e7b-41b4-a00d-031413309752",
       "ts": "2026-11-21T16:41:00+07:00",
-      "amount": 778.0,
+      "amount": 778,
       "vendor": "Makro",
       "items": "ถุงขยะเซฟแพค, วิปปิ้งครีม/ครีมเทียม",
       "category": "วัตถุดิบ",
@@ -4906,7 +4916,7 @@
     {
       "id": "e2f43c9d-ca0a-4bd2-a1a0-3c8c6a6c246a",
       "ts": "2026-11-21T17:10:31+07:00",
-      "amount": 1406.0,
+      "amount": 1406,
       "vendor": "ศรีเมืองเบเกอรี่ จำกัด",
       "items": "เนยเค็ม/วิปปิ้งครีม, ใยมะพร้าวเม็ดใหญ่, หัวพิมพ์เนย, ถุงขนมไข่, ชวาส 1 กก.",
       "category": "วัตถุดิบ",
@@ -4916,7 +4926,7 @@
     {
       "id": "255ec9d2-a43c-496c-b843-96066d9f2deb",
       "ts": "2026-11-21T17:12:00+07:00",
-      "amount": 76.0,
+      "amount": 76,
       "vendor": "บีบีอี่เหวิน ช็อปชานม898",
       "items": "ฝาโดม 98mm x2",
       "category": "บรรจุภัณฑ์",
@@ -4936,7 +4946,7 @@
     {
       "id": "02235ad6-3786-479f-b6c6-1f16f9f7b8a8",
       "ts": "2026-11-22T23:21:00+07:00",
-      "amount": 672.0,
+      "amount": 672,
       "vendor": "น.ส. ดวงฤดี ไชยวรรณา",
       "items": "ค่าแรงพนักงาน",
       "category": "ค่าแรง",
@@ -4946,7 +4956,7 @@
     {
       "id": "eef99d8a-8ac5-447d-9a61-508e5b827977",
       "ts": "2026-11-22T23:20:00+07:00",
-      "amount": 720.0,
+      "amount": 720,
       "vendor": "น.ส. กฤติญาณี จันทร์แตง",
       "items": "ค่าแรงพนักงาน",
       "category": "ค่าแรง",
@@ -4956,7 +4966,7 @@
     {
       "id": "79cb2450-7621-4da3-9130-b4d83823e40c",
       "ts": "2026-11-22T23:20:00+07:00",
-      "amount": 1050.0,
+      "amount": 1050,
       "vendor": "นางสาว กมลชญา บุญกอบ",
       "items": "ค่าแรงพนักงาน",
       "category": "ค่าแรง",
@@ -4966,7 +4976,7 @@
     {
       "id": "42915eca-dfb8-4d58-b346-e22ad9ad512b",
       "ts": "2026-11-25T13:36:00+07:00",
-      "amount": 1990.0,
+      "amount": 1990,
       "vendor": "ร้าน เทส คาเฟ่ (โดย น.ส. วีณา เกตุมาลา)",
       "items": "ค่าสูตรน้ำ",
       "category": "อื่นๆ",
@@ -4976,7 +4986,7 @@
     {
       "id": "386f0f31-60c9-4c77-bfa7-6e80b9229e66",
       "ts": "2026-11-27T19:21:00+07:00",
-      "amount": 1200.0,
+      "amount": 1200,
       "vendor": "นางสาว กมลชญา บุญกอบ",
       "items": "ค่าแรงพนักงาน",
       "category": "ค่าแรง",
@@ -4986,7 +4996,7 @@
     {
       "id": "ed3eb681-da7c-4c2d-8700-508e28e9fc7c",
       "ts": "2026-11-27T19:54:00+07:00",
-      "amount": 604.0,
+      "amount": 604,
       "vendor": "ชำระสินค้า Shopee (ค่าไม้ถู)",
       "items": "ไม้ถูพื้น",
       "category": "อุปกรณ์",
@@ -4996,7 +5006,7 @@
     {
       "id": "edf9eb8d-05bd-4a25-a577-e08e9815b036",
       "ts": "2026-11-28T00:06:00+07:00",
-      "amount": 146.0,
+      "amount": 146,
       "vendor": "Shopee - TH-kingkong",
       "items": "ถ้วยช็อตเอสเพรสโซ่ 100 มล. x2",
       "category": "อุปกรณ์",
@@ -5006,7 +5016,7 @@
     {
       "id": "9bba4a41-ab15-4db2-b8b3-e8380a89ce19",
       "ts": "2026-11-28T00:06:00+07:00",
-      "amount": 62.0,
+      "amount": 62,
       "vendor": "Shopee - DaraHome",
       "items": "กระปุกโรยผง สแตนเลส x1",
       "category": "อุปกรณ์",
@@ -5016,7 +5026,7 @@
     {
       "id": "38bfa27a-4c51-4502-a514-aaf15b8ecf19",
       "ts": "2026-11-28T00:06:00+07:00",
-      "amount": 69.0,
+      "amount": 69,
       "vendor": "Shopee - SMALL HAVEN",
       "items": "แผ่นตาข่ายกรองกาแฟ สเตนเลส 51MM 58mm/1.7mm x2",
       "category": "อุปกรณ์",
@@ -5026,7 +5036,7 @@
     {
       "id": "f83af047-5895-4f3e-bf07-00c4ad534716",
       "ts": "2026-11-28T00:06:00+07:00",
-      "amount": 314.0,
+      "amount": 314,
       "vendor": "Shopee - Heng Dee 72",
       "items": "อะไหล่กล่องเก็บฝุ่นเครื่องชงกาแฟ (กระบอก+ไส้กรองดำ) x1",
       "category": "อุปกรณ์",
@@ -5036,7 +5046,7 @@
     {
       "id": "e7b7d7e3-1933-45a4-9d51-5c53f4bd10f3",
       "ts": "2026-11-28T15:11:00+07:00",
-      "amount": 289.0,
+      "amount": 289,
       "vendor": "Shopee - GiveMe Food",
       "items": "ครีมเหลวอโรม่า Aroma Liquid Creamer x1, นมข้นจืด x1",
       "category": "วัตถุดิบ",
@@ -5046,7 +5056,7 @@
     {
       "id": "29f015f7-9696-4d1f-b151-c5db11465a97",
       "ts": "2026-11-28T12:01:58+07:00",
-      "amount": 109.0,
+      "amount": 109,
       "vendor": "พีแอนด์ฟี ฟู้ด มาร์เก็ต จำกัด",
       "items": "เมจิ นมจืดเรย์ 2 ลิตร x1",
       "category": "วัตถุดิบ",
@@ -5066,7 +5076,7 @@
     {
       "id": "5987fc44-de84-4536-beed-7d3066292a2a",
       "ts": "2026-11-30T12:08:00+07:00",
-      "amount": 75.0,
+      "amount": 75,
       "vendor": "นายวิชัย สารศิริ",
       "items": "ค่าน้ำถัง",
       "category": "วัตถุดิบ",
@@ -5076,7 +5086,7 @@
     {
       "id": "9e95a1a8-337b-4d28-b08f-cda6854b5576",
       "ts": "2026-11-29T23:00:00+07:00",
-      "amount": 720.0,
+      "amount": 720,
       "vendor": "น.ส. กฤติญาณี จันทร์แตง",
       "items": "ค่าแรงพนักงาน",
       "category": "ค่าแรง",
@@ -5086,7 +5096,7 @@
     {
       "id": "75592b6b-5c5f-43bc-85b2-87e426d7ebbc",
       "ts": "2026-11-29T22:59:00+07:00",
-      "amount": 950.0,
+      "amount": 950,
       "vendor": "น.ส. ดวงฤดี ไชยวรรณา",
       "items": "ค่าแรงพนักงาน",
       "category": "ค่าแรง",
@@ -5106,7 +5116,7 @@
     {
       "id": "a86e9c57-ff46-451b-bb2b-ed2f1d96e963",
       "ts": "2026-11-30T15:46:00+07:00",
-      "amount": 786.0,
+      "amount": 786,
       "vendor": "Shopee - YCcoffee.th",
       "items": "[CARTAN] ที่จับสกัดชา 58 มม. สแตนเลส x1",
       "category": "อุปกรณ์",
@@ -5116,7 +5126,7 @@
     {
       "id": "ae395544-17ed-4c02-a6b5-da33aabb490e",
       "ts": "2026-12-01T17:06:42+07:00",
-      "amount": 373.0,
+      "amount": 373,
       "vendor": "ร้านถุงแก้ว",
       "items": "ถุงมือดำ clean care(50ชิ้น) x1, น้ำส้มรสแมนดาริน x1, ขนมปังกะโหลก x1, กระดาษรองโฟม 5*7 x2",
       "category": "วัตถุดิบ",
@@ -5126,7 +5136,7 @@
     {
       "id": "b8318d89-72d4-4f72-bb54-ee557a54b3e2",
       "ts": "2026-12-01T23:26:00+07:00",
-      "amount": 206.0,
+      "amount": 206,
       "vendor": "Shopee (3 ร้าน: njj06ugs6r, Rinda Shop, Grand_Solution)",
       "items": "กระปุกใส่เครื่องปรุง x4, แปรงทาน้ำมัน/แปรงซิลิโคน x5, แปรงทาเนย/แปรงน้ำมัน x5",
       "category": "อุปกรณ์",
@@ -5136,7 +5146,7 @@
     {
       "id": "20f6a538-13b1-4296-8c60-113450e2f352",
       "ts": "2026-12-03T13:29:00+07:00",
-      "amount": 69.0,
+      "amount": 69,
       "vendor": "CP AXTRA ท่าขอนยาง (2297)",
       "items": "ซ้มข่า คอกเทลไก่ 1000g x1",
       "category": "วัตถุดิบ",
@@ -5146,7 +5156,7 @@
     {
       "id": "ba1c6f11-b58b-4bf8-aedf-cbe4740e9196",
       "ts": "2026-12-03T13:12:23+07:00",
-      "amount": 140.0,
+      "amount": 140,
       "vendor": "ร้านถุงแก้ว",
       "items": "เนยแซมซัน 1 กิโล x1, เนยป๊อป 1 kg x1",
       "category": "วัตถุดิบ",
@@ -5156,7 +5166,7 @@
     {
       "id": "07548e8d-dfcd-49f9-98e7-2c94d3d45795",
       "ts": "2026-12-03T16:43:00+07:00",
-      "amount": 507.0,
+      "amount": 507,
       "vendor": "Makro สาขามหาสารคาม",
       "items": "เบสพัตเตอร์สเปรดลดครอเบอร์รี่ 1.8L, TN น้ำทิพย์ 550มล.x12(3แพ็ค), เอ็มมิลค์นมสด 2L, เมจิเรยัมพาสเจอร์ไรส์ 2L",
       "category": "วัตถุดิบ",
@@ -5166,7 +5176,7 @@
     {
       "id": "520da95a-2d77-4359-9bcb-05bf0df7b5fa",
       "ts": "2026-12-04T12:04:00+07:00",
-      "amount": 265.0,
+      "amount": 265,
       "vendor": "THE UP STORE",
       "items": "ถาดเหลี่ยมตื้น SUS410 40x30x2 x5, ส้อมจิ้มผลไม้ 100ชิ้น x1",
       "category": "บรรจุภัณฑ์",
@@ -5176,7 +5186,7 @@
     {
       "id": "5237c070-b2b7-4ee0-be28-b0e22872c123",
       "ts": "2026-12-04T19:21:00+07:00",
-      "amount": 338.0,
+      "amount": 338,
       "vendor": "Shopee - maxcio_rocco",
       "items": "บลูเบอรี่ ท็อปปิ้ง พร้อมเนื้อผลไม้แท้ Emwe[M307] x1 + อีก 1 รายการ",
       "category": "วัตถุดิบ",
@@ -5186,7 +5196,7 @@
     {
       "id": "152f814d-d759-417e-ae88-2d6290894606",
       "ts": "2026-12-04T12:40:00+07:00",
-      "amount": 269.0,
+      "amount": 269,
       "vendor": "นายธนะชัย ศรีอำพล",
       "items": "ค่าอาหารแมว",
       "category": "วัตถุดิบ",
@@ -5206,7 +5216,7 @@
     {
       "id": "3f497ee2-b93e-4402-8661-492b01774e5b",
       "ts": "2026-12-05T13:44:38+07:00",
-      "amount": 624.0,
+      "amount": 624,
       "vendor": "ศรีเมืองเบเกอรี่ จำกัด",
       "items": "ไอวัลตินสูตร3 1000กรัม x1, ไก่ไก่ทิวลิปสีเข้ม x2, เฟรนซ์ฟราย SIMPLOT x1",
       "category": "วัตถุดิบ",
@@ -5216,7 +5226,7 @@
     {
       "id": "4f4fd322-4024-4dc4-b1e0-e2f0758ffd05",
       "ts": "2026-12-05T14:50:00+07:00",
-      "amount": 335.0,
+      "amount": 335,
       "vendor": "นาย อิทธิฤทธิ์ จงอ่อนกลาง",
       "items": "ค่ากระดาษความร้อนปรินต์สลิป",
       "category": "อุปกรณ์",
@@ -5226,7 +5236,7 @@
     {
       "id": "731223e9-d863-4a26-9eb2-8fb50bbf921d",
       "ts": "2026-12-05T16:26:00+07:00",
-      "amount": 200.0,
+      "amount": 200,
       "vendor": "นาย อิทธิฤทธิ์ จงอ่อนกลาง",
       "items": "ค่าถุงขยะ",
       "category": "บรรจุภัณฑ์",
@@ -5236,7 +5246,7 @@
     {
       "id": "952baa17-9438-4fc3-80ee-a3b0c31ec0be",
       "ts": "2026-12-07T14:00:00+07:00",
-      "amount": 129.0,
+      "amount": 129,
       "vendor": "นาย กฤษณะ บุสีวอ",
       "items": "นมเมจิเรย์ 1 ขวด",
       "category": "วัตถุดิบ",
@@ -5246,7 +5256,7 @@
     {
       "id": "a877f9d5-75f9-4c1a-b673-2e11edd5d9a2",
       "ts": "2026-12-07T12:56:00+07:00",
-      "amount": 106.0,
+      "amount": 106,
       "vendor": "CP ALL, 7-Eleven ท่าขอนยาง จุด 2",
       "items": "H มาลีโคโก้ น้ำมะพร้าว x2",
       "category": "วัตถุดิบ",
@@ -5256,7 +5266,7 @@
     {
       "id": "dfda0b81-1350-4f21-b192-0cbf42dffa20",
       "ts": "2026-12-07T13:38:00+07:00",
-      "amount": 334.0,
+      "amount": 334,
       "vendor": "CP ALL, 7-Eleven ท่าขอนยาง จุด 2",
       "items": "ถ่านพานาโซนิค AAA x2, ถ่านพานาโซนิคอัลคาไล x1",
       "category": "อุปกรณ์",
@@ -5266,7 +5276,7 @@
     {
       "id": "6d0f2fa1-e845-4b16-9235-14e87eae6714",
       "ts": "2026-12-05T19:26:00+07:00",
-      "amount": 420.0,
+      "amount": 420,
       "vendor": "บจก. อลิชลากรณ์ กรุ๊ป",
       "items": "ค่าเนื้อมะพร้าว",
       "category": "วัตถุดิบ",
@@ -5276,7 +5286,7 @@
     {
       "id": "ae529fbe-6678-4073-9887-5f51358b9f17",
       "ts": "2026-12-06T23:45:00+07:00",
-      "amount": 1216.0,
+      "amount": 1216,
       "vendor": "น.ส. ดวงฤดี ไชยวรรณา",
       "items": "ค่าแรงพนักงาน",
       "category": "ค่าแรง",
@@ -5286,7 +5296,7 @@
     {
       "id": "6c84cd1a-f03b-4f95-9b47-f4732b73bb18",
       "ts": "2026-12-06T22:35:00+07:00",
-      "amount": 3500.0,
+      "amount": 3500,
       "vendor": "นางสาว พิกุล เหล็กเพชร",
       "items": "ค่าตู้เย็น",
       "category": "อุปกรณ์",
@@ -5296,7 +5306,7 @@
     {
       "id": "3a186e14-cfdb-48e7-9f90-e6e00b5d4440",
       "ts": "2026-12-07T13:12:00+07:00",
-      "amount": 1500.0,
+      "amount": 1500,
       "vendor": "นาย ปกรณ์ ลมพรมราช",
       "items": "ค่าขนส่ง (ค่ารถขนตู้เย็น)",
       "category": "อุปกรณ์",
@@ -5306,7 +5316,7 @@
     {
       "id": "6d3f8b2a-5c9e-4f1d-8a7b-3e6c9d2f5a8b",
       "ts": "2026-12-13T17:00:00+07:00",
-      "amount": 189.0,
+      "amount": 189,
       "vendor": "นาย กฤษณะ นุสีวอ",
       "items": "นมเมจิ + ไม้ตีแมลงวัน",
       "category": "วัตถุดิบ",
@@ -5316,7 +5326,7 @@
     {
       "id": "4b2a9e7c-1d6f-4a3b-8e5c-9f2d7a4b1c6e",
       "ts": "2026-12-12T11:45:00+07:00",
-      "amount": 75.0,
+      "amount": 75,
       "vendor": "นายวิชัย สารศิริ",
       "items": "ค่าน้ำถัง",
       "category": "วัตถุดิบ",
@@ -5326,7 +5336,7 @@
     {
       "id": "9c5e1d7a-3b8f-4e6d-9a2c-7d4b6e1f8a9c",
       "ts": "2026-12-09T13:54:00+07:00",
-      "amount": 118.0,
+      "amount": 118,
       "vendor": "พีแอนด์ฟี ฟู้ด มาร์เก็ต จำกัด (ฝากซื้อ/ส่งโดยนายสรธัญ หมื่นสุข)",
       "items": "มันฝรั่ง 7มิล 500g x2 (98 บาท) + ค่าส่ง 20 บาท",
       "category": "วัตถุดิบ",
@@ -5336,7 +5346,7 @@
     {
       "id": "3f8c2a1d-6e9b-4c5a-8d7f-2b1e9a4c6d8f",
       "ts": "2026-12-09T13:48:00+07:00",
-      "amount": 3144.0,
+      "amount": 3144,
       "vendor": "Makro (บจก. ซีพี แอ็กซ์ตร้า จำกัด มหาชน)",
       "items": "สินค้า Makro: น้ำอัดลม Rock, ชีสแผ่น Savepak, คาร์เนชั่น/คอฟฟี่เมท",
       "category": "วัตถุดิบ",
@@ -5346,7 +5356,7 @@
     {
       "id": "0a2d8e6f-4b1c-4d9a-8f3e-6c7b5a9d2e1f",
       "ts": "2026-12-09T12:48:00+07:00",
-      "amount": 1070.0,
+      "amount": 1070,
       "vendor": "ADVANCED MPAY COMPANY LIMITED",
       "items": "ค่าอินเทอร์เน็ต",
       "category": "ค่าอินเทอร์เน็ต",
@@ -5356,7 +5366,7 @@
     {
       "id": "7f3a1e2b-9c4d-4b6a-8e2f-1a5c9d0e3f7b",
       "ts": "2026-12-09T11:45:00+07:00",
-      "amount": 893.0,
+      "amount": 893,
       "vendor": "TikTok Shop - อาหารสัตว์ใกล้ฉัน",
       "items": "Buzz Netura อาหารแมวเกรดโฮลิสติก Indoor & Sterilized x1",
       "category": "วัตถุดิบ",
