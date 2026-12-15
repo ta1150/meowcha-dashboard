@@ -2641,7 +2641,7 @@
     "Americano": [
       {
         "ing": "coffeeBeans",
-        "qty": 40.1
+        "qty": 8
       },
       {
         "ing": "waterTank18_9L",
@@ -4871,5 +4871,5 @@
     "water": 0,
     "depreciation": 0
   },
-  "updatedAt": "2026-12-15T08:19:24.584Z"
+  "updatedAt": "2026-12-15T08:19:29.360Z"
 }
