@@ -4871,5 +4871,502 @@
     "water": 0,
     "depreciation": 0
   },
-  "updatedAt": "2026-12-15T08:19:29.360Z"
+  "updatedAt": "2026-12-15T08:19:29.360Z",
+  "expenses": [
+    {
+      "id": "5cc207d7-2918-41c0-a6bf-724604274b3e",
+      "ts": "2026-11-21T11:03:00+07:00",
+      "amount": 295.0,
+      "vendor": "THE UP STORE",
+      "items": "ฟิล์มยืดแอลแรป, ถุงขยะดำ, ถาดสำเร็จรูป, ส้อมจิ้มผลไม้",
+      "category": "บรรจุภัณฑ์",
+      "reported_by": "D. Marcio",
+      "raw_note": "บิลที่ 2611010028"
+    },
+    {
+      "id": "8fac4f06-b282-4193-bfeb-8a9e808f4159",
+      "ts": "2026-11-21T11:18:42+07:00",
+      "amount": 342.25,
+      "vendor": "พีแอนด์ฟี ฟู้ด มาร์เก็ต จำกัด",
+      "items": "ผัก, เห็ด, ปรุงรสไทย, นมจืดเวย์, หมูสามชั้น",
+      "category": "วัตถุดิบ",
+      "reported_by": "D. Marcio",
+      "raw_note": "เลขที่ ST6911015963"
+    },
+    {
+      "id": "ad35011a-2e7b-41b4-a00d-031413309752",
+      "ts": "2026-11-21T16:41:00+07:00",
+      "amount": 778.0,
+      "vendor": "Makro",
+      "items": "ถุงขยะเซฟแพค, วิปปิ้งครีม/ครีมเทียม",
+      "category": "วัตถุดิบ",
+      "reported_by": "D. Marcio",
+      "raw_note": "Receipt 30091651025, TXN 260800916510251"
+    },
+    {
+      "id": "e2f43c9d-ca0a-4bd2-a1a0-3c8c6a6c246a",
+      "ts": "2026-11-21T17:10:31+07:00",
+      "amount": 1406.0,
+      "vendor": "ศรีเมืองเบเกอรี่ จำกัด",
+      "items": "เนยเค็ม/วิปปิ้งครีม, ใยมะพร้าวเม็ดใหญ่, หัวพิมพ์เนย, ถุงขนมไข่, ชวาส 1 กก.",
+      "category": "วัตถุดิบ",
+      "reported_by": "D. Marcio",
+      "raw_note": "เลขที่ 69112008339"
+    },
+    {
+      "id": "255ec9d2-a43c-496c-b843-96066d9f2deb",
+      "ts": "2026-11-21T17:12:00+07:00",
+      "amount": 76.0,
+      "vendor": "บีบีอี่เหวิน ช็อปชานม898",
+      "items": "ฝาโดม 98mm x2",
+      "category": "บรรจุภัณฑ์",
+      "reported_by": "D. Marcio",
+      "raw_note": "RNo. 11000547-67617"
+    },
+    {
+      "id": "86254069-233f-416e-8c1a-39f5b83cba74",
+      "ts": "2026-11-21T18:52:00+07:00",
+      "amount": 4115.99,
+      "vendor": "เจ แอนด์ ที เอ็กซ์เพรส (J&T Express)",
+      "items": "เตาฮิดะญี่ปุ่น",
+      "category": "อุปกรณ์",
+      "reported_by": "D. Marcio",
+      "raw_note": "โอนผ่าน MyMo by GSB, ref AgJhEhGFJDeRRzgwYyUYeRRz"
+    },
+    {
+      "id": "02235ad6-3786-479f-b6c6-1f16f9f7b8a8",
+      "ts": "2026-11-22T23:21:00+07:00",
+      "amount": 672.0,
+      "vendor": "น.ส. ดวงฤดี ไชยวรรณา",
+      "items": "ค่าแรงพนักงาน",
+      "category": "ค่าแรง",
+      "reported_by": "D. Marcio",
+      "raw_note": "โอนผ่าน MyMo by GSB, รหัสอ้างอิง 632623126326I000024B9790"
+    },
+    {
+      "id": "eef99d8a-8ac5-447d-9a61-508e5b827977",
+      "ts": "2026-11-22T23:20:00+07:00",
+      "amount": 720.0,
+      "vendor": "น.ส. กฤติญาณี จันทร์แตง",
+      "items": "ค่าแรงพนักงาน",
+      "category": "ค่าแรง",
+      "reported_by": "D. Marcio",
+      "raw_note": "โอนผ่าน MyMo by GSB, รหัสอ้างอิง 632623126238I000024B9790"
+    },
+    {
+      "id": "79cb2450-7621-4da3-9130-b4d83823e40c",
+      "ts": "2026-11-22T23:20:00+07:00",
+      "amount": 1050.0,
+      "vendor": "นางสาว กมลชญา บุญกอบ",
+      "items": "ค่าแรงพนักงาน",
+      "category": "ค่าแรง",
+      "reported_by": "D. Marcio",
+      "raw_note": "โอนผ่าน MyMo by GSB, รหัสอ้างอิง 632623126082I000024B9790"
+    },
+    {
+      "id": "42915eca-dfb8-4d58-b346-e22ad9ad512b",
+      "ts": "2026-11-25T13:36:00+07:00",
+      "amount": 1990.0,
+      "vendor": "ร้าน เทส คาเฟ่ (โดย น.ส. วีณา เกตุมาลา)",
+      "items": "ค่าสูตรน้ำ",
+      "category": "อื่นๆ",
+      "reported_by": "D. Marcio",
+      "raw_note": "โอนผ่าน MyMo by GSB (เติมเงินพร้อมเพย์), รหัสอ้างอิง 632913076456I000004B9790"
+    },
+    {
+      "id": "386f0f31-60c9-4c77-bfa7-6e80b9229e66",
+      "ts": "2026-11-27T19:21:00+07:00",
+      "amount": 1200.0,
+      "vendor": "นางสาว กมลชญา บุญกอบ",
+      "items": "ค่าแรงพนักงาน",
+      "category": "ค่าแรง",
+      "reported_by": "D. Marcio",
+      "raw_note": "โอนผ่าน MyMo by GSB, รหัสอ้างอิง 633119620064I000021B9790"
+    },
+    {
+      "id": "ed3eb681-da7c-4c2d-8700-508e28e9fc7c",
+      "ts": "2026-11-27T19:54:00+07:00",
+      "amount": 604.0,
+      "vendor": "ชำระสินค้า Shopee (ค่าไม้ถู)",
+      "items": "ไม้ถูพื้น",
+      "category": "อุปกรณ์",
+      "reported_by": "D. Marcio",
+      "raw_note": "โอนผ่าน MyMo by GSB, รหัสธุรกรรม APIC1795784013052HJC"
+    },
+    {
+      "id": "edf9eb8d-05bd-4a25-a577-e08e9815b036",
+      "ts": "2026-11-28T00:06:00+07:00",
+      "amount": 146.0,
+      "vendor": "Shopee - TH-kingkong",
+      "items": "ถ้วยช็อตเอสเพรสโซ่ 100 มล. x2",
+      "category": "อุปกรณ์",
+      "reported_by": "D. Marcio",
+      "raw_note": "สั่งซื้อผ่าน Shopee (คาดว่าจะได้รับ 29 พ.ย. - 1 ธ.ค.)"
+    },
+    {
+      "id": "9bba4a41-ab15-4db2-b8b3-e8380a89ce19",
+      "ts": "2026-11-28T00:06:00+07:00",
+      "amount": 62.0,
+      "vendor": "Shopee - DaraHome",
+      "items": "กระปุกโรยผง สแตนเลส x1",
+      "category": "อุปกรณ์",
+      "reported_by": "D. Marcio",
+      "raw_note": "สั่งซื้อผ่าน Shopee (คาดว่าจะได้รับ 29 พ.ย. - 1 ธ.ค.)"
+    },
+    {
+      "id": "38bfa27a-4c51-4502-a514-aaf15b8ecf19",
+      "ts": "2026-11-28T00:06:00+07:00",
+      "amount": 69.0,
+      "vendor": "Shopee - SMALL HAVEN",
+      "items": "แผ่นตาข่ายกรองกาแฟ สเตนเลส 51MM 58mm/1.7mm x2",
+      "category": "อุปกรณ์",
+      "reported_by": "D. Marcio",
+      "raw_note": "สั่งซื้อผ่าน Shopee (คาดว่าจะได้รับ 29 พ.ย. - 1 ธ.ค.)"
+    },
+    {
+      "id": "f83af047-5895-4f3e-bf07-00c4ad534716",
+      "ts": "2026-11-28T00:06:00+07:00",
+      "amount": 314.0,
+      "vendor": "Shopee - Heng Dee 72",
+      "items": "อะไหล่กล่องเก็บฝุ่นเครื่องชงกาแฟ (กระบอก+ไส้กรองดำ) x1",
+      "category": "อุปกรณ์",
+      "reported_by": "D. Marcio",
+      "raw_note": "สั่งซื้อผ่าน Shopee (คาดว่าจะได้รับ 29 พ.ย. - 1 ธ.ค.)"
+    },
+    {
+      "id": "e7b7d7e3-1933-45a4-9d51-5c53f4bd10f3",
+      "ts": "2026-11-28T15:11:00+07:00",
+      "amount": 289.0,
+      "vendor": "Shopee - GiveMe Food",
+      "items": "ครีมเหลวอโรม่า Aroma Liquid Creamer x1, นมข้นจืด x1",
+      "category": "วัตถุดิบ",
+      "reported_by": "D. Marcio",
+      "raw_note": "รหัสธุรกรรม APIC1795853430509P5W, รหัสร้านค้า KB000001989230"
+    },
+    {
+      "id": "29f015f7-9696-4d1f-b151-c5db11465a97",
+      "ts": "2026-11-28T12:01:58+07:00",
+      "amount": 109.0,
+      "vendor": "พีแอนด์ฟี ฟู้ด มาร์เก็ต จำกัด",
+      "items": "เมจิ นมจืดเรย์ 2 ลิตร x1",
+      "category": "วัตถุดิบ",
+      "reported_by": "D. Marcio",
+      "raw_note": "เลขที่ ST6911023569"
+    },
+    {
+      "id": "7b196203-6df2-445e-b7d6-7627b8c6c788",
+      "ts": "2026-11-29T20:54:00+07:00",
+      "amount": 268.18,
+      "vendor": "TikTok Shop - TopChoice อาซัน หม่าล่า",
+      "items": "ซอสหม่าล่า อาซันหม่าล่า 1 กก. x1",
+      "category": "วัตถุดิบ",
+      "reported_by": "D. Marcio",
+      "raw_note": "หมายเลขคำสั่งซื้อ 587443092472235739, ชำระผ่าน PromptPay (ยืนยันจ่ายแล้วโดยบอส)"
+    },
+    {
+      "id": "5987fc44-de84-4536-beed-7d3066292a2a",
+      "ts": "2026-11-30T12:08:00+07:00",
+      "amount": 75.0,
+      "vendor": "นายวิชัย สารศิริ",
+      "items": "ค่าน้ำถัง",
+      "category": "วัตถุดิบ",
+      "reported_by": "D. Marcio",
+      "raw_note": "โอนผ่าน Krungthai พร้อมเพย์, รหัสอ้างอิง A0b967982c8f04e29"
+    },
+    {
+      "id": "9e95a1a8-337b-4d28-b08f-cda6854b5576",
+      "ts": "2026-11-29T23:00:00+07:00",
+      "amount": 720.0,
+      "vendor": "น.ส. กฤติญาณี จันทร์แตง",
+      "items": "ค่าแรงพนักงาน",
+      "category": "ค่าแรง",
+      "reported_by": "D. Marcio",
+      "raw_note": "โอนผ่าน MyMo by GSB, รหัสอ้างอิง 633323600156I000012B9790"
+    },
+    {
+      "id": "75592b6b-5c5f-43bc-85b2-87e426d7ebbc",
+      "ts": "2026-11-29T22:59:00+07:00",
+      "amount": 950.0,
+      "vendor": "น.ส. ดวงฤดี ไชยวรรณา",
+      "items": "ค่าแรงพนักงาน",
+      "category": "ค่าแรง",
+      "reported_by": "D. Marcio",
+      "raw_note": "โอนผ่าน MyMo by GSB, รหัสอ้างอิง 633322600051I000012B9790"
+    },
+    {
+      "id": "ba3073f8-e608-48ee-bb56-09276361f547",
+      "ts": "2026-11-29T17:17:00+07:00",
+      "amount": 1915.75,
+      "vendor": "Makro",
+      "items": "สินค้า Makro (ใบเสร็จรับเงิน/ใบกำกับภาษี)",
+      "category": "วัตถุดิบ",
+      "reported_by": "D. Marcio",
+      "raw_note": "Receipt No. 00111667030, TXN 260001116670301"
+    },
+    {
+      "id": "a86e9c57-ff46-451b-bb2b-ed2f1d96e963",
+      "ts": "2026-11-30T15:46:00+07:00",
+      "amount": 786.0,
+      "vendor": "Shopee - YCcoffee.th",
+      "items": "[CARTAN] ที่จับสกัดชา 58 มม. สแตนเลส x1",
+      "category": "อุปกรณ์",
+      "reported_by": "D. Marcio",
+      "raw_note": "สั่งซื้อผ่าน Shopee สถานะที่ต้องจัดส่ง คาดว่าจะได้รับ 2 ธ.ค."
+    },
+    {
+      "id": "ae395544-17ed-4c02-a6b5-da33aabb490e",
+      "ts": "2026-12-01T17:06:42+07:00",
+      "amount": 373.0,
+      "vendor": "ร้านถุงแก้ว",
+      "items": "ถุงมือดำ clean care(50ชิ้น) x1, น้ำส้มรสแมนดาริน x1, ขนมปังกะโหลก x1, กระดาษรองโฟม 5*7 x2",
+      "category": "วัตถุดิบ",
+      "reported_by": "D. Marcio",
+      "raw_note": "ใบเสร็จเลขที่ 202600000010847, คำสั่งซื้อ 0080"
+    },
+    {
+      "id": "b8318d89-72d4-4f72-bb54-ee557a54b3e2",
+      "ts": "2026-12-01T23:26:00+07:00",
+      "amount": 206.0,
+      "vendor": "Shopee (3 ร้าน: njj06ugs6r, Rinda Shop, Grand_Solution)",
+      "items": "กระปุกใส่เครื่องปรุง x4, แปรงทาน้ำมัน/แปรงซิลิโคน x5, แปรงทาเนย/แปรงน้ำมัน x5",
+      "category": "อุปกรณ์",
+      "reported_by": "D. Marcio",
+      "raw_note": "สั่งซื้อผ่าน Shopee (ยืนยันจ่ายแล้วโดยบอส), คาดว่าจะได้รับ 3-5 ธ.ค."
+    },
+    {
+      "id": "20f6a538-13b1-4296-8c60-113450e2f352",
+      "ts": "2026-12-03T13:29:00+07:00",
+      "amount": 69.0,
+      "vendor": "CP AXTRA ท่าขอนยาง (2297)",
+      "items": "ซ้มข่า คอกเทลไก่ 1000g x1",
+      "category": "วัตถุดิบ",
+      "reported_by": "D. Marcio",
+      "raw_note": "RID. E104400002A1502"
+    },
+    {
+      "id": "ba1c6f11-b58b-4bf8-aedf-cbe4740e9196",
+      "ts": "2026-12-03T13:12:23+07:00",
+      "amount": 140.0,
+      "vendor": "ร้านถุงแก้ว",
+      "items": "เนยแซมซัน 1 กิโล x1, เนยป๊อป 1 kg x1",
+      "category": "วัตถุดิบ",
+      "reported_by": "D. Marcio",
+      "raw_note": "ใบเสร็จเลขที่ 202600000011085, คำสั่งซื้อ 0073"
+    },
+    {
+      "id": "07548e8d-dfcd-49f9-98e7-2c94d3d45795",
+      "ts": "2026-12-03T16:43:00+07:00",
+      "amount": 507.0,
+      "vendor": "Makro สาขามหาสารคาม",
+      "items": "เบสพัตเตอร์สเปรดลดครอเบอร์รี่ 1.8L, TN น้ำทิพย์ 550มล.x12(3แพ็ค), เอ็มมิลค์นมสด 2L, เมจิเรยัมพาสเจอร์ไรส์ 2L",
+      "category": "วัตถุดิบ",
+      "reported_by": "D. Marcio",
+      "raw_note": "Receipt No. 00051674419, TXN 260800516744191"
+    },
+    {
+      "id": "520da95a-2d77-4359-9bcb-05bf0df7b5fa",
+      "ts": "2026-12-04T12:04:00+07:00",
+      "amount": 265.0,
+      "vendor": "THE UP STORE",
+      "items": "ถาดเหลี่ยมตื้น SUS410 40x30x2 x5, ส้อมจิ้มผลไม้ 100ชิ้น x1",
+      "category": "บรรจุภัณฑ์",
+      "reported_by": "D. Marcio",
+      "raw_note": "เลขที่ 260412010018"
+    },
+    {
+      "id": "5237c070-b2b7-4ee0-be28-b0e22872c123",
+      "ts": "2026-12-04T19:21:00+07:00",
+      "amount": 338.0,
+      "vendor": "Shopee - maxcio_rocco",
+      "items": "บลูเบอรี่ ท็อปปิ้ง พร้อมเนื้อผลไม้แท้ Emwe[M307] x1 + อีก 1 รายการ",
+      "category": "วัตถุดิบ",
+      "reported_by": "D. Marcio",
+      "raw_note": "สั่งซื้อผ่าน Shopee (ยืนยันจ่ายแล้วโดยบอส), คาดว่าจะได้รับ 5-6 ธ.ค."
+    },
+    {
+      "id": "152f814d-d759-417e-ae88-2d6290894606",
+      "ts": "2026-12-04T12:40:00+07:00",
+      "amount": 269.0,
+      "vendor": "นายธนะชัย ศรีอำพล",
+      "items": "ค่าอาหารแมว",
+      "category": "วัตถุดิบ",
+      "reported_by": "D. Marcio",
+      "raw_note": "โอนผ่าน MyMo by GSB, รหัสอ้างอิง 633812443921I000006B9790"
+    },
+    {
+      "id": "acbf9bba-9a5c-40c0-a8ae-de4983e9d938",
+      "ts": "2026-12-04T13:04:00+07:00",
+      "amount": 154.25,
+      "vendor": "นายธนะชัย ศรีอำพล",
+      "items": "ค่าหมูสับ 1 โล",
+      "category": "วัตถุดิบ",
+      "reported_by": "D. Marcio",
+      "raw_note": "โอนผ่าน MyMo by GSB, รหัสอ้างอิง 633813456991I000006B9790"
+    },
+    {
+      "id": "3f497ee2-b93e-4402-8661-492b01774e5b",
+      "ts": "2026-12-05T13:44:38+07:00",
+      "amount": 624.0,
+      "vendor": "ศรีเมืองเบเกอรี่ จำกัด",
+      "items": "ไอวัลตินสูตร3 1000กรัม x1, ไก่ไก่ทิวลิปสีเข้ม x2, เฟรนซ์ฟราย SIMPLOT x1",
+      "category": "วัตถุดิบ",
+      "reported_by": "D. Marcio",
+      "raw_note": "เลขที่ 6912Z001794"
+    },
+    {
+      "id": "4f4fd322-4024-4dc4-b1e0-e2f0758ffd05",
+      "ts": "2026-12-05T14:50:00+07:00",
+      "amount": 335.0,
+      "vendor": "นาย อิทธิฤทธิ์ จงอ่อนกลาง",
+      "items": "ค่ากระดาษความร้อนปรินต์สลิป",
+      "category": "อุปกรณ์",
+      "reported_by": "D. Marcio",
+      "raw_note": "โอนผ่าน MyMo by GSB, รหัสอ้างอิง 633914538249I000028B9790"
+    },
+    {
+      "id": "731223e9-d863-4a26-9eb2-8fb50bbf921d",
+      "ts": "2026-12-05T16:26:00+07:00",
+      "amount": 200.0,
+      "vendor": "นาย อิทธิฤทธิ์ จงอ่อนกลาง",
+      "items": "ค่าถุงขยะ",
+      "category": "บรรจุภัณฑ์",
+      "reported_by": "D. Marcio",
+      "raw_note": "โอนผ่าน MyMo by GSB, รหัสอ้างอิง 633916586842I000028B9790"
+    },
+    {
+      "id": "952baa17-9438-4fc3-80ee-a3b0c31ec0be",
+      "ts": "2026-12-07T14:00:00+07:00",
+      "amount": 129.0,
+      "vendor": "นาย กฤษณะ บุสีวอ",
+      "items": "นมเมจิเรย์ 1 ขวด",
+      "category": "วัตถุดิบ",
+      "reported_by": "D. Marcio",
+      "raw_note": "โอนผ่าน SCB, รหัสอ้างอิง 202612071YV7oL96diFq4M7Wp"
+    },
+    {
+      "id": "a877f9d5-75f9-4c1a-b673-2e11edd5d9a2",
+      "ts": "2026-12-07T12:56:00+07:00",
+      "amount": 106.0,
+      "vendor": "CP ALL, 7-Eleven ท่าขอนยาง จุด 2",
+      "items": "H มาลีโคโก้ น้ำมะพร้าว x2",
+      "category": "วัตถุดิบ",
+      "reported_by": "D. Marcio",
+      "raw_note": "R#0000261024 P1:7900396"
+    },
+    {
+      "id": "dfda0b81-1350-4f21-b192-0cbf42dffa20",
+      "ts": "2026-12-07T13:38:00+07:00",
+      "amount": 334.0,
+      "vendor": "CP ALL, 7-Eleven ท่าขอนยาง จุด 2",
+      "items": "ถ่านพานาโซนิค AAA x2, ถ่านพานาโซนิคอัลคาไล x1",
+      "category": "อุปกรณ์",
+      "reported_by": "D. Marcio",
+      "raw_note": "R#0001167823 P2:7742592"
+    },
+    {
+      "id": "6d0f2fa1-e845-4b16-9235-14e87eae6714",
+      "ts": "2026-12-05T19:26:00+07:00",
+      "amount": 420.0,
+      "vendor": "บจก. อลิชลากรณ์ กรุ๊ป",
+      "items": "ค่าเนื้อมะพร้าว",
+      "category": "วัตถุดิบ",
+      "reported_by": "D. Marcio",
+      "raw_note": "โอนผ่าน MyMo by GSB (PromptPay), รหัสอ้างอิง AgJhIFGSY2eBUHgwYzkZeBUH"
+    },
+    {
+      "id": "ae529fbe-6678-4073-9887-5f51358b9f17",
+      "ts": "2026-12-06T23:45:00+07:00",
+      "amount": 1216.0,
+      "vendor": "น.ส. ดวงฤดี ไชยวรรณา",
+      "items": "ค่าแรงพนักงาน",
+      "category": "ค่าแรง",
+      "reported_by": "D. Marcio",
+      "raw_note": "โอนผ่าน MyMo by GSB, รหัสอ้างอิง 634023143198I000004B9790"
+    },
+    {
+      "id": "6c84cd1a-f03b-4f95-9b47-f4732b73bb18",
+      "ts": "2026-12-06T22:35:00+07:00",
+      "amount": 3500.0,
+      "vendor": "นางสาว พิกุล เหล็กเพชร",
+      "items": "ค่าตู้เย็น",
+      "category": "อุปกรณ์",
+      "reported_by": "D. Marcio",
+      "raw_note": "โอนผ่าน MyMo by GSB, รหัสอ้างอิง 634022435304I000025B9790"
+    },
+    {
+      "id": "3a186e14-cfdb-48e7-9f90-e6e00b5d4440",
+      "ts": "2026-12-07T13:12:00+07:00",
+      "amount": 1500.0,
+      "vendor": "นาย ปกรณ์ ลมพรมราช",
+      "items": "ค่าขนส่ง (ค่ารถขนตู้เย็น)",
+      "category": "อุปกรณ์",
+      "reported_by": "D. Marcio",
+      "raw_note": "โอนผ่าน MyMo by GSB, รหัสอ้างอิง 634113607490I000024B9790"
+    },
+    {
+      "id": "6d3f8b2a-5c9e-4f1d-8a7b-3e6c9d2f5a8b",
+      "ts": "2026-12-13T17:00:00+07:00",
+      "amount": 189.0,
+      "vendor": "นาย กฤษณะ นุสีวอ",
+      "items": "นมเมจิ + ไม้ตีแมลงวัน",
+      "category": "วัตถุดิบ",
+      "reported_by": "D. Marcio",
+      "raw_note": "โอนผ่าน MyMo by GSB, รหัสอ้างอิง 634716930754I000029B9790"
+    },
+    {
+      "id": "4b2a9e7c-1d6f-4a3b-8e5c-9f2d7a4b1c6e",
+      "ts": "2026-12-12T11:45:00+07:00",
+      "amount": 75.0,
+      "vendor": "นายวิชัย สารศิริ",
+      "items": "ค่าน้ำถัง",
+      "category": "วัตถุดิบ",
+      "reported_by": "D. Marcio",
+      "raw_note": "โอนผ่าน SCB, รหัสอ้างอิง 2026121257Z1dh97YxlqYP4TD (โอนจากนาย อิทธิฤทธิ์ จ.)"
+    },
+    {
+      "id": "9c5e1d7a-3b8f-4e6d-9a2c-7d4b6e1f8a9c",
+      "ts": "2026-12-09T13:54:00+07:00",
+      "amount": 118.0,
+      "vendor": "พีแอนด์ฟี ฟู้ด มาร์เก็ต จำกัด (ฝากซื้อ/ส่งโดยนายสรธัญ หมื่นสุข)",
+      "items": "มันฝรั่ง 7มิล 500g x2 (98 บาท) + ค่าส่ง 20 บาท",
+      "category": "วัตถุดิบ",
+      "reported_by": "D. Marcio",
+      "raw_note": "โอนผ่าน MyMo by GSB (PromptPay), รหัสอ้างอิง 634313723568I000022B9790"
+    },
+    {
+      "id": "3f8c2a1d-6e9b-4c5a-8d7f-2b1e9a4c6d8f",
+      "ts": "2026-12-09T13:48:00+07:00",
+      "amount": 3144.0,
+      "vendor": "Makro (บจก. ซีพี แอ็กซ์ตร้า จำกัด มหาชน)",
+      "items": "สินค้า Makro: น้ำอัดลม Rock, ชีสแผ่น Savepak, คาร์เนชั่น/คอฟฟี่เมท",
+      "category": "วัตถุดิบ",
+      "reported_by": "D. Marcio",
+      "raw_note": "คำสั่งซื้อ #8547407386A, โอนผ่าน MyMo by GSB (PromptPay), รหัสอ้างอิง AgJhIJEOgRWJhEgwY0MTWJhE"
+    },
+    {
+      "id": "0a2d8e6f-4b1c-4d9a-8f3e-6c7b5a9d2e1f",
+      "ts": "2026-12-09T12:48:00+07:00",
+      "amount": 1070.0,
+      "vendor": "ADVANCED MPAY COMPANY LIMITED",
+      "items": "ค่าอินเทอร์เน็ต",
+      "category": "ค่าอินเทอร์เน็ต",
+      "reported_by": "D. Marcio",
+      "raw_note": "โอนผ่าน MyMo by GSB (PromptPay), รหัสอ้างอิง 634312550053I000007B9790"
+    },
+    {
+      "id": "7f3a1e2b-9c4d-4b6a-8e2f-1a5c9d0e3f7b",
+      "ts": "2026-12-09T11:45:00+07:00",
+      "amount": 893.0,
+      "vendor": "TikTok Shop - อาหารสัตว์ใกล้ฉัน",
+      "items": "Buzz Netura อาหารแมวเกรดโฮลิสติก Indoor & Sterilized x1",
+      "category": "วัตถุดิบ",
+      "reported_by": "D. Marcio",
+      "raw_note": "โอนผ่าน MyMo by GSB (PromptPay), รหัสอ้างอิง AgJhIJEURZV2GQgwY0MRV2GQ, หมายเลขคำสั่งซื้อ TikTok 587676748721391323"
+    }
+  ],
+  "income": [],
+  "expensesMeta": {
+    "created": "2026-11-19",
+    "description": "Meow Cha / Cattopia cafe expense+income ledger, fed by receipt photos sent in the Telegram expense-tracking group"
+  }
 }
