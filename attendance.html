@@ -157,11 +157,13 @@ const RADIUS_M = 100;
 })();
 
 // ---- GitHub sync (shared data.json, same token as cost dashboard) ----
-const GH_TOKEN_OBF = "MHhIa2Ztb1RPM1hVTkhHSHVrU1VFNXJkeklOUkxPWVV6eWJGUE9vUFdmRWJzRTltM2VSTGxIanlXbEJfMWVsQVpMMU5rTnRrMEE0REZWWEIxMV90YXBfYnVodGln";
-const GH_TOKEN = atob(GH_TOKEN_OBF).split('').reverse().join('');
-const GH_REPO = "ta1150/meowcha-dashboard";
-const GH_PATH = "data.json";
-const GH_API = `https://api.github.com/repos/${GH_REPO}/contents/${GH_PATH}`;
+const GH_API = "https://meowcha-sync.YOUR-SUBDOMAIN.workers.dev/data.json"; // Cloudflare Worker (ถือโทเค็นไว้ฝั่งเซิร์ฟเวอร์)
+function getAppKey(){
+  let k = localStorage.getItem('meowcha_app_key');
+  if(!k){ k = (prompt('ใส่รหัสร้าน (ใส่ครั้งเดียวต่อเครื่อง):') || '').trim(); if(k) localStorage.setItem('meowcha_app_key', k); }
+  return k;
+}
+function ghHeaders(extra){ return { 'X-App-Key': getAppKey(), Accept: 'application/vnd.github+json', ...(extra||{}) }; }
 
 function haversine(lat1, lng1, lat2, lng2){
   const R = 6371000;
@@ -228,7 +230,7 @@ async function punch(type){
     }
     setStatus('🔄 กำลังบันทึก...', 'wait');
     try{
-      const res = await fetch(GH_API, { headers:{ Authorization: `token ${GH_TOKEN}`, Accept:'application/vnd.github+json' }, cache:'no-store' });
+      const res = await fetch(GH_API, { headers:ghHeaders(), cache:'no-store' });
       const meta = await res.json();
       const data = JSON.parse(b64decodeUtf8(meta.content));
       if(!data.attendance) data.attendance = [];
@@ -242,7 +244,7 @@ async function punch(type){
       const body = { message: `Punch ${type}: ${emp}`, content: b64encodeUtf8(JSON.stringify(data, null, 2)), sha: meta.sha };
       const putRes = await fetch(GH_API, {
         method:'PUT',
-        headers:{ Authorization: `token ${GH_TOKEN}`, Accept:'application/vnd.github+json', 'Content-Type':'application/json' },
+        headers:ghHeaders({ 'Content-Type': 'application/json' }),
         body: JSON.stringify(body)
       });
       if(!putRes.ok) throw new Error('push failed: ' + putRes.status);
@@ -264,7 +266,7 @@ async function punch(type){
 async function loadLog(){
   const logEl = document.getElementById('log');
   try{
-    const res = await fetch(GH_API, { cache:'no-store' });
+    const res = await fetch(GH_API, { headers: ghHeaders(), cache:'no-store' });
     const meta = await res.json();
     const data = JSON.parse(b64decodeUtf8(meta.content));
     const attendance = data.attendance || [];
@@ -384,7 +386,7 @@ function msToHr(ms){ return Math.round((ms/3600000)*10)/10; }
 async function loadWeekSummary(){
   const el = document.getElementById('weekSummary');
   try{
-    const res = await fetch(GH_API, { cache:'no-store' });
+    const res = await fetch(GH_API, { headers: ghHeaders(), cache:'no-store' });
     const meta = await res.json();
     const data = JSON.parse(b64decodeUtf8(meta.content));
     const attendance = data.attendance || [];
