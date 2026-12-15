@@ -288,18 +288,17 @@ function load(key, seed){
 function save(key, data){ localStorage.setItem(key, JSON.stringify(data)); scheduleSync(); }
 
 /* ================= GITHUB SYNC (data.json in this repo) =================
-   This dashboard is a static page (GitHub Pages), so there's no private
-   backend to hide a secret behind. The token below is a GitHub fine-grained
-   PAT scoped ONLY to this one repo's Contents (read/write) — nothing else
-   on the account. Anyone who finds it in the page source could edit this
-   repo's files, but cannot touch any other repo or account setting. Boss
-   explicitly accepted this trade-off in exchange for automatic cross-device
-   sync without needing a server to stay online. */
-const GH_TOKEN_OBF = "MHhIa2Ztb1RPM1hVTkhHSHVrU1VFNXJkeklOUkxPWVV6eWJGUE9vUFdmRWJzRTltM2VSTGxIanlXbEJfMWVsQVpMMU5rTnRrMEE0REZWWEIxMV90YXBfYnVodGln";
-const GH_TOKEN = atob(GH_TOKEN_OBF).split('').reverse().join('');
-const GH_REPO = "ta1150/meowcha-dashboard";
-const GH_PATH = "data.json";
-const GH_API = `https://api.github.com/repos/${GH_REPO}/contents/${GH_PATH}`;
+   This dashboard is a static page (GitHub Pages). The GitHub token is NOT in
+   this file any more: it lives as a secret in the Cloudflare Worker
+   "meowcha-sync", which only reads/writes data.json. Each device enters the
+   shop key (APP_KEY) once; it is kept in this browser's localStorage. */
+const GH_API = "https://meowcha-sync.ta-ittirit.workers.dev/data.json"; // Cloudflare Worker (ถือโทเค็นไว้ฝั่งเซิร์ฟเวอร์)
+function getAppKey(){
+  let k = localStorage.getItem('meowcha_app_key');
+  if(!k){ k = (prompt('ใส่รหัสร้าน (ใส่ครั้งเดียวต่อเครื่อง):') || '').trim(); if(k) localStorage.setItem('meowcha_app_key', k); }
+  return k;
+}
+function ghHeaders(extra){ return { 'X-App-Key': getAppKey(), Accept: 'application/vnd.github+json', ...(extra||{}) }; }
 let ghSha = null;        // last known file sha, for optimistic-concurrency updates
 let syncTimer = null;
 let syncing = false;
@@ -321,7 +320,7 @@ async function fetchRemoteState(){
   setSyncStatus('🔄 กำลังโหลด...', 'var(--warn)');
   try{
     const res = await fetch(GH_API, {
-      headers: { Authorization: `token ${GH_TOKEN}`, Accept: 'application/vnd.github+json' },
+      headers: ghHeaders(),
       cache: 'no-store',
     });
     if(res.status === 404){ setSyncStatus('🟡 ยังไม่มีข้อมูลกลาง', 'var(--warn)'); return null; }
@@ -348,7 +347,7 @@ async function pushRemoteState(){
   // punches written by attendance.html moments ago) instead of a stale in-memory copy
   try{
     const freshRes = await fetch(GH_API, {
-      headers: { Authorization: `token ${GH_TOKEN}`, Accept: 'application/vnd.github+json' },
+      headers: ghHeaders(),
       cache: 'no-store',
     });
     if(freshRes.ok){
@@ -365,7 +364,7 @@ async function pushRemoteState(){
     if(ghSha) body.sha = ghSha;
     const res = await fetch(GH_API, {
       method: 'PUT',
-      headers: { Authorization: `token ${GH_TOKEN}`, Accept: 'application/vnd.github+json', 'Content-Type': 'application/json' },
+      headers: ghHeaders({ 'Content-Type': 'application/json' }),
       body: JSON.stringify(body),
     });
     if(res.status === 409){
