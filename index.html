@@ -292,7 +292,7 @@ function save(key, data){ localStorage.setItem(key, JSON.stringify(data)); sched
    this file any more: it lives as a secret in the Cloudflare Worker
    "meowcha-sync", which only reads/writes data.json. Each device enters the
    shop key (APP_KEY) once; it is kept in this browser's localStorage. */
-const GH_API = "https://meowcha-sync.YOUR-SUBDOMAIN.workers.dev/data.json"; // Cloudflare Worker (ถือโทเค็นไว้ฝั่งเซิร์ฟเวอร์)
+const GH_API = "https://meowcha-sync.ta-ittirit.workers.dev/data.json"; // Cloudflare Worker (ถือโทเค็นไว้ฝั่งเซิร์ฟเวอร์)
 function getAppKey(){
   let k = localStorage.getItem('meowcha_app_key');
   if(!k){ k = (prompt('ใส่รหัสร้าน (ใส่ครั้งเดียวต่อเครื่อง):') || '').trim(); if(k) localStorage.setItem('meowcha_app_key', k); }

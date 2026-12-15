@@ -157,7 +157,7 @@ const RADIUS_M = 100;
 })();
 
 // ---- GitHub sync (shared data.json, same token as cost dashboard) ----
-const GH_API = "https://meowcha-sync.YOUR-SUBDOMAIN.workers.dev/data.json"; // Cloudflare Worker (ถือโทเค็นไว้ฝั่งเซิร์ฟเวอร์)
+const GH_API = "https://meowcha-sync.ta-ittirit.workers.dev/data.json"; // Cloudflare Worker (ถือโทเค็นไว้ฝั่งเซิร์ฟเวอร์)
 function getAppKey(){
   let k = localStorage.getItem('meowcha_app_key');
   if(!k){ k = (prompt('ใส่รหัสร้าน (ใส่ครั้งเดียวต่อเครื่อง):') || '').trim(); if(k) localStorage.setItem('meowcha_app_key', k); }
