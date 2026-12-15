@@ -158,6 +158,19 @@ const RADIUS_M = 100;
 
 // ---- GitHub sync (shared data.json, same token as cost dashboard) ----
 const GH_API = "https://meowcha-sync.ta-ittirit.workers.dev/data.json"; // Cloudflare Worker (ถือโทเค็นไว้ฝั่งเซิร์ฟเวอร์)
+// One-time setup: open this page once as .../attendance.html?key=รหัสร้าน
+// (ส่งลิงก์นี้ให้พนักงานเปิดครั้งเดียวต่อเครื่อง ไม่ต้องพิมพ์รหัสเอง) — รหัสจะถูกเก็บไว้ใน
+// เครื่องนั้นถาวร (localStorage) แล้วลบออกจาก URL ทันทีเพื่อไม่ให้ค้างอยู่ใน history/screenshot
+(function saveKeyFromUrl(){
+  const params = new URLSearchParams(location.search);
+  const k = params.get('key');
+  if(k){
+    localStorage.setItem('meowcha_app_key', k.trim());
+    params.delete('key');
+    const clean = location.pathname + (params.toString() ? '?' + params.toString() : '');
+    history.replaceState({}, '', clean);
+  }
+})();
 function getAppKey(){
   let k = localStorage.getItem('meowcha_app_key');
   if(!k){ k = (prompt('ใส่รหัสร้าน (ใส่ครั้งเดียวต่อเครื่อง):') || '').trim(); if(k) localStorage.setItem('meowcha_app_key', k); }
