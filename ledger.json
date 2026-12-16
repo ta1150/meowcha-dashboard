@@ -431,6 +431,26 @@
       "raw_note": "โอนผ่าน MyMo by GSB, รหัสอ้างอิง 634113607490I000024B9790"
     },
     {
+      "id": "8e5c2a7d-4b1f-4d9e-9c6a-2f8b5d3e7a1c",
+      "ts": "2026-12-16T21:18:00+07:00",
+      "amount": 653.0,
+      "vendor": "ร้านติ๊กต๊อก (TikTok Shop)",
+      "items": "ไฟป้ายหน้าร้าน",
+      "category": "อุปกรณ์",
+      "reported_by": "D. Marcio",
+      "raw_note": "โอนผ่าน MyMo by GSB (PromptPay), รหัสอ้างอิง AgJhIWIRhUJpBogwY1AhJpBo"
+    },
+    {
+      "id": "1a9f6d3b-7e2c-4a8f-b5d1-6c9e3a7f2d4b",
+      "ts": "2026-12-16T13:24:02+07:00",
+      "amount": 166.0,
+      "vendor": "พีแอนด์ฟี ฟู้ด มาร์เก็ต จำกัด",
+      "items": "ผัก 15 บาท, หมูบดสด 1.12 กก. (151.20 บาท)",
+      "category": "วัตถุดิบ",
+      "reported_by": "D. Marcio",
+      "raw_note": "ชำระเงินสด, เลขที่ ST6912016823"
+    },
+    {
       "id": "6d3f8b2a-5c9e-4f1d-8a7b-3e6c9d2f5a8b",
       "ts": "2026-12-13T17:00:00+07:00",
       "amount": 189.0,
