@@ -579,6 +579,16 @@
       "category": "อุปกรณ์",
       "reported_by": "D. Marcio",
       "raw_note": "บันทึกตามบอกร้าน ไม่มีสลิป"
+    },
+    {
+      "id": "0f7c2d68-4b19-4a5e-9d3c-8e6a2b5f7c10",
+      "ts": "2026-12-22T11:30:00+07:00",
+      "amount": 129.0,
+      "vendor": "นาย จิรายุทธ จันทรัตน์",
+      "items": "โอนเงิน (ไม่ระบุรายละเอียด)",
+      "category": "อื่นๆ",
+      "reported_by": "D. Marcio",
+      "raw_note": "โอนผ่าน MyMo by GSB (PromptPay), รหัสอ้างอิง 635611395752I00000089790"
     }
   ],
   "income": [],
