@@ -669,6 +669,16 @@
       "category": "ค่าแรง",
       "reported_by": "D. Marcio",
       "raw_note": "โอนผ่าน MyMo by GSB (PromptPay), รหัสอ้างอิง 636119757828I00001689790"
+    },
+    {
+      "id": "4e8a2b63-9d17-4f50-b2c6-7a3d5e9f1c04",
+      "ts": "2026-12-27T19:22:00+07:00",
+      "amount": 768.0,
+      "vendor": "น.ส. กฤติญาณี จันทร์แตง",
+      "items": "ค่าแรงพนักงาน",
+      "category": "ค่าแรง",
+      "reported_by": "D. Marcio",
+      "raw_note": "โอนผ่าน MyMo by GSB (PromptPay), รหัสอ้างอิง 636119758091I00001689790"
     }
   ],
   "income": [],
