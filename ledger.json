@@ -679,6 +679,16 @@
       "category": "ค่าแรง",
       "reported_by": "D. Marcio",
       "raw_note": "โอนผ่าน MyMo by GSB (PromptPay), รหัสอ้างอิง 636119758091I00001689790"
+    },
+    {
+      "id": "c74e1d82-6b5f-4a37-9e0d-8b2f4c6a1d75",
+      "ts": "2026-12-27T19:23:00+07:00",
+      "amount": 960.0,
+      "vendor": "นางสาว กมลชญา บุญกอบ",
+      "items": "ค่าแรงพนักงาน (30ชม x 240 ตามใบ)",
+      "category": "ค่าแรง",
+      "reported_by": "D. Marcio",
+      "raw_note": "โอนผ่าน MyMo by GSB (PromptPay), รหัสอ้างอิง 636119758642I00001689790"
     }
   ],
   "income": [],
