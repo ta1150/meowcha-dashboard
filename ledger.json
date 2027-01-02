@@ -689,6 +689,16 @@
       "category": "ค่าแรง",
       "reported_by": "D. Marcio",
       "raw_note": "โอนผ่าน MyMo by GSB (PromptPay), รหัสอ้างอิง 636119758642I00001689790"
+    },
+    {
+      "id": "8e4f2b71-5c69-4d8a-a3f0-6b1e9c7d2a58",
+      "ts": "2026-12-29T12:03:00+07:00",
+      "amount": 280.0,
+      "vendor": "TikTok Shop seller (ชุดสายยาง PVC Kujira)",
+      "items": "ชุดสายยาง PVC Kujira (หัวฉีด 7 ระดับ, 20/30 เมตร) x1",
+      "category": "อุปกรณ์",
+      "reported_by": "D. Marcio",
+      "raw_note": "รายการชำระบิลสำเร็จ, รหัสอ้างอิง agjhlpegm yewvcgwy2msewvc / 6a5vzoodo5we7whlhvw"
     }
   ],
   "income": [],
